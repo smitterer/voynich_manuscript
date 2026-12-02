@@ -1,6 +1,6 @@
 # Voynich-Manuskript (Beinecke MS 408) – Abschlussbericht des Analyse-Frameworks
 
-Stand 2026-12-02, nach Iteration 6. Repository `~/dev/voynich`, nur lokal. Alle Zahlen sind reproduzierbar aus
+Stand 2026-12-02, nach Iteration 7. Repository `~/dev/voynich`, nur lokal. Alle Zahlen sind reproduzierbar aus
 `src/`. Die Hypothesen mit ihren Registrierungs-Commits und Ergebnissen stehen in `hypotheses.md`,
 die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `baseline_report.md`.
 
@@ -43,6 +43,13 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
     bleiben weit weg.
   - **Härtester offener Befund:** Kein Text und keine Notation erreicht zugleich h2 ≈ 2,1 und
     Positionsstarrheit ≈ 0,19.
+- **Iteration 7 (verlustbehaftete Schrift):**
+  - Eine vergröberte Lautschrift mit Positionsformen erreicht h2 und Starrheit nicht zugleich: bestenfalls
+    33,7σ daneben, 14 Klartexte, k = 6…∞ (H-110).
+  - Vergröberung senkt h2 nur zusammen mit dem Zeichenvorrat. Voynichs Zeichenvorrat ist aber nicht
+    klein (h1 3,87, Latein 4,02).
+  - Das niedrige h2 kommt aus der **Reihenfolge im Wort**: Das Mischen der Glyphen im Wort hebt h2 um
+    1,52 bit, in allen Sprachen nur um 0,42–0,96 (beschreibend).
 - **Nicht ausgeschlossen:**
   - eine **unbekannte Sprache mit kleinem Lautinventar, in Vers- oder Eintragsform**, buchstaben- oder
     lautweise notiert. Kein getesteter Text trifft aber alle Kennzahlen zugleich; die Positionsstarrheit
@@ -85,8 +92,8 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
   - Opus liest blind 19 % Zeichen falsch, gegenüber 1–2 % zwischen menschlichen Transkribenten.
 - **Vergleichskorpora:** acht mittelalterliche Prosatexte, Latein mit Kräuter- und Medizinbezug, dazu
   ein lateinisches Korpus mit echten Handschrift-Abkürzungen. Dazu 15 synthetische Texte.
-- **Hypothesen:** 39 registriert (H-001/002, H-010…017, H-040…044, H-050/051, H-061…067, H-070,
-  H-072, H-073, H-080…083, H-090…092, H-100…102, R-1, R-2),
+- **Hypothesen:** 40 registriert (H-001/002, H-010…017, H-040…044, H-050/051, H-061…067, H-070,
+  H-072, H-073, H-080…083, H-090…092, H-100…102, H-110, R-1, R-2),
   jede vor ihrem Test committet. Ausschluss nur, wenn der Voynich-Wert in **allen 6
   Tokenisierungs- und Komma-Varianten** mehr als 3σ außerhalb der Familienhülle liegt, auf Exploration
   **und** Holdout.
@@ -106,6 +113,7 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
 | Silbennotation, Glyphengruppe je Silbe (10 Klartexte, H-091) | 5 Kennzahlen zugleich | bestes 56σ | – (Vorhersage schon auf Exploration falsch) |
 | Silbe = Voynich-Wort (10 Klartexte, H-092) | 5 Kennzahlen zugleich, tragend B_in | bestes 11,6σ | – |
 | Lautgetreue Ränder + Voynich-Inneres (14 Klartexte, H-100) | 5 Kennzahlen zugleich, tragend h2 | bestes 11,7σ | – |
+| Vergröberte Lautschrift + Positionsformen (14 Klartexte × 10 k, H-110) | h2 und Starrheit zugleich | bestes 33,7σ | – |
 
 **Reichweite:**
 - Die Aussage gilt für die acht getesteten Sprachen und für Sprachen mit ähnlicher Buchstabenstatistik.
@@ -159,12 +167,12 @@ die Originalverfahren:
    *(Gegenprobe H-073 erledigt: Echte Handschriftzeilen zeigen keine Zeilengebundenheit.)*
 5. *(erledigt, H-100–H-102)* **Lautnahe Wortränder:** bestätigt als Quelle der Wortgrenzen-
    Abhängigkeit, Sandhi-Verse reproduzieren auch die Zeilengebundenheit.
-   **Nächster Schritt:** h2 ≈ 2,1 zusammen mit Starrheit ≈ 0,19 erklären. Kandidaten:
-   - eine Schrift, die Silben oder Laute in **feste Positionsklassen** schreibt (Silbenschrift mit
-     Slot-Grammatik);
-   - eine stark flektierende Sprache mit wenigen Endungen;
-   - Sanskrit-artige Verse in einer Notation mit kleinem Inventar.
-   Jeweils mit lautgetreuen Rändern und gegen dieselben fünf Kennzahlen.
+   *(Iteration 7, H-110)* Vergröberung mit Positionsformen scheitert.
+   **Nächster Schritt:** Woher stammt der Reihenfolge-Gewinn von 1,52 bit? Gesucht ist eine Notation,
+   die Glyphen in **feste Reihenfolge-Klassen** (Slots) schreibt, ohne den Zeichenvorrat zu
+   verkleinern. Ein Beispiel wäre eine Silbe aus Anlaut, Kern und Auslaut, geschrieben in Slot-Ordnung
+   mit Voynichs Slot-Inventaren. Dazu lautgetreue Ränder, gegen dieselben fünf Kennzahlen, mit
+   Zufallskalibrierung.
 6. **F-05 und F-06** (Fable): Wortfolge-Asymmetrie gegen Vergleichskorpora und Zeilenumbruch ohne
    Wortumbruch-Logik, kalibriert an echten Handschriftzeilen.
 7. **Slot-erhaltendes Kopieren** (Nachfolger von H-050/H-051).
@@ -251,5 +259,6 @@ mit großen Abständen (h2, Längenstreuung) und Strukturbefunde mit z > 5 auf d
 | Korpusbeschaffung Iteration 5 (4 Texte) | Opus 5.5 (Subagent) | nicht genau erfasst, ca. 0,1–0,2 Mio. | ca. 1–2 US-$ |
 | Iteration 5 (H-090…092) | lokal | – | – |
 | Iteration 6 (Sanskrit-Download, H-100…102) | lokal | – | – |
+| Iteration 7 (H-110) | lokal | – | – |
 
 Rechenläufe (Permutationen, Bootstraps) liefen lokal.

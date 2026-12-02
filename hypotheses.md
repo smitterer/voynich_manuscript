@@ -1042,3 +1042,49 @@ Korpus `san_verse`: Mahābhārata, Bhīṣmaparvan (Buch 6, mit Bhagavadgītā),
   - der Verlauf von h2(k) und Starrheit(k) je Klartext;
   - B_in bei vergröberter Schrift, besonders für san_verse: bleibt die Sandhi-Abhängigkeit
     oberhalb von 0,144, wenn h2 auf Voynich-Niveau sinkt?
+
+## Ergebnisse Iteration 7 (2026-12-02; `src/test_reduced.py`, `results/h110_instances.csv`, `results/h110.json`)
+
+### H-110 – falsifiziert (P1 und P2)
+- Keine der 140 T1-Instanzen erfüllt P1. Der kleinste Abstand max(|z_h2|, |z_Starrheit|) beträgt
+  33,7σ (Hawaiianisch, k = 14), sonst 38–60σ. Auch von den 700 T2-Zerlegungen erfüllt keine P1.
+  T1 ist nirgends besser als 95 % von T2.
+- Die Holdout-Validierung entfällt, weil keine Instanz P1 oder P2 erfüllt.
+- **Das Muster ist bei allen 14 Klartexten gleich:** Mit kleinerem k sinkt h2, aber die Starrheit
+  steigt zugleich, über Voynichs Wert hinaus. Beispiel Latein:
+
+  | k | h2 | Starrheit |
+  |---:|---:|---:|
+  | ∞ | 3,34 | 0,10 |
+  | 10 | 3,01 | 0,18 |
+  | 8 | 2,81 | 0,23 |
+  | 6 | 2,46 | 0,30 |
+
+  Hawaiianisch bei k = 6: 2,24 / 0,36.
+- **Lesart:** Jede Kurve läuft an Voynich (2,10 / 0,19) vorbei. Wo die Starrheit stimmt, ist h2 um
+  0,8–1,0 bit zu hoch.
+- **Sandhi unter Vergröberung:** san_verse fällt von B_in 0,51 (k = ∞) auf 0,12 (k = 8). Sobald die
+  Schrift grob genug ist, um h2 zu senken, geht die Sandhi-Abhängigkeit verloren.
+
+### Beschreibend, nach dem Ergebnis gerechnet (nicht registriert): woher Voynichs niedriges h2 kommt
+- Gemessen wird h1 (Zeichenvorrat), h2 und h2 nach Mischen der Einheiten **innerhalb** jedes Worts
+  (5 Durchläufe). Der „Reihenfolge-Gewinn“ ist h2_gemischt − h2.
+
+  | Text | h1 | h2 | h2 gemischt | Reihenfolge-Gewinn |
+  |---|---:|---:|---:|---:|
+  | Voynich (EVA) | 3,87 | 2,10 | 3,62 | **1,52** |
+  | lat | 4,02 | 3,24 | 3,89 | 0,65 |
+  | ita | 3,99 | 3,03 | 3,80 | 0,77 |
+  | gmh | 4,14 | 3,08 | 3,93 | 0,84 |
+  | haw | 3,33 | 2,59 | 3,12 | 0,53 |
+  | ita_north | 3,98 | 2,98 | 3,74 | 0,77 |
+  | san_verse | 4,41 | 3,38 | 4,33 | 0,96 |
+  | heb | 4,12 | 3,56 | 3,98 | 0,42 |
+
+- **Voynichs Zeichenvorrat ist nicht klein:** h1 = 3,87, fast so viel wie Latein. Das niedrige h2 kommt
+  fast vollständig aus der **Reihenfolge im Wort**. Der Reihenfolge-Gewinn ist 1,6- bis 3,6-mal so
+  groß wie in jeder getesteten Sprache.
+- Das erklärt, warum Weg 2 scheitert: Vergröberung senkt h1, das bei Voynich gar nicht niedrig ist.
+- Übrig bleibt eine **Reihenfolge-Regel innerhalb des Worts**, die strenger ist als jede getestete
+  Phonotaktik. Sie passt zur bekannten Slot-Grammatik (Zattera). Eine Schrift oder ein Verfahren
+  müsste Glyphen in **feste Reihenfolge-Klassen** schreiben, ohne den Zeichenvorrat zu verkleinern.

@@ -572,3 +572,46 @@ def edge_faithful(words, mode="rank", seed=0):
         mid = list(inner[tuple(w[1:-1])]) if len(w) >= 2 else []
         out.append([first(w)] + mid + [last(w)])
     return out
+
+
+# ---------------------------------------------------------------- Iteration 7 (H-110, 8d0c237)
+
+@lru_cache(None)
+def _voynich_positional():
+    """Voynich EVA units (exploration, ',' as break) by frequency at initial / medial / final
+    position: A and E from words with >= 2 units, M from interior positions of words >= 3."""
+    import voy_text
+    t = voy_text.build("eva", comma_is_space=True)
+    a, m, e = Counter(), Counter(), Counter()
+    for w in t.words:
+        if len(w) >= 2:
+            a[w[0]] += 1
+            e[w[-1]] += 1
+        for u in w[1:-1]:
+            m[u] += 1
+    return tuple(tuple(x for x, _ in c.most_common()) for c in (a, m, e))
+
+
+def reduced_positional(words, k=None, mode="rank", seed=0):
+    """H-110: letter -> class (rank mod k for T1; random surjective partition into k classes for
+    T2; k=None = no merging), class c written as A[c] / M[c] / E[c] by position (one-letter
+    word -> E[c]); cyclic if c exceeds an inventory."""
+    A, Mi, E = _voynich_positional()
+    letters = [x for x, _ in Counter(ch for w in words for ch in w).most_common()]
+    kk = len(letters) if k is None else min(k, len(letters))
+    if mode == "rank":
+        cls = {ch: j % kk for j, ch in enumerate(letters)}
+    else:
+        r = random.Random(seed)
+        lab = list(range(kk)) + [r.randrange(kk) for _ in range(len(letters) - kk)]
+        r.shuffle(lab)
+        cls = dict(zip(letters, lab))
+    out = []
+    for w in words:
+        n = len(w)
+        if n == 1:
+            out.append([E[cls[w[0]] % len(E)]])
+            continue
+        out.append([A[cls[w[0]] % len(A)]] + [Mi[cls[ch] % len(Mi)] for ch in w[1:-1]]
+                   + [E[cls[w[-1]] % len(E)]])
+    return out
