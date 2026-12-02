@@ -9,6 +9,8 @@ Sensitivity = decoys flagged; false-alarm rate = genuine lines flagged.
 
 Images: full-resolution crops from the Beinecke IIIF image service, 2 columns x 4 rows with
 10 % overlap, so glyphs are near native size after the API's downscaling.
+v1 (runs Haiku/Sonnet/Opus of 2026-12-02) leaked the decoy's original line through the
+context fields on 6 of 15 pages; kept as data/tagging/translit_jobs_v1_leaky.json.
 Outputs: data/tagging/translit_jobs.json (for the tagger), data/tagging/translit_key.json
 (answer key; not given to the tagger), data/iiif_crops/<page>/*.jpg (not in git).
 """
@@ -97,7 +99,12 @@ def main():
                 dest = outdir / f"r{r + 1}c{c + 1}.jpg"
                 fetch(f"{base}/pct:{x:.2f},{y:.2f},{w:.2f},{h:.2f}/full/0/default.jpg", dest)
                 tiles.append(str(dest))
-        allp = lines[lines.page == pg].set_index("line_num").text
+        allp = lines[lines.page == pg].set_index("line_num").text.copy()
+        # v2 fix: the neighbour-context of another target line must show the decoy version,
+        # not the original — in v1 the original leaked via line_before/line_after (6 of 15 pages)
+        for it in items:
+            if it["decoy"]:
+                allp.loc[it["line"]] = it["text"]
         nums = list(allp.index)
 
         def ctx(n, d):

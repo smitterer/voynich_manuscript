@@ -1,0 +1,6 @@
+{"page": "f8r", "lines": [
+ {"id": "f8r-L1", "verdict": "obvious_deviation", "word_position": 5, "detail": "Line 2, right of stem: after 'okche' the image shows a two-glyph word 'do' (d + o), not single 'l'. Matches the variant 'okche.do.dchy' in the neighbour field of f8r-L3."},
+ {"id": "f8r-L2", "verdict": "matches", "word_position": null, "detail": "3rd paragraph line 4: chol dchy qokar chl | aiin chean cky char chaiin, 9 words."},
+ {"id": "f8r-L3", "verdict": "matches", "word_position": null, "detail": "Line 1: p-gallows initial word, otshal, chopy | cphol chody shy cfhodar shor, 9 words."},
+ {"id": "f8r-L4", "verdict": "matches", "word_position": null, "detail": "2nd paragraph line 2: daiin cheey teeodan dy | cheocthy oksheo dol dairg."}
+]}

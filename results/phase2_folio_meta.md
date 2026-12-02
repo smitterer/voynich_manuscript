@@ -102,3 +102,36 @@ Folios f2r, f52r, f107v: 9 echte Zeilen und 3 Köder. Details in
   der Anweisung. Inhaltlich ohne Folgen, aber vermerkt.
 
 Verbrauch: ≈ 0,15 Mio. Sonnet-Tokens, zum API-Preis etwa 0,2–0,4 US-$.
+
+## Nachtest mit Opus 5.5 (6 Folios: die 3 von Sonnet + f8r, f23r, f41r)
+
+Details in `results/phase2_translit_spotcheck_opus.md`.
+
+**Designfehler entdeckt:** Im Auftragssatz v1 (`data/tagging/translit_jobs_v1_leaky.json`) stand
+auf 6 von 15 Folios der Original-Wortlaut einer Köderzeile im Kontextfeld (`line_before` /
+`line_after`) einer anderen Zielzeile. Ein Köder ließ sich dort also ohne Bild aufdecken.
+Opus hat bei f8r ausdrücklich darauf verwiesen. Behoben in `src/translit_check_prep.py` (v2):
+Die Kontextfelder zeigen jetzt die Köderfassung, Köder und Lösung bleiben unverändert.
+Die Haiku- und Sonnet-Werte sind davon nicht betroffen. Haiku fand ohnehin keinen Köder, die
+Sonnet-Folios hatten kein Leck.
+
+| Modell | Folios | Köder ohne Leck erkannt (Position richtig) | Fehlalarme auf echten Zeilen | echte Zeilen „passt“ | nicht beurteilbar |
+|---|---:|---:|---:|---:|---:|
+| Haiku 5.5 | 15 | 0/9 | 0/45 | 2/45 | 56/60 |
+| Sonnet 5.5 | 3 | 1/3 (1) | 0/9 | 6/9 | 4/12 |
+| Opus 5.5 | 6 | **3/5 (3)** | **0/18** | 18/18 | 0/24 |
+
+f8r hat Opus ebenfalls erkannt, wegen des Lecks zählt der Treffer hier nicht.
+
+- Opus findet jede Zeile, auch auf der dichten Rezeptseite f107v, und meldet keinen Fehlalarm.
+  Jeder erkannte Köder kam mit der richtigen Wortposition und einer zutreffenden Formbeschreibung.
+- **Anker-Effekt:** Beide verpassten Köder hat Opus in seiner Lesung *bestätigt*. Bei f23r steht
+  „lkaiin“ in seiner Wiedergabe, also genau das eingesetzte Wort, bei f41r „kechy“. Wer die Vorlage
+  sieht, liest sie ins Bild hinein.
+- Trefferquote 3/5 = 60 %, das 95-%-Intervall liegt etwa bei 15–95 %. Belastbar ist die
+  Rangfolge Opus > Sonnet > Haiku, nicht die genaue Rate.
+
+**Folgerung für Phase 4:** Bildprüfungen einzelner Wörter, an denen ein Befund hängt, sind mit
+Opus machbar. Sie müssen aber **blind** laufen: Das Modell bekommt die Bildstelle ohne die
+ZL-Lesung, schreibt das Wort selbst, und erst danach wird verglichen. So entfällt der
+Anker-Effekt. Verbrauch dieses Tests: ≈ 0,2 Mio. Opus-Tokens, etwa 1 US-$.

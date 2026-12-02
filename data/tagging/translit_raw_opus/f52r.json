@@ -1,0 +1,6 @@
+{"page": "f52r", "lines": [
+ {"id": "f52r-L1", "verdict": "matches", "word_position": null, "detail": "Line 5: 7 words left + gallows word right of flower; gallows positions consistent."},
+ {"id": "f52r-L2", "verdict": "obvious_deviation", "word_position": 1, "detail": "Last line (8): after 'or' the 2nd word appears to be an e/ch sequence ending in a descending y-tail (like 'chey/cheey'), not 'chol' ending in l. Rest (dor shey kom s cheey dchom daiin) broadly consistent, 9 words."},
+ {"id": "f52r-L3", "verdict": "matches", "word_position": null, "detail": "Line 6: daiin shedaiin qodal dy chokam otchordy | okchol do."},
+ {"id": "f52r-L4", "verdict": "matches", "word_position": null, "detail": "Line 2: 7 words left + 'otar dl' right of flower; 2nd/3rd words o-/y-initial gallows words, glyph-level only."}
+]}

@@ -1,0 +1,6 @@
+{"page": "f2r", "lines": [
+ {"id": "f2r-L1", "verdict": "obvious_deviation", "word_position": 5, "detail": "Last word (right of the 2nd flower, r1c2) is a bench-gallows word (c+gallows+c...) ending in y-tail, like 'ckholsy'; EVA 'kodaiin' has a free-standing gallows and ends in -aiin. Words 0-4 match."},
+ {"id": "f2r-L2", "verdict": "matches", "word_position": null, "detail": "7 words incl. cthey with bench gallows, short 'y', chor chy ydy and chaiin after the stem."},
+ {"id": "f2r-L3", "verdict": "matches", "word_position": null, "detail": "7 words; otochor al shodaiin | chol dan | ytchaiin dan consistent."},
+ {"id": "f2r-L4", "verdict": "matches", "word_position": null, "detail": "Lower text block, line 3: left part qoky cholaiin shol sheky daiin, right part cthey keol saiin + last word; last word looks s-initial like 'saiin' rather than 'eaiin' (glyph-level only)."}
+]}

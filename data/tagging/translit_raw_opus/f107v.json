@@ -1,0 +1,6 @@
+{"page": "f107v", "lines": [
+ {"id": "f107v-L1", "verdict": "matches", "word_position": null, "detail": "Line starting with plumed p-gallows after 'soral olaiin chor okaiin chkain okaiin'; palar or air kalkal okaiin chpal cheody qopchedy pcholkal opalkam consistent."},
+ {"id": "f107v-L2", "verdict": "matches", "word_position": null, "detail": "Line after 'kaolkar kolkar...'; oraiin sheor qokain cheody qokain otal okaiin olkeeo r ar al oldy consistent."},
+ {"id": "f107v-L3", "verdict": "obvious_deviation", "word_position": 0, "detail": "Line after 'ycheey qokain ockheody...': first word looks like 'daiin' (d + a + iin, ending in n), not 'dcheo' (no ch bench, no final o). Following shaiin okaiin and right half (qokal qokal cheody qokain okchdy dlkal) match; middle qok-word count hard to read at tile seam."},
+ {"id": "f107v-L4", "verdict": "matches", "word_position": null, "detail": "Line after 'tay oaiin okeeody...': orain chol qodaiin odain aiin okain chkaly raiin y kaiin aldy, 11 words, y.kaiin nearly joined."}
+]}
