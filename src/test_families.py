@@ -65,13 +65,14 @@ def specs():
 
 
 HOLDOUT = "--holdout" in sys.argv  # validation: Voynich = holdout only, instances truncated to its size
-MEDIAL = "--r1" in sys.argv  # R-1 robustness: line-medial pairs, position-stratified null
+R2 = "--r2" in sys.argv  # R-2: as R-1 but permutation within (page, length)
+MEDIAL = "--r1" in sys.argv or R2  # R-1 robustness: line-medial pairs, position-stratified null
 
 
 def measure(t: M.Text, n_perm: int, seed: int) -> dict:
     rng = random.Random(seed)
     if MEDIAL:
-        nm = M.neighbours_medial(t, rng, n_perm)
+        nm = M.neighbours_medial(t, rng, n_perm, by_length=R2)
         return dict(h2=M.entropies(t)["h2"], sd_len=M.basic(t)["sd_len"],
                     drep=nm["rep_obs"] - nm["rep_null"], ded=nm["ed_obs"] - nm["ed_null"])
     nb = M.neighbours(t, rng, n_perm)
@@ -131,7 +132,7 @@ def main():
         inst = pd.DataFrame(list(ex.map(run_instance, specs())))
         vpt = pd.DataFrame(list(ex.map(run_voynich_point, VARIANTS)))
         boots = pd.DataFrame(list(ex.map(run_boot, [(v, b) for v in VARIANTS for b in range(N_BOOT)])))
-    sfx = ("_holdout" if HOLDOUT else "") + ("_r1" if MEDIAL else "")
+    sfx = ("_holdout" if HOLDOUT else "") + ("_r2" if R2 else ("_r1" if MEDIAL else ""))
     inst.to_csv(ROOT / f"results/families_instances{sfx}.csv", index=False)
     sig = boots.groupby(["scheme", "comma_split"])[["h2", "drep", "ded", "sd_len"]].std().add_prefix("sigma_")
     vpt = vpt.merge(sig, left_on=["scheme", "comma_split"], right_index=True)

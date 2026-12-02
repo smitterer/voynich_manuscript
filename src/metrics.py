@@ -231,7 +231,7 @@ def slot_coverage(words_eva: list[str]) -> dict:
                 slot_type_share=float(np.mean([bool(ZATTERA.match(c)) for c in types])) if types else float("nan"))
 
 
-def neighbours_medial(t: Text, rng: random.Random, n_perm: int = 200) -> dict:
+def neighbours_medial(t: Text, rng: random.Random, n_perm: int = 200, by_length: bool = False) -> dict:
     """R-1: adjacent pairs within a line, both words neither first nor last of the line
     (lines with >= 4 words); null permutes medial words within the page and puts them back
     into the medial slots. Returns obs and null_mean for repeat rate and normalised edit distance."""
@@ -259,12 +259,24 @@ def neighbours_medial(t: Text, rng: random.Random, n_perm: int = 200) -> dict:
     for _ in range(n_perm):
         perm = {}
         for p, lines in pages.items():
-            flat = [w for ln in lines for w in ln]
-            rng.shuffle(flat)
-            out, k = [], 0
-            for ln in lines:
-                out.append(flat[k:k + len(ln)])
-                k += len(ln)
+            if by_length:  # R-2: permute only among words of equal length (keeps each line's length sequence)
+                slots = {}
+                for li, ln in enumerate(lines):
+                    for wi, w in enumerate(ln):
+                        slots.setdefault(len(w), []).append((li, wi))
+                out = [list(ln) for ln in lines]
+                for L, pos in slots.items():
+                    ws = [lines[li][wi] for li, wi in pos]
+                    rng.shuffle(ws)
+                    for (li, wi), w in zip(pos, ws):
+                        out[li][wi] = w
+            else:
+                flat = [w for ln in lines for w in ln]
+                rng.shuffle(flat)
+                out, k = [], 0
+                for ln in lines:
+                    out.append(flat[k:k + len(ln)])
+                    k += len(ln)
             perm[p] = out
         nulls.append(agg(perm))
     nulls = np.array(nulls)

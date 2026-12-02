@@ -464,3 +464,43 @@ werden wörtlich übernommen. Holm wird über H-061…H-067 angewandt, Permutati
 
 **Nicht registriert (offen für den Bericht):** F-05 braucht denselben Test auf den Vergleichskorpora,
 sonst fehlt die Trennschärfe. F-06 braucht eine Kalibrierung an echten Handschriftzeilen.
+
+## Ergebnisse Iteration 2 (2026-12-02)
+
+### R-2 (`src/test_families.py --r2 [--holdout]`, `results/families_*_r2*`)
+Voynich Δrep / Δed unter N-page×len:
+- Exploration: Δrep −0,0001…+0,0014 (σ ≈ 0,0008), Δed −0,005…−0,014 (σ ≈ 0,002).
+- Holdout: Δrep +0,0008…+0,0031 (σ ≈ 0,0016), Δed **+0,005…−0,007** (σ ≈ 0,006).
+
+Exploration: Einige Ausschlüsse halten knapp (3–5,6σ). **Holdout: kein Δrep- und kein Δed-Ausschluss
+hält** (maximal 2,9σ bei H-012 Δrep). **Nach der R-2-Regel werden alle Wortfolge-Ausschlüsse
+zurückgenommen.** Die Wortfolge-Auffälligkeiten des Voynich-Texts erklären sich im Wesentlichen
+dadurch, dass Wörter ähnlicher Länge nebeneinanderstehen (vgl. F-01). Gegen Klartext-Transformationen
+taugen sie nicht als Ausschlusskriterium.
+
+### Endstand H-010…H-017 (nur Kennzahlen, die auf Exploration **und** Holdout tragen)
+| Familie | Urteil | tragend |
+|---|---|---|
+| H-010 natürliche Sprache (1 Glyphe ≈ 1 Buchstabe) | **ausgeschlossen** | h2 (25σ / 12,9σ) |
+| H-011 einfache Substitution | **ausgeschlossen** | h2 |
+| H-012 Abkürzungssystem | **nicht ausgeschlossen** | h2 nur „berichtet“ registriert; Wortfolge entfällt |
+| H-013 homophone Substitution | **ausgeschlossen** | h2 (75σ / 38σ) |
+| H-014 Verbose Cipher | **ausgeschlossen** | sd_len (37σ / 15,5σ) |
+| H-015 Naibbe | **nicht ausgeschlossen** | – |
+| H-016 Anagramm | **nicht ausgeschlossen** | – |
+| H-017 Codebuch | **nicht ausgeschlossen** | – |
+
+Anmerkung zu H-012: Die realen Abkürzungs-Handschriften liegen bei h2 3,05–3,83, Voynich bei 2,1–2,5.
+Das wäre ein deutlicher Abstand. h2 war für H-012 aber nicht als entscheidend registriert und wird
+deshalb nicht nachträglich zum Kriterium gemacht. Kandidat für eine neue, vorab registrierte Prüfung.
+
+### H-061…H-067 (Holdout, `src/test_fable.py`, `results/fable_holdout.json`; Holm über 7)
+| Hyp. | Holdout | Urteil |
+|---|---|---|
+| H-061 Ähnlichkeitsmaximum bei Abstand 2 | B: Abstand 2 Δned −0,020 (z −4,4), Abstand 1 +0,015 (z +3,5); A: Abstand 2 z −1,7 | **falsifiziert** (A zu schwach; B stützt) |
+| H-062 letzte → erste Glyphe | MI-Überschuss 0,195 bit, z = 34, n = 4.055; Hände 1–3 MI 0,33–0,46 | **nicht falsifiziert (bestätigt)** |
+| H-063 endet am Zeilenumbruch | Überschuss 0,015 bit, z = 0,8, n = 605 | **nicht falsifiziert (bestätigt)** |
+| H-064 Ähnlichkeit zur Zeile darüber | D1: −0,022, z = −4,8; D4: −0,006, z = −0,8 | **nicht falsifiziert (bestätigt)** |
+| H-065 Position in der Zeile | MI-Überschuss 0,0097 bit, z = 5,5; `sh` links/rechts 1,69; `d` 0,05 → 0,10 | **nicht falsifiziert (bestätigt)** |
+| H-066 `p`/`f` in der ersten Zeile, Ersatz für `k`/`t` | (a) +0,143 (z 13), (b) −0,062 (z −2,0); (c) p→k 0,47, p→t 0,41, bester Kontrollwert „p streichen“ 0,38 | **falsifiziert** (Teil c); (a)/(b) repliziert |
+| H-067 Drift oben → unten | 0 von 5 Bedingungen | **falsifiziert** |
