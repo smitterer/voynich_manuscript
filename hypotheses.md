@@ -250,3 +250,40 @@ auch auf dem **Holdout** gilt (Validierung am Projektende).
 - Regel: Ein Wortfolge-Ausschluss aus H-010…H-017 bleibt nur bestehen, wenn er unter R-1 nach
   derselben 3σ-Regel ebenfalls gilt. Andernfalls wird er zurückgenommen. Die Familie bleibt dann nur
   falsifiziert, wenn eine andere entscheidende Kennzahl (h2, sd_len) sie allein trägt.
+
+### Ergebnisse H-010…H-017 und R-1 (2026-12-02; `src/test_families.py`, `results/families_*.csv`)
+
+**Voynich-Werte** (Exploration; Spanne über die 6 Varianten; σ per Seiten-Bootstrap):
+- h2: 2,10–2,54 (σ ≈ 0,02)
+- Δrep: +0,0013…+0,0017 (σ 0,0006), unter R-1 +0,0020…+0,0025
+- Δed: −0,0106…−0,0169 (σ ≈ 0,0017), unter R-1 −0,0104…−0,0190
+- sd_len: 1,42–1,84
+
+**Hüllen der Familien** (alle Instanzen) und kleinster Abstand des Voynich-Werts in σ, Standard / R-1:
+
+| Familie | Instanzen | h2-Hülle | Δrep-Hülle | Δed-Hülle | entscheidender Abstand | Urteil |
+|---|---:|---|---|---|---|---|
+| H-010 natürlich | 8 | 3,03–3,83 | −0,016…−0,004 | +0,002…+0,019 | h2 25σ, Δrep 8,7/6,9σ, Δed 7,4/6,0σ | **falsifiziert** |
+| H-011 Substitution | 8 | wie H-010 | wie H-010 | wie H-010 | wie H-010 | **falsifiziert** |
+| H-012 Abkürzungen | 3 | 3,05–3,83 | −0,016…−0,006 | +0,006…+0,018 | Δrep 12,5/9,4σ, Δed 9,7/7,6σ | **falsifiziert** |
+| H-013 homophon | 48 | 4,04–5,94 | −0,004…−0,0001 | −0,0002…+0,007 | h2 75σ, Δed 6,1/4,5σ (Δrep nur 2,4/2,5σ) | **falsifiziert** |
+| H-014 Verbose | 16 | 1,97–3,05 | −0,017…−0,004 | +0,005…+0,020 | Δrep 8,6/6,9σ, Δed 9,0/6,7σ, sd_len 37σ | **falsifiziert** |
+| H-015 Naibbe | 24 | 2,04–2,12 | −0,003…−0,0014 | −0,002…+0,006 | Δrep 4,7/4,0σ, Δed 5,2/4,0σ | **falsifiziert** |
+| H-016 Anagramm | 32 | 2,56–4,39 | −0,017…−0,001 | +0,003…+0,021 | Δrep 3,4/3,2σ, Δed 8,0/6,1σ | **falsifiziert** |
+| H-017 Codebuch | 16 | 1,92–2,25 | −0,017…−0,004 | (−0,001…+0,019) | Δrep 8,7/7,0σ | **falsifiziert** |
+
+**Bedeutung:**
+- Unter den registrierten Instanzen erzeugt **keine** Transformation eines natürlichen Klartexts, ob
+  Wort für Wort oder Buchstabe für Buchstabe, gleichzeitig mehr Wiederholungen als zufällig (Δrep > 0)
+  und ähnlichere Nachbarwörter als zufällig (Δed < 0). Die Voynich-Folge zeigt beides. Das gilt auch,
+  wenn man nur Wortpaare aus der Zeilenmitte betrachtet (R-1), Positionseffekte erklären es also
+  nicht.
+- Naibbe und Codebuch treffen h2, verfehlen aber die Wortfolge.
+
+**Reichweite** (was *nicht* ausgeschlossen ist):
+- Klartexte mit anderer Wortfolge-Statistik als unsere 8 Prosatexte, etwa Listen, Litaneien oder Tabellen.
+- Chiffren, die die *Chiffretext*-Wortfolge selbst beeinflussen, etwa mit Zustand, Schlüsselfortschritt
+  oder Kopieren aus dem vorherigen Chiffretext.
+- Kunstsprachen.
+
+**Status:** Ausschluss auf dem Explorationsteil; die Holdout-Validierung steht aus.
