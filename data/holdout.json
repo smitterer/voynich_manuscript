@@ -1,0 +1,121 @@
+{
+ "created": "2026-12-02",
+ "seed": 20261202,
+ "step": 5,
+ "offset": 3,
+ "method": "systematic stratified sampling over leaves sorted by (section|currier|hand, seeded key)",
+ "source": "data/raw/translit/ZL3b-n.txt",
+ "source_sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+ "n_leaves": 101,
+ "n_holdout_leaves": 18,
+ "holdout_word_share": 0.1737,
+ "min_stratum": 3,
+ "not_validatable_strata": [
+  "Herbal|B|3",
+  "Herbal|none|3",
+  "Kosmo|B|2",
+  "Kosmo|none|1",
+  "Kosmo|none|4",
+  "Rezepte|A|3"
+ ],
+ "holdout_leaves": [
+  "f1",
+  "f5",
+  "f9",
+  "f13",
+  "f14",
+  "f19",
+  "f30",
+  "f33",
+  "f39",
+  "f42",
+  "f66",
+  "f67",
+  "f75",
+  "f80",
+  "f90",
+  "f102",
+  "f106",
+  "f116"
+ ],
+ "strata": [
+  {
+   "stratum": "Astro|none|4",
+   "leaves": 5,
+   "holdout": 1,
+   "words": 2213
+  },
+  {
+   "stratum": "Balneo|B|2",
+   "leaves": 10,
+   "holdout": 2,
+   "words": 6957
+  },
+  {
+   "stratum": "Herbal|A|1",
+   "leaves": 47,
+   "holdout": 9,
+   "words": 8278
+  },
+  {
+   "stratum": "Herbal|B|2",
+   "leaves": 10,
+   "holdout": 2,
+   "words": 2361
+  },
+  {
+   "stratum": "Herbal|B|3",
+   "leaves": 2,
+   "holdout": 0,
+   "words": 535
+  },
+  {
+   "stratum": "Herbal|B|5",
+   "leaves": 3,
+   "holdout": 1,
+   "words": 842
+  },
+  {
+   "stratum": "Herbal|none|3",
+   "leaves": 1,
+   "holdout": 0,
+   "words": 48
+  },
+  {
+   "stratum": "Kosmo|B|2",
+   "leaves": 1,
+   "holdout": 0,
+   "words": 2395
+  },
+  {
+   "stratum": "Kosmo|none|1",
+   "leaves": 1,
+   "holdout": 0,
+   "words": 285
+  },
+  {
+   "stratum": "Kosmo|none|4",
+   "leaves": 2,
+   "holdout": 0,
+   "words": 875
+  },
+  {
+   "stratum": "Pharma|A|1",
+   "leaves": 6,
+   "holdout": 1,
+   "words": 2589
+  },
+  {
+   "stratum": "Rezepte|A|3",
+   "leaves": 1,
+   "holdout": 0,
+   "words": 753
+  },
+  {
+   "stratum": "Rezepte|B|3",
+   "leaves": 12,
+   "holdout": 2,
+   "words": 10895
+  }
+ ]
+}
