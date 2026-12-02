@@ -213,6 +213,11 @@ auch auf dem **Holdout** gilt (Validierung am Projektende).
   10.000 Ziehungen; Holm über die Hände mit ≥ 5 Formen.
 - Vorhersage: Reinheit größer als im Nullmodell mit p_Holm < 0,05 in mindestens einer Hand.
 - Falsifikation: in keiner Hand.
+- Ergebnis (2026-12-02, `results/labels_followup.json`): Hand 4: 63 Formen, Reinheit 0,46 gegen 0,46
+  (p = 0,55). Hand 1: 10 Formen, 0,70 gegen 0,72. Hand 2: 5 Formen, 0,20 gegen 0,33.
+  **H-043 falsifiziert.** Seitenübergreifend sind wiederkehrende Label-Wörter nicht an den Bildtyp
+  gebunden. Der positive H-042-Befund war ein Seiteneffekt. Damit liefern die Label-Wortformen keinen
+  belegbaren Einstieg für Cribs über Bildtypen.
 
 ## H-044: Labels sind zusammengeschriebene Wortfolgen (deshalb nicht slot-konform)
 
@@ -225,3 +230,7 @@ auch auf dem **Holdout** gilt (Validierung am Projektende).
 - Vorhersage: Der Label-Anteil liegt über dem 95-%-Quantil der Stichproben.
 - Falsifikation: Er liegt nicht darüber. Dann reicht „zusammengeschrieben“ als Erklärung für H-040
   nicht aus.
+- Ergebnis (2026-12-02): 384 nicht konforme Labels, davon trennbar **0,826**. Absatz-Stichproben:
+  Mittel 0,854, 95-%-Quantil 0,880. **H-044 falsifiziert.** Labels sind nicht häufiger
+  zusammengeschrieben als Fließtextwörter. Warum Labels von der Wortgrammatik abweichen, ist
+  weiter offen.

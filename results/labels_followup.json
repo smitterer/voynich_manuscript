@@ -1,0 +1,41 @@
+{
+ "H-043": {
+  "per_hand": [
+   {
+    "hand": "1",
+    "forms": 10,
+    "items": 22,
+    "purity_obs": 0.7,
+    "purity_null": 0.72174,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "hand": "2",
+    "forms": 5,
+    "items": 11,
+    "purity_obs": 0.2,
+    "purity_null": 0.33316,
+    "p": 0.8986101389861014,
+    "p_holm": 1.0
+   },
+   {
+    "hand": "4",
+    "forms": 63,
+    "items": 156,
+    "purity_obs": 0.4603174603174603,
+    "purity_null": 0.4589666666666666,
+    "p": 0.545045495450455,
+    "p_holm": 1.0
+   }
+  ],
+  "falsified": true
+ },
+ "H-044": {
+  "label_nonconforming": 384,
+  "separable_share_labels": 0.8255208333333334,
+  "separable_share_par_mean": 0.8536171875,
+  "par_q95": 0.8802083333333334,
+  "falsified": true
+ }
+}
