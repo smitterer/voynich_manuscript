@@ -504,3 +504,51 @@ deshalb nicht nachträglich zum Kriterium gemacht. Kandidat für eine neue, vora
 | H-065 Position in der Zeile | MI-Überschuss 0,0097 bit, z = 5,5; `sh` links/rechts 1,69; `d` 0,05 → 0,10 | **nicht falsifiziert (bestätigt)** |
 | H-066 `p`/`f` in der ersten Zeile, Ersatz für `k`/`t` | (a) +0,143 (z 13), (b) −0,062 (z −2,0); (c) p→k 0,47, p→t 0,41, bester Kontrollwert „p streichen“ 0,38 | **falsifiziert** (Teil c); (a)/(b) repliziert |
 | H-067 Drift oben → unten | 0 von 5 Bedingungen | **falsifiziert** |
+
+---
+
+# Iteration 3 (registriert 2026-12-02, vor jeder Berechnung)
+
+## H-070: Keine Familie erzeugt die Wortgrenzen-Abhängigkeit innerhalb der Zeile (Signatur aus H-062)
+
+- Statistik B = MI-Überschuss (bit) zwischen letzter Einheit von Wort i und erster Einheit von Wort i+1,
+  Mittelwörter derselben Zeile (Zeilen ≥ 4 Wörter), gegen N-line (die ersten Einheiten der Nachfolger
+  werden innerhalb der Zeile permutiert, 200 Ziehungen).
+- Einheiten:
+  - Voynich: EVA, GLYPH_V1, GLYPH_V2 × Komma getrennt/verbunden (6 Varianten).
+  - Familien mit EVA-Ausgabe (Verbose, Naibbe, Codebuch): dieselbe Tokenisierung wie die jeweilige
+    Voynich-Variante.
+  - Buchstaben-Familien: Buchstaben.
+  - Die Hülle wird je Tokenisierung gebildet.
+- Familien und Instanzen: H-010…H-017 wie registriert (inklusive Naibbe-Abweichung). Pseudo-Zeilen wie
+  bisher.
+- σ per Seiten-Bootstrap (100 × 30).
+- Regel: Familie f ist ausgeschlossen, wenn B(Voynich) in allen 6 Varianten mehr als 3σ **über** dem
+  Hüllenmaximum liegt, auf Exploration **und** Holdout (Hüllen in Holdout-Größe).
+- Freiheitsgrade: keine neuen.
+
+## H-072: Greshkos Naibbe-Tabellen passen besser als Zufallstabellen gleicher Bauart
+
+- Zufallstabellen (100 Stück, Seeds 1–100), Bauart wie bei Greshko: 6 Alphabete × 23 Buchstaben.
+  - Je ein Unigramm-Wort: zufällige Voynich-Wortform, gewichtet nach Häufigkeit, unter den Formen mit
+    ≥ 5 Vorkommen im Explorationsteil.
+  - Je ein Präfix und ein Suffix: Zerlegung einer zufälligen solchen Wortform an einer zufälligen
+    Glyphengrenze. Präfix = vorderer, Suffix = hinterer Teil.
+- Chiffretext aus lat und ita, Deck 78, Spacing „Standard“, Länge wie der Explorationsteil.
+- Maß: max |z| über h2, Starrheit, sd_len, Ø Länge und MSTTR (EVA) gegen die Voynich-Exploration
+  (σ aus `results/generators_voynich.json`).
+- Vorhersage: Greshkos Tabellen haben ein kleineres max |z| als 95 % der Zufallstabellen, je Klartext.
+- Falsifikation: Greshkos Wert liegt nicht unter dem 5-%-Quantil. Dann erklärt der Mechanismus mit
+  Voynich-Bausteinen die Nähe allein, und Greshkos Tabellen sind kein zusätzlicher Beleg.
+
+## H-073: Die Zeilengebundenheit (H-062/H-063) gibt es in echten lateinischen Handschriftzeilen nicht
+
+- Daten: lat_abbr mit echten Handschriftzeilen (CREMMA), Buchstaben als Einheiten.
+- Statistik: B wie in H-070 (in der Zeile) und B_LB über Zeilenumbrüche (letztes Wort von Zeile n → erstes
+  Wort von Zeile n+1, gleiche Handschriftseite). Nullmodell: erste Wörter innerhalb der Seite permutiert,
+  je 1.000 Ziehungen.
+- Vorhersage: Für lat_abbr gilt nicht zugleich „B signifikant > 0 und B_LB ≈ 0“. Konkret: Entweder
+  ist B ≤ 0,02 bit, oder B_LB ist nicht kleiner als 50 % von B.
+- Falsifikation: B > 0,02 bit (p < 0,01) **und** B_LB < 50 % von B. Dann ist die Zeilengebundenheit eine
+  allgemeine Eigenschaft von Handschriftzeilen, etwa durch Abkürzungen am Zeilenende, und kein
+  Voynich-Spezifikum.
