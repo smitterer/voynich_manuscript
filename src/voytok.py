@@ -18,9 +18,11 @@ from __future__ import annotations
 
 import re
 
-SCHEMES = ("eva", "glyph")
+SCHEMES = ("eva", "glyph", "glyph2")
 
 GLYPH_V1 = re.compile(r"c[tkpf]h|[cs]h|a?i{1,3}[nrlm]|.", re.S)
+# GLYPH_V2 (registered for Phase 4): V1 plus 'eee', 'ee' and 'qo' as single units
+GLYPH_V2 = re.compile(r"c[tkpf]h|[cs]h|a?i{1,3}[nrlm]|eee|ee|qo|.", re.S)
 
 
 def units(word: str, scheme: str) -> list[str]:
@@ -28,6 +30,8 @@ def units(word: str, scheme: str) -> list[str]:
         return list(word)
     if scheme == "glyph":
         return GLYPH_V1.findall(word)
+    if scheme == "glyph2":
+        return GLYPH_V2.findall(word)
     raise ValueError(scheme)
 
 

@@ -143,6 +143,10 @@ auch auf dem **Holdout** gilt (Validierung am Projektende).
 - Instanzen: 8 Klartexte × Deck {52, 78} × 2 Seeds (Spacing „Standard“).
 - Entscheidend: Δrep, Δed.
 - Freiheitsgrade: 6 Alphabete × 23 Buchstaben × Präfix/Suffix (Greshkos Tabellen), Deck, Spacing.
+- **Abweichung (2026-12-02, beim ersten Lauf bemerkt, vor jedem Ergebnis):** Greshkos Tabellen kodieren
+  nur das lateinische 23-Buchstaben-Alphabet. Hebräisch und Arabisch ergäben leeren Chiffretext; eine
+  Umschrift wäre ein zusätzlicher, nicht registrierter Freiheitsgrad. Instanzen deshalb nur für die
+  6 Klartexte in lateinischer Schrift: 6 × 2 Decks × 2 Seeds = 24.
 
 ## H-016: Anagramm-Chiffre (Buchstaben innerhalb jedes Worts umgestellt)
 - Instanzen: 8 Klartexte × {zufällige Permutation je Token, feste alphabetische Sortierung} × 2 Seeds.
@@ -161,6 +165,11 @@ auch auf dem **Holdout** gilt (Validierung am Projektende).
   gleiche Größe **und gleiche Wortlängenverteilung**, gezogen durch Schichtung nach Länge.
 - Falsifikation: Slot-Anteil **oder** Starrheit außerhalb des 99-%-Intervalls.
 - Freiheitsgrade: keine zusätzlichen.
+- Ergebnis (2026-12-02, `src/test_labels.py`, `results/labels_tests.json`): 940 Label-Tokens.
+  Slot-Anteil **0,576** (99-%-Intervall 0,757–0,814), Starrheit **0,148** (0,175–0,191).
+  **H-040 falsifiziert:** Labels folgen nicht derselben Wortgrammatik wie der Fließtext. Ein
+  anderes Vokabular allein erklärt das nicht. Prüfbare Alternativen: zusammengeschriebene Wortfolgen
+  (H-044) oder ein anderes Notationssystem.
 
 ## H-041: Labeltypen tragen Kategorie-Information in der Wortform (innerhalb derselben Hand)
 - Daten: Label-Loci des Explorationsteils mit ZL-Locus-Typ. Drei Vergleiche, jeweils innerhalb einer Hand:
@@ -175,6 +184,11 @@ auch auf dem **Holdout** gilt (Validierung am Projektende).
 - Falsifikation: kein Test erfüllt das.
 - Hinweis: Ein positives Ergebnis kann auch eine Schreibkonvention sein (z. B. `ot-` bei Sternen). Es
   ist eine notwendige, keine hinreichende Voraussetzung für Cribs.
+- Ergebnis (2026-12-02): Hand 1, Lc gegen Lf, Längenklasse: Überschuss 0,051 bit, p_Holm = 0,003 → erfüllt.
+  Hand 4, erste Einheit: Überschuss 0,021 bit, p_Holm = 0,022 → signifikant, aber unter der Schwelle.
+  Alle übrigen Tests liegen nahe null. **H-041 knapp nicht falsifiziert**, und zwar allein durch die
+  Länge der Gefäß- gegenüber den Fragment-Labels (Hand 1). Das ist ein schwacher Beleg: Die Länge kann
+  auch das Layout widerspiegeln, denn Gefäß-Labels stehen im Kopf der Gefäße.
 
 ## H-042: Wiederkehrende Label-Wörter sind an einen Illustrationstyp gebunden
 - Daten: Label-Wortformen mit ≥ 2 Vorkommen im Explorationsteil.
@@ -183,3 +197,31 @@ auch auf dem **Holdout** gilt (Validierung am Projektende).
 - Vorhersage: Reinheit größer als im Nullmodell, p < 0,05 (einseitig).
 - Falsifikation: p ≥ 0,05. Ist die Hand mit dem Typ fast deckungsgleich, ist der Test nur innerhalb
   der Hand aussagekräftig. Dann wird je Hand berichtet und nach Holm korrigiert.
+- Ergebnis (2026-12-02): Hand 4: 73 wiederkehrende Formen, Reinheit 0,53 gegen Null 0,33,
+  p_Holm = 0,0006. Hand 1: 15 Formen, 0,80 gegen 0,51, p_Holm = 0,027. Hand 2: 6 Formen, n.s.
+  **H-042 nicht falsifiziert.** **Schwäche des registrierten Nullmodells:** Es kontrolliert die Seite
+  nicht. Wiederholungen auf derselben Seite, die meist nur einen Typ trägt, blähen die Reinheit auf.
+  Der schärfere Test folgt als H-043.
+
+## H-043: Wie H-042, aber nur seitenübergreifende Wiederkehr
+
+- Registriert: 2026-12-02 nach H-042, zur Behebung von dessen Nullmodell-Schwäche.
+- Daten: Label-Wortformen, die auf ≥ 2 verschiedenen Seiten derselben Hand vorkommen. Jede
+  (Form, Seite)-Kombination zählt einmal, mit dem Locus-Typ ihres ersten Vorkommens auf der Seite.
+- Statistik: Reinheit wie in H-042, über diese Formen.
+- Nullmodell: Typen über die deduplizierten (Form, Seite)-Einträge derselben Hand permutiert,
+  10.000 Ziehungen; Holm über die Hände mit ≥ 5 Formen.
+- Vorhersage: Reinheit größer als im Nullmodell mit p_Holm < 0,05 in mindestens einer Hand.
+- Falsifikation: in keiner Hand.
+
+## H-044: Labels sind zusammengeschriebene Wortfolgen (deshalb nicht slot-konform)
+
+- Registriert: 2026-12-02 nach H-040.
+- Definition „trennbar“: Ein nicht slot-konformes Wort (Zattera-Alphabet) lässt sich an einer Stelle
+  in zwei Teile von je ≥ 2 Zeichen zerlegen, die beide slot-konform sind.
+- Vergleich: Anteil trennbarer Wörter unter den nicht konformen Label-Tokens gegen denselben Anteil
+  unter nicht konformen Absatz-Tokens **gleicher Längenverteilung** (1.000 längengeschichtete
+  Stichproben).
+- Vorhersage: Der Label-Anteil liegt über dem 95-%-Quantil der Stichproben.
+- Falsifikation: Er liegt nicht darüber. Dann reicht „zusammengeschrieben“ als Erklärung für H-040
+  nicht aus.

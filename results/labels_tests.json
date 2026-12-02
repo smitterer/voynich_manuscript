@@ -1,0 +1,163 @@
+{
+ "H-040": {
+  "n_labels": 940,
+  "slot_obs": 0.5761589403973509,
+  "slot_99": [
+   0.7570192874892588,
+   0.8140584591084591
+  ],
+  "rigidity_obs": 0.14751574901642991,
+  "rigidity_99": [
+   0.17505059722944788,
+   0.1910824449479907
+  ],
+  "falsified": true
+ },
+ "H-041": {
+  "tests": [
+   {
+    "group": "Hand 4",
+    "feature": "first_unit",
+    "n": 610,
+    "types": {
+     "Ls": 67,
+     "L0": 199,
+     "Lz": 344
+    },
+    "mi_obs": 0.09919384465373748,
+    "mi_null": 0.07807736473822481,
+    "excess": 0.021116479915512673,
+    "p": 0.004399560043995601,
+    "p_holm": 0.021997800219978006,
+    "meets_prediction": false
+   },
+   {
+    "group": "Hand 4",
+    "feature": "length_class",
+    "n": 610,
+    "types": {
+     "Ls": 67,
+     "L0": 199,
+     "Lz": 344
+    },
+    "mi_obs": 0.017631954230405998,
+    "mi_null": 0.01813309422649675,
+    "excess": -0.0005011399960907527,
+    "p": 0.45755424457554245,
+    "p_holm": 1.0,
+    "meets_prediction": false
+   },
+   {
+    "group": "Hand 2",
+    "feature": "first_unit",
+    "n": 80,
+    "types": {
+     "Ln": 33,
+     "Lt": 47
+    },
+    "mi_obs": 0.069376678394744,
+    "mi_null": 0.07565061806810024,
+    "excess": -0.006273939673356238,
+    "p": 0.6262373762623737,
+    "p_holm": 1.0,
+    "meets_prediction": false
+   },
+   {
+    "group": "Hand 2",
+    "feature": "length_class",
+    "n": 80,
+    "types": {
+     "Ln": 33,
+     "Lt": 47
+    },
+    "mi_obs": 0.015189032712233229,
+    "mi_null": 0.0432240037068276,
+    "excess": -0.02803497099459437,
+    "p": 0.8486151384861513,
+    "p_holm": 1.0,
+    "meets_prediction": false
+   },
+   {
+    "group": "Hand 1",
+    "feature": "first_unit",
+    "n": 204,
+    "types": {
+     "Lc": 27,
+     "Lf": 177
+    },
+    "mi_obs": 0.08004401485975486,
+    "mi_null": 0.04631002119996787,
+    "excess": 0.03373399365978699,
+    "p": 0.03519648035196481,
+    "p_holm": 0.14078592140785923,
+    "meets_prediction": false
+   },
+   {
+    "group": "Hand 1",
+    "feature": "length_class",
+    "n": 204,
+    "types": {
+     "Lc": 27,
+     "Lf": 177
+    },
+    "mi_obs": 0.05850425345225147,
+    "mi_null": 0.007140070323696694,
+    "excess": 0.05136418312855478,
+    "p": 0.0004999500049995,
+    "p_holm": 0.0029997000299970002,
+    "meets_prediction": true
+   }
+  ],
+  "falsified": false
+ },
+ "H-042": {
+  "per_hand": [
+   {
+    "hand": "1",
+    "n_label_tokens": 236,
+    "recurring_forms": 15,
+    "type_counts": {
+     "Lp": 1,
+     "L0": 29,
+     "Lx": 2,
+     "Lc": 27,
+     "Lf": 177
+    },
+    "purity_obs": 0.8,
+    "purity_null": 0.5105933333333333,
+    "p": 0.013498650134986502,
+    "p_holm": 0.026997300269973004
+   },
+   {
+    "hand": "2",
+    "n_label_tokens": 89,
+    "recurring_forms": 6,
+    "type_counts": {
+     "L0": 9,
+     "Ln": 33,
+     "Lt": 47
+    },
+    "purity_obs": 0.3333333333333333,
+    "purity_null": 0.3419833333333333,
+    "p": 0.6777322267773223,
+    "p_holm": 0.6777322267773223
+   },
+   {
+    "hand": "4",
+    "n_label_tokens": 611,
+    "recurring_forms": 73,
+    "type_counts": {
+     "Ls": 67,
+     "La": 1,
+     "L0": 199,
+     "Lz": 344
+    },
+    "purity_obs": 0.5342465753424658,
+    "purity_null": 0.32837123287671227,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.0005999400059994001
+   }
+  ],
+  "falsified": false
+ }
+}

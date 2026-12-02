@@ -308,3 +308,46 @@ def syllables(words, n_words: int, rng: random.Random):
             lens.append(len(s))
     items, weights = list(inv), list(inv.values())
     return [list("".join(rng.choices(items, weights=weights, k=rng.choice(lens)))) for _ in range(n_words)]
+
+
+# ---------------------------------------------------------------- Phase 4 additions
+
+def anagram_random(words, rng):
+    """Letters of every token permuted at random (independently per token)."""
+    return [rng.sample(list(w), len(w)) for w in words]
+
+
+def anagram_sorted(words, rng=None):
+    """Letters of every word in fixed (Unicode) sorted order."""
+    return [sorted(w) for w in words]
+
+
+def verbose_random(words, rng):
+    """Verbose cipher with a random (not frequency-coupled) letter -> cluster assignment."""
+    alpha = sorted({c for w in words for c in w})
+    cl = _voynich_clusters()
+    m = {c: cl[rng.randrange(len(cl))] for c in alpha}
+    return [list("".join(m[c] for c in w)) for w in words]
+
+
+@lru_cache(None)
+def _voynich_types_by_freq():
+    import voy_text
+    t = voy_text.build("eva")
+    return tuple("".join(w) for w, _ in Counter(t.words).most_common())
+
+
+def codebook(words, rng, shuffle_block: int = 0):
+    """Nomenclator: plaintext word types mapped to Voynich word forms by frequency rank
+    (most frequent -> most frequent). shuffle_block > 0 shuffles within rank blocks.
+    Plaintext types beyond the Voynich vocabulary get Voynich forms re-used cyclically."""
+    vt = list(_voynich_types_by_freq())
+    pt = [w for w, _ in Counter("".join(x) for x in words).most_common()]
+    target = vt[:]
+    if shuffle_block:
+        for i in range(0, len(target), shuffle_block):
+            blk = target[i:i + shuffle_block]
+            rng.shuffle(blk)
+            target[i:i + shuffle_block] = blk
+    m = {w: target[i % len(target)] for i, w in enumerate(pt)}
+    return [list(m["".join(x)]) for x in words]
