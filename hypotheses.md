@@ -597,3 +597,58 @@ Bauart. Die Nähe von Naibbe zu den Zeichenkennzahlen stammt also wesentlich aus
 Tabellen-Entwurf, nicht aus dem Mechanismus. Auch Greshkos Tabellen bleiben 7–11σ von Voynich entfernt
 (Starrheit, sd_len, Ø Länge, MSTTR). Für das Urteil über die Familie ist das ohne Folgen, sie ist über
 H-070 bereits ausgeschlossen.
+
+---
+
+# Iteration 4 (registriert 2026-12-02, vor Beschaffung und Berechnung der neuen Korpora)
+
+**Gemeinsame Größe:**
+- B_in = MI-Überschuss letzte → erste Einheit über Mittelwort-Paare derselben Zeile (wie H-070).
+- B_lb = derselbe Überschuss über Zeilenumbrüche: letztes Wort von Zeile n → erstes Wort von Zeile n+1,
+  innerhalb derselben Seite bzw. desselben Abschnitts; Nullmodell: erste Wörter innerhalb der Seite
+  permutiert.
+- **R = B_lb / B_in**, nur definiert, wenn B_in ≥ 0,02 bit.
+- Voynich: 6 Varianten, σ(R) per Seiten-Bootstrap (100 × 30), Exploration und Holdout.
+
+**Bekannt vor der Registrierung:**
+- Voynich-Holdout B_in 0,195 und B_lb 0,015 (H-063); Exploration B_lb ≈ 0,003 (F-04).
+- lat_abbr R = 0,75 (H-073).
+- Diese Werte sind nicht blind.
+
+## H-080: Keine wortinterne Transformation fortlaufender Prosa in Handschriftzeilen erreicht Voynichs R
+- **Familie:** Prosa, fortlaufend geschrieben in echten Handschriftzeilen (Zeilenumbruch = Platzende,
+  nicht Sinneinheit), danach wortintern transformiert:
+  - identisch (natürlich, auch mit Abkürzungen)
+  - einfache Substitution
+  - Homophonie (Faktor 2)
+  - randerhaltendes Anagramm (H-083)
+- **Instanzen:** Alle Korpora mit echten Handschriftzeilen und Seitenzuordnung: lat_abbr sowie
+  mindestens ein zweites, in Iteration 4 beschafftes diplomatisches Prosakorpus. Je
+  Transformation 2 Seeds.
+- **Regel:** Die Familie ist ausgeschlossen, wenn Voynich-R in allen 6 Varianten mehr als 3σ **unter**
+  dem Hüllenminimum liegt, auf Exploration **und** Holdout.
+- **Bedeutung bei Ausschluss:** Ein Klartext in fortlaufender Prosa ist mit wortinterner Kodierung
+  nicht vereinbar, auch nicht als Abkürzungssystem (H-012).
+- **Reichweite:** Klartexte in Listen-, Eintrags- oder Versform sind davon nicht betroffen (→ H-081).
+  Ebenso wenig Chiffren mit zeilenweisem Zustand.
+
+## H-081: Texte, deren Zeile eine Sinneinheit ist (Vers, Glossar- bzw. Listeneintrag), erreichen Voynichs niedriges R
+- **Instanzen:** mindestens ein Verstext und ein Glossar oder eine Liste, je eine Einheit pro Zeile, als
+  natürlicher Text sowie unter einfacher Substitution.
+- **Vorhersage:** Mindestens ein solcher Text hat R ≤ 0,30 bei B_in ≥ 0,02.
+- **Falsifikation:** Kein Text erreicht R ≤ 0,30. Dann erklärt auch eine Sprache in Eintragsform die
+  Zeilengebundenheit nicht. Gestärkt wären in diesem Fall zeilenweise erzeugte Texte, also
+  Generatoren oder Zustand mit Rücksetzung je Zeile.
+- **Hinweis:** Ein Bestehen zeigt nur Vereinbarkeit. Zugleich müssen h2, Starrheit und sd_len passen,
+  das wird berichtet.
+
+## H-082: Der h2-Ausschluss natürlicher Sprache (H-010) gilt auch für eine Sprache mit kleinem Lautinventar
+- **Instanz:** Hawaiianisch, Prosa, ≥ 28.566 Wörter, Buchstaben als Einheiten. Okina und Kahakō
+  bleiben erhalten, wie sie im Text stehen. Falls die Vorlage sie nicht kennt, wird berichtet.
+- **Falsifikation:** h2(Hawaiianisch, gleiche Wortzahl) ≤ 2,54 + 3 · 0,02 (= Voynich-Maximum der 6
+  Varianten plus 3σ). Dann reicht h2 allein nicht, um natürliche Sprache auszuschließen.
+- **Berichtet werden zusätzlich:** Starrheit, sd_len, B_in und R in Pseudo-Zeilen.
+
+## H-083: Randerhaltendes Anagramm (erster und letzter Buchstabe fest, Inneres zufällig umgestellt)
+- **Instanzen:** alle 8 bisherigen Klartexte × 2 Seeds, Pseudo-Zeilen.
+- **Regel:** wie H-070 (B). Außerdem geht die Familie in H-080 ein (R auf echten Handschriftzeilen).
