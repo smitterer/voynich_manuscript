@@ -50,9 +50,16 @@ VOWELS = set("aeiouyàèéìòùáíóúâêîôûäëïöü")
 
 # ---------------------------------------------------------------- natural corpora
 
+KEEP_SYMBOLS = {"⁊"}  # Tironian et (category Po) is a word/sign in abbreviated Latin
+
+
 def normalise_word(w: str) -> str:
+    """Lower-case, NFC; keep letters (L*), combining marks (M*: abbreviation macrons/tildes in
+    diplomatic transcriptions; Hebrew/Arabic corpora are already stripped of vowel marks),
+    private-use MUFI characters (Co) and the Tironian et. Drops punctuation and digits."""
     w = unicodedata.normalize("NFC", w.lower())
-    return "".join(ch for ch in w if unicodedata.category(ch).startswith("L"))
+    return "".join(ch for ch in w if unicodedata.category(ch)[0] in "LM"
+                   or unicodedata.category(ch) == "Co" or ch in KEEP_SYMBOLS)
 
 
 def load_words(lang: str) -> list[str]:

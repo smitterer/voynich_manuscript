@@ -56,4 +56,29 @@ Alle 227 ZL-Seiten sind abgedeckt.
 
 ## Vergleichskorpora (Phase 3)
 
-(werden hier mit Quelle, Edition, Lizenz und Prüfsumme eingetragen)
+Bereinigte Texte unter `corpora/<code>.txt`. Den vollständigen Nachweis (URL, Edition,
+Prüfsummen, Bereinigungsschritte, Vorbehalte) enthält `corpora/SOURCES.json`. Neu erzeugbar mit
+`src/corpora/fetch_<code>.py` und `src/corpora/build_sources.py`. Die Rohdownloads unter
+`raw/corpora/` sind nicht im Git.
+
+| Code | Text | Entstehung | Wörter | Lizenz der Vorlage |
+|---|---|---|---:|---|
+| lat | Hildegard von Bingen, *Physica* (Migne PL 197) | um 1150–58 | 75.383 | gemeinfrei |
+| ita | *Il libro di Sidrach* (Bartoli 1868, Gutenberg #44549) | spätes 13./frühes 14. Jh. | 94.622 | gemeinfrei |
+| pro | *Libre de vicis e de vertutz*, altokzitanisch (COMETA, BnF fr. 1049) | 14. Jh. | 100.322 | CC BY 4.0 |
+| gmh | Konrad von Megenberg, *Buch der Natur* (Pfeiffer 1861, Bibl. Augustana) | 1348–50 | 89.907 | Text gemeinfrei; Transkription nur nicht-kommerziell |
+| ces_old | Jan Hus, *Postilla* (Erben 1866, OCR) | 1413 | 83.923 | gemeinfrei |
+| heb | Maimonides, *Mishneh Torah* (Auswahl; Sefaria) | um 1170–80 | 68.617 | Text gemeinfrei; Digitalausgabe CC BY-SA |
+| ara | Ibn al-Bayṭār, *al-Jāmiʿ li-mufradāt* (OpenITI) | 1240er | 72.814 | Text gemeinfrei; Digitalfassung CC BY-NC-SA 4.0 |
+| lat_abbr | CREMMA Medii Aevi, 13 Handschriften, Abkürzungen erhalten (MUFI) | Hss. 12.–15. Jh. | 42.986 | CC BY 4.0 |
+
+**Vorbehalte:**
+- Italienisch und Okzitanisch sind Übersetzungen aus dem Französischen.
+- Lat, gmh und heb liegen in normalisierter Editionsschreibung vor.
+- Ces_old enthält OCR-Fehler.
+- lat_abbr besteht aus Seitenproben, nicht aus fortlaufendem Text. Am Zeilenende getrennte Wörter
+  sind nicht zusammengefügt.
+- Die Wortnormalisierung (`synth.normalise_word`) behält Buchstaben, Kombinationszeichen,
+  MUFI-Private-Use-Zeichen und ⁊.
+- **Nutzung nur für Forschung.** Die NC- und SA-Lizenzen (ara, gmh, heb) verbieten eine
+  kommerzielle Weitergabe.

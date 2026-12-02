@@ -30,7 +30,8 @@ import voy_text  # noqa: E402
 ROOT = Path(__file__).resolve().parents[1]
 SEED = 20261202
 N_SUB = 2500
-NATURAL = ["la", "it", "oc", "gmh", "cs_old", "he", "ar", "la_abbr"]
+NATURAL = sorted(f.stem for f in (ROOT / "data/corpora").glob("*.txt"))  # codes as delivered
+PLAINTEXT_FOR_CIPHERS = [c for c in ("lat", "la", "ita", "it") if (ROOT / f"data/corpora/{c}.txt").exists()]
 
 
 def row(t: M.Text, rng: random.Random, kind: str, eva_words=None, n_perm=200) -> dict:
@@ -65,10 +66,7 @@ def comparison_texts(rng, n_words):
         short = len(ws) < n_words
         t = synth.reflow([list(w) for w in ws[:n_words]], f"nat:{lang}", rng)
         out.append((t, "natural" + (" (short)" if short else ""), None))
-    for lang in ["la", "it"]:
-        f = ROOT / f"data/corpora/{lang}.txt"
-        if not f.exists():
-            continue
+    for lang in PLAINTEXT_FOR_CIPHERS:
         ws = [list(w) for w in synth.load_words(lang)]
         gens = {
             "substitution": synth.substitution(ws, rng),
@@ -78,7 +76,7 @@ def comparison_texts(rng, n_words):
             "abjad": synth.abjad(ws),
             "syllables": synth.syllables(ws, n_words, rng),
         }
-        if lang == "la":
+        if lang in ("la", "lat"):
             gens["abbreviated"] = synth.abbreviated(ws)
         for g, wl in gens.items():
             t = synth.reflow(wl[:n_words], f"syn:{g}({lang})", rng)

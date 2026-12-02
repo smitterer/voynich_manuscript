@@ -8,3 +8,4 @@ data/iiif_images/
 figures/contact/
 data/*.parquet
 data/iiif_crops/
+data/raw/corpora/
