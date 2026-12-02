@@ -338,3 +338,23 @@ Voynich-Referenz (EVA): h2 2,099 (σ 0,014), Starrheit 0,187 (σ 0,0016), sd_len
 - **Folgerung für die nächste Iteration:** Ein Kopierprozess, der die Slot-Struktur erhält, also nur
   slot-gleiche Glyphen ersetzt statt aus der groben `SIMILAR`-Tabelle, ist der naheliegende nächste
   Test für beide Klassen. Er ist hier nicht registriert und nicht gerechnet.
+
+---
+
+# Holdout-Validierung – Durchführungsregeln (festgelegt 2026-12-02, vor dem ersten Blick auf Holdout-Werte)
+
+- **Daten:** nur die 18 Holdout-Blätter (`data/holdout.json`), dieselben Filter wie in der Exploration.
+- **H-010…H-017 und R-1:**
+  - Die Familien-Instanzen sind dieselben Generatoren, Klartexte und Seeds, aber auf die
+    **Wortzahl des Holdout-Absatztexts gekürzt**, weil Plug-in-Entropien längenabhängig sind.
+  - Voynich-Werte und σ (Seiten-Bootstrap, 100 × 30) werden auf dem Holdout berechnet, in allen 6
+    Varianten.
+  - Es gilt dieselbe 3σ-Regel. Ein Ausschluss ist **bestätigt**, wenn er auf Exploration und Holdout
+    gilt.
+- **H-001/H-002:** dieselben Paartypen, wobei mindestens eine Seite auf einem Holdout-Blatt liegt.
+  Die Nullpaare stammen aus allen Seiten derselben Schichten. Bei weniger als 8 Paaren pro Test ist das
+  Ergebnis „nicht aussagekräftig“.
+- **H-040:** Labels des Holdouts gegen längengeschichtete Stichproben aus dem Holdout-Absatztext,
+  99-%-Intervall. **H-043:** wie registriert, falls sich mindestens 5 seitenübergreifende Formen
+  ergeben, sonst nicht aussagekräftig.
+- **H-050/H-051:** keine Validierung nötig, weil auf der Exploration bereits falsifiziert.
