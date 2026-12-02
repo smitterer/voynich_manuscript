@@ -1,0 +1,26 @@
+{
+ "labels_in_text": {
+  "label_tokens": 940,
+  "label_types": 712,
+  "obs_share": 0.5659574468085107,
+  "null_mean": 0.8522351063829787,
+  "null_sd": 0.011287670144181167,
+  "z": -25.361979568657503,
+  "p_lower": 0.000999000999000999
+ },
+ "label_length": {
+  "label_mean": 5.457446808510638,
+  "par_mean": 5.015367919904782,
+  "mw_p": 2.1650292580874546e-14
+ },
+ "paragraph_initial_gallows": {
+  "par_initial_lines": 582,
+  "other_lines": 2756,
+  "share_par_initial": 0.8711340206185567,
+  "share_other_line_initial": 0.08635703918722787,
+  "share_all_words": 0.10218441503885738,
+  "diff": 0.7847769814313288,
+  "null_sd": 0.019172379849866448,
+  "p": 9.999000099990002e-05
+ }
+}
