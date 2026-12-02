@@ -79,3 +79,107 @@ Vorlage:
   bei Fehlbindung erwartet. Anmerkung: Bei f108v/f111r fehlt heute das innere Bifolium (f109/110),
   die beiden Seiten waren also ursprünglich nicht benachbart, liegen aber auf demselben Bogen.
   **Status: Hinweis, kein Befund** – datengeleitet, Holdout-Validierung ausstehend.
+
+---
+
+# Phase 4 – Hypothesenfamilien (registriert 2026-12-02, vor jeder Berechnung der Hüllkurven)
+
+## Gemeinsames Protokoll für H-010 bis H-017 (Familien „Transformation eines natürlichen Klartexts“)
+
+**Vorbehalt (offen gelegt):** Die Voynich-Werte von h2, Wiederholungs- und Nachbarschafts-z auf dem
+Explorationsteil sind aus Phase 3 bekannt. Nicht bekannt sind die Hüllkurven der Familien, die hier
+erst festgelegt und dann berechnet werden. Ein Ausschluss gilt deshalb nur dann als bestätigt, wenn er
+auch auf dem **Holdout** gilt (Validierung am Projektende).
+
+- **Instanzen je Familie:** Generator × Klartext × Seed. Klartexte: alle 8 Korpora (lat, lat_abbr, ita,
+  pro, gmh, ces_old, heb, ara), jeweils die ersten 28.566 Wörter; Seeds 1 und 2. Familienspezifische
+  Parameter wie unten angegeben. Umbruch in Pseudo-Zeilen und Seiten wie in Phase 3.
+- **Kennzahlen** (`src/metrics.py`; Permutation innerhalb der Seite, 200 Ziehungen):
+  - **h2** (bedingte Entropie mit Wortgrenze, bit)
+  - **Δrep** = Rate direkt wiederholter Wörter − Nullmittel
+  - **Δed** = mittlere normierte Editierdistanz benachbarter Wörter − Nullmittel; negativ heißt,
+    Nachbarn sind ähnlicher als zufällig
+  - **sd_len** (Standardabweichung der Wortlänge in Einheiten)
+- **Hüllkurve** E_f(m) = [min, max] über alle Instanzen der Familie f.
+- **Streuung des Voynich-Werts:** σ_m per Seiten-Bootstrap (100 Wiederholungen, je 30 Permutationen),
+  getrennt für jede Tokenisierungsvariante.
+- **Voynich-Varianten:** Tokenisierung EVA, GLYPH_V1 und GLYPH_V2 (= V1 plus `eee`, `ee`, `qo` als
+  Einheiten), jeweils mit `,` als Wortgrenze und mit `,` verbunden; zusammen 6 Varianten. h2 und
+  sd_len hängen von der Tokenisierung ab, Δrep und Δed nur von der Komma-Regel.
+- **Ausschlussregel:** Familie f gilt für Kennzahl m als ausgeschlossen, wenn der Voynich-Wert **in
+  allen 6 Varianten** mehr als 3·σ_m außerhalb von E_f(m) liegt. Die Familie ist falsifiziert, wenn das
+  für mindestens eine ihrer **entscheidenden Kennzahlen** gilt (je Familie festgelegt). Erfüllt keine
+  entscheidende Kennzahl die Regel, ist die Familie „nicht ausgeschlossen“. Das ist keine Bestätigung.
+
+## H-010: Natürliche Sprache, buchstabenweise in einer unbekannten Schrift notiert (1 Glyphe ≈ 1 Laut/Buchstabe)
+- Annahme: Die Glyphen-Einheiten entsprechen Buchstaben einer der Referenzsprachen oder einer
+  ähnlich gebauten; keine Verschlüsselung.
+- Instanzen: die 8 Klartexte selbst (je 1 Seed, weil deterministisch).
+- Vorhersage: h2, Δrep und Δed liegen in der Hülle natürlicher Sprachen.
+- Entscheidende Kennzahlen: h2, Δrep, Δed.
+- Freiheitsgrade: Sprachwahl (8), Tokenisierung (3).
+
+## H-011: Einfache (monoalphabetische) Substitution eines Klartexts
+- Instanzen: Substitution der 8 Klartexte. Statistisch ist das identisch mit H-010, die
+  Registrierung erfolgt der Vollständigkeit halber.
+- Entscheidend: h2, Δrep, Δed.
+
+## H-012: Natürliche Sprache mit mittelalterlichem Abkürzungssystem
+- Instanzen: lat_abbr (echte Handschriften, CREMMA) sowie `abbreviated` (regelbasiert) aus lat und ita.
+- Vorhersage: Abkürzungen ändern die Zeichenstatistik, aber nicht die Wortfolge. Δrep und Δed bleiben
+  in der natürlichen Hülle.
+- Entscheidend: Δrep, Δed. h2 wird nur berichtet.
+
+## H-013: Homophone Substitution
+- Instanzen: 8 Klartexte × Homophon-Faktor {1,5; 2; 3} × 2 Seeds.
+- Entscheidend: h2, Δrep, Δed.
+
+## H-014: Verbose Cipher (Buchstabe → feste Glyphenfolge aus 1–3 Einheiten)
+- Instanzen: 8 Klartexte × 2 Seeds. Die Zuordnung ist frequenzrang-gekoppelt wie in Phase 3; Seed 2
+  verwendet eine zufällige Zuordnung der 26 Voynich-Cluster.
+- Entscheidend: Δrep, Δed, sd_len.
+
+## H-015: Naibbe-artige Chiffre (Greshko 2025; 1–2-Buchstaben-Stücke → Chiffrewort, Tabellenwahl per Karte)
+- Instanzen: 8 Klartexte × Deck {52, 78} × 2 Seeds (Spacing „Standard“).
+- Entscheidend: Δrep, Δed.
+- Freiheitsgrade: 6 Alphabete × 23 Buchstaben × Präfix/Suffix (Greshkos Tabellen), Deck, Spacing.
+
+## H-016: Anagramm-Chiffre (Buchstaben innerhalb jedes Worts umgestellt)
+- Instanzen: 8 Klartexte × {zufällige Permutation je Token, feste alphabetische Sortierung} × 2 Seeds.
+- Entscheidend: Δrep, Δed.
+
+## H-017: Nomenklator / Codebuch (jedes Klartextwort → Codewort)
+- Instanzen: 8 Klartexte × 2 Seeds. Die Codewörter sind die Voynich-Wortformen des Explorationsteils,
+  nach Häufigkeitsrang zugeordnet: das häufigste Klartextwort erhält das häufigste Voynich-Wort. Das
+  ist die für die Familie günstigste Wahl. Seed 2 ordnet innerhalb von Rangblöcken der Größe 10
+  zufällig zu.
+- Entscheidend: Δrep. Δed wird nur berichtet, weil es vom Codebuch-Entwurf abhängt.
+
+## H-040: Labels sind im selben System geschrieben wie der Fließtext (nur anderes Vokabular)
+- Vorhersage: Slot-Anteil (Zattera) und Positionsstarrheit der Label-Tokens (Explorationsteil, n ≈ 940)
+  liegen im 99-%-Intervall von 1.000 Zufallsstichproben aus dem Absatztext. Diese Stichproben haben
+  gleiche Größe **und gleiche Wortlängenverteilung**, gezogen durch Schichtung nach Länge.
+- Falsifikation: Slot-Anteil **oder** Starrheit außerhalb des 99-%-Intervalls.
+- Freiheitsgrade: keine zusätzlichen.
+
+## H-041: Labeltypen tragen Kategorie-Information in der Wortform (innerhalb derselben Hand)
+- Daten: Label-Loci des Explorationsteils mit ZL-Locus-Typ. Drei Vergleiche, jeweils innerhalb einer Hand:
+  Hand 4 {Lz, Ls, La, L0 auf Astro/Kosmo-Seiten}, Hand 2 {Ln, Lt}, Hand 1 {Lc, Lf}.
+  Typen mit weniger als 10 Tokens entfallen.
+- Statistiken: gegenseitige Information zwischen Typ und (i) erster Glyphen-Einheit bzw. (ii)
+  Längenklasse (≤4, 5–6, ≥7).
+- Nullmodell: Typen innerhalb der Seite permutiert, wo eine Seite mehrere Typen hat, sonst innerhalb
+  von (Hand, Sektion); 10.000 Permutationen.
+- Vorhersage: MI(i) oder MI(ii) liegt in mindestens einem Vergleich über der Null, Holm über 6 Tests,
+  p < 0,05, und der MI-Überschuss beträgt mindestens 0,05 bit.
+- Falsifikation: kein Test erfüllt das.
+- Hinweis: Ein positives Ergebnis kann auch eine Schreibkonvention sein (z. B. `ot-` bei Sternen). Es
+  ist eine notwendige, keine hinreichende Voraussetzung für Cribs.
+
+## H-042: Wiederkehrende Label-Wörter sind an einen Illustrationstyp gebunden
+- Daten: Label-Wortformen mit ≥ 2 Vorkommen im Explorationsteil.
+- Statistik: Anteil dieser Wortformen, deren Vorkommen alle denselben Locus-Typ haben (Reinheit).
+- Nullmodell: Locus-Typen über alle Label-Loci derselben Hand permutiert, 10.000 Ziehungen.
+- Vorhersage: Reinheit größer als im Nullmodell, p < 0,05 (einseitig).
+- Falsifikation: p ≥ 0,05. Ist die Hand mit dem Typ fast deckungsgleich, ist der Test nur innerhalb
+  der Hand aussagekräftig. Dann wird je Hand berichtet und nach Holm korrigiert.
