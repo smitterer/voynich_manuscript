@@ -1,0 +1,187 @@
+# Voynich-Manuskript (Beinecke MS 408) – Abschlussbericht des Analyse-Frameworks
+
+Stand 2026-12-02. Repository `~/dev/voynich`, nur lokal. Alle Zahlen sind reproduzierbar aus
+`src/`. Die Hypothesen mit ihren Registrierungs-Commits und Ergebnissen stehen in `hypotheses.md`,
+die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `baseline_report.md`.
+
+## Kurzfassung
+
+- **Ausgeschlossen**, bestätigt auf Exploration und Holdout:
+  - ein natürlicher Text in einer der acht geprüften mittelalterlichen Sprachen, buchstabenweise notiert
+    (1 Glyphe ≈ 1 Buchstabe), auch unter einfacher Substitution;
+  - homophone Substitution;
+  - Verbose Cipher mit fester Buchstaben→Glyphenfolge-Zuordnung.
+
+  Tragend sind die niedrige bedingte Entropie (h2 2,1–2,5 bit gegenüber 3,0–3,8 in allen Sprachen) bzw.
+  die schmale Wortlängenverteilung.
+- **Nicht ausgeschlossen:**
+  - Abkürzungssystem
+  - Naibbe-artige Chiffre (Greshko 2025)
+  - Anagramm
+  - Codebuch/Nomenklator
+  - Kunstsprache
+  - zustandsbehaftete Chiffren
+  - bedeutungslose Generatoren anderer Bauart als die getesteten
+- **Bestätigte Strukturbefunde** (neu oder neu quantifiziert, mit Nullmodell, Holdout-repliziert):
+  1. Labels folgen **nicht** der Wortgrammatik des Fließtexts. Ein anderes Vokabular oder
+     Zusammenschreibung erklären das nicht.
+  2. Die letzte Glyphe eines Worts bestimmt stark die erste des nächsten (0,19 bit Überschuss).
+     Diese Abhängigkeit **endet am Zeilenumbruch**.
+  3. Wörter ähneln denen der Zeile direkt darüber, abklingend über etwa drei Zeilen.
+  4. Die Wortform hängt auch in der Zeilenmitte von der Position ab (`sh`- links, `d`- rechts häufiger).
+  5. Die erste Absatzzeile ist durchgehend `p`/`f`-reich und `k`/`t`-arm.
+- **Zurückgenommen:** Die zunächst stärksten „Wortfolge“-Befunde (ähnlichere Nachbarwörter, mehr
+  direkte Wiederholungen) sind im Kern ein Wortlängen-Effekt. Sie replizieren auf dem Holdout nicht,
+  sobald das Nullmodell die Längenfolge erhält.
+- **Keine Entschlüsselung**, und kein Ansatz für eine: Der stärkste Hebel für bekannte Klartextstücke
+  (Label-Wörter, die an Bildtypen gebunden sind) ist in den Daten **nicht vorhanden**. Die scheinbare
+  Bindung war ein Seiteneffekt.
+
+## 1. Datengrundlage und Vorgehen
+
+- **Text:** ZL3b-n (Zandbergen-Landini, 13.05.2025), eigener IVTFF-Parser. 39.026 Wörter, 227 Seiten,
+  101 Blätter, mit Sektion, Currier-Sprache, Hand (Davis; 19/19 überprüfbare Aussagen bestätigt) und
+  Locus-Typ.
+- **Holdout:** 18 Blätter (17 % der Wörter), geschichtet, committet vor jeder Kennzahl (`cb024ac`).
+  Nur zur Validierung verwendet.
+- **Transliterationsunsicherheit:** sechs weitere Transliterationen, auf EVA umgerechnet.
+  - Zeichenfehlerrate 1,5–3,8 % gegen ZL.
+  - Unsichere Wortgrenzen werden nur zu 47–63 % von anderen Transkribenten bestätigt.
+- **Bilddaten:** Haiku hat 204 Seitenbilder beschrieben. Die Sektion stimmt in 93,9 % mit ZL überein.
+  Eine Zeilenprüfung Bild gegen Text ist mit KI nicht belastbar:
+  - Haiku erkennt 0 % eingeschleuster Fehler.
+  - Opus liest blind 19 % Zeichen falsch, gegenüber 1–2 % zwischen menschlichen Transkribenten.
+- **Vergleichskorpora:** acht mittelalterliche Prosatexte, Latein mit Kräuter- und Medizinbezug, dazu
+  ein lateinisches Korpus mit echten Handschrift-Abkürzungen. Dazu 15 synthetische Texte.
+- **Hypothesen:** 26 registriert (H-001/002, H-010…017, H-040…044, H-050/051, H-061…067, R-1, R-2),
+  jede vor ihrem Test committet. Ausschluss nur, wenn der Voynich-Wert in **allen 6
+  Tokenisierungs- und Komma-Varianten** mehr als 3σ außerhalb der Familienhülle liegt, auf Exploration
+  **und** Holdout.
+
+## 2. Was ausgeschlossen ist – mit Evidenz
+
+| Familie | Kriterium | Exploration | Holdout |
+|---|---|---|---|
+| Natürliche Sprache, buchstabenweise (8 Sprachen) | h2 | Voynich 2,10–2,54 gegen Hülle 3,03–3,83: 25σ | 12,9σ |
+| Einfache Substitution | h2 | identisch mit Klartext, 25σ | 12,9σ |
+| Homophone Substitution (Faktor 1,5–3) | h2 | Hülle 4,04–5,94: 75σ | 38σ |
+| Verbose Cipher (fest, 1–3 Glyphen/Buchstabe) | sd_len | Hülle 2,35–5,85 gegen Voynich 1,42–1,84: 37σ | 15,5σ |
+
+**Reichweite:**
+- Die Aussage gilt für die acht getesteten Sprachen und für Sprachen mit ähnlicher Buchstabenstatistik.
+- Sie setzt voraus, dass eine der drei geprüften Glyphendefinitionen (EVA, GLYPH_V1, GLYPH_V2) den
+  Schriftzeichen nahekommt. Ein Schriftsystem, in dem *mehrere* EVA-Einheiten einen Laut bilden, ist
+  ein Grenzfall zwischen H-010 und H-014. Die Glyphendefinitionen decken ihn nur teilweise ab.
+- Lässt man die Glyphendefinition frei wählen, steigt die Anpassungsfähigkeit. Diese Freiheitsgrade
+  sind nicht gegen eine Zufallszuordnung kalibriert.
+
+Außerdem ausgeschlossen, aber nur für unsere vereinfachten Implementierungen und deshalb nicht für
+die Originalverfahren:
+- ein Selbstzitat-Generator (H-050, bestenfalls 28–31σ daneben);
+- Naibbe mit Kopieren durch den Schreiber (H-051, bestenfalls 8,6σ).
+
+## 3. Was offen bleibt
+
+| Familie | Stand | Warum offen |
+|---|---|---|
+| Naibbe-artige Chiffre | trifft h2, Starrheit und Wortlängen fast exakt | einzige Ausschlusskennzahl (Wortfolge) fällt unter R-2 weg. **Aber:** die Tabellen sind an Voynich-Wortformen angepasst (6 × 23 × 2 Einträge). Die Nähe ist zum Teil eingebaut |
+| Codebuch/Nomenklator | trifft h2 (mit Voynich-Wörtern als Codewörter) | Wortfolge fällt weg; Codewort-Inventar frei wählbar |
+| Anagramm (sortiert) | h2 2,56, knapp | Wortfolge fällt weg |
+| Abkürzungssystem | echte Handschriften h2 3,05–3,83 | h2 war nicht als entscheidend registriert → neu zu registrieren |
+| Kunstsprache / syllabische Notation | nicht getestet | keine Generatorvorstellung mit wenigen Freiheitsgraden |
+| Zustandsbehaftete Chiffre | nicht getestet | – |
+| Bedeutungsloser Text anderer Bauart | nicht ausgeschlossen | getestete Generatoren zu einfach |
+| Mischform (Labels anders notiert) | **gestützt** durch H-040 | Mechanismus unbekannt |
+
+**Kodikologie:**
+- H-001 (Fehlbindung, Davis & Layfield 2026) ist nicht falsifiziert und auf dem Holdout repliziert.
+- H-002 (konjugierte Öffnungen tragen die Restähnlichkeit, d = 0,77) bleibt ein Hinweis, weil der
+  Holdout nur 3 solche Paare hat.
+
+## 4. Was das Framework als Nächstes testen würde
+
+1. **H-012 neu:** Abkürzungssystem mit h2 als entscheidender Kennzahl, vorab registriert. Nach heutigem
+   Stand würde es wahrscheinlich ausgeschlossen.
+2. **Kalibrierung der Naibbe-Nähe:** Naibbe mit **zufällig** gewählten Tabellen gleicher Größe gegen
+   Greshkos Tabellen. Das beantwortet Kriterium (c): Wie viel der Übereinstimmung erzeugen die
+   Freiheitsgrade allein?
+3. **Glyphen-Kontakt an Wortgrenzen (H-062/063) gegen alle Familien:** Erzeugt eine Familie die
+   Abhängigkeit letzte→erste Glyphe *innerhalb* der Zeile, die am Zeilenumbruch endet? Klartext-
+   Transformationen mit wortweise unabhängigen Ziehungen (Naibbe, Codebuch) dürften das nicht. Das ist
+   derzeit der aussichtsreichste Ausschlusshebel.
+4. **Zeile als Einheit:** H-063/H-064/H-065 deuten darauf hin, dass die Zeile die Organisationseinheit
+   ist und nicht das Wort. Die Gegenprobe bilden echte Handschriftzeilen (CREMMA) mit denselben Tests.
+5. **F-05 und F-06** (Fable): Wortfolge-Asymmetrie gegen Vergleichskorpora und Zeilenumbruch ohne
+   Wortumbruch-Logik, kalibriert an echten Handschriftzeilen.
+6. **Slot-erhaltendes Kopieren** (Nachfolger von H-050/H-051).
+7. **Mehr Holdout-Kraft:** Der Holdout ist für Teilfragen zu klein (H-002, H-043, Currier-A-Teile von
+   H-061). Weitere Validierung ist nur mit einer neuen, unabhängigen Transliteration möglich, oder mit
+   dem Eingeständnis, dass manche Fragen nicht entscheidbar sind.
+
+## 5. Wo wir uns selbst getäuscht haben könnten
+
+### 5.1 Was tatsächlich passiert ist (dokumentierte Selbstkorrekturen)
+
+| Wo | Was zunächst aussah wie … | … und was es war |
+|---|---|---|
+| Phase 3/4 | stärkster Befund: Nachbarwörter ähnlicher als zufällig (z bis −15) | Wortlängen-Autokorrelation. Auf dem Holdout nicht repliziert; unter längenerhaltendem Nullmodell weg (F-01, R-2) |
+| Phase 4 | direkte Wiederholung erhöht, schließt 6 Familien aus | unter R-2 auf dem Holdout ≤ 2,9σ → zurückgenommen |
+| H-042 | Label-Wörter an Bildtyp gebunden (p = 0,0006) | Seiteneffekt; seitenübergreifend Reinheit = Null (H-043) |
+| Phase 3 | Teilkorpora A, Herbal, Hand 1 mit identischen Werten | Kürzung auf die ersten N Wörter ließ überlappende Teile gleich starten |
+| Phase 3 | Zeileneffekte z = 319 gegen ≈ 0 in Vergleichstexten | Vergleichstexte künstlich umbrochen. Echte Handschriftzeilen zeigen auch Effekte; Voynich ist 3–4-mal stärker |
+| Phase 2 | KI-Prüfung „keine Abweichung“ in der Transliteration | Haiku erkennt 0 % eingeschleuster Fehler. Ohne Positivkontrolle hätte das wie eine Bestätigung ausgesehen |
+| Phase 2 | Opus-Köderprüfung 3/5 | Kontrollaufbau ließ den Originalwortlaut über Kontextzeilen durchsickern; Anker-Effekt beim Lesen |
+| Phase 2 | Haiku-Batch b16 | Beschreibungen um ein Bild verschoben; entdeckt über Folionummer und Seitenverhältnis |
+| Holdout-Design v1 | – | hätte einzigartige Schichten (Rosetten) komplett entzogen; vor jeder Kennzahl korrigiert |
+
+**Muster:** Jeder große Effekt, der nur gegen ein naives Permutations-Nullmodell stand, ist bei einem
+strengeren Nullmodell oder auf dem Holdout geschrumpft oder verschwunden. Bestanden haben Kennzahlen
+mit großen Abständen (h2, Längenstreuung) und Strukturbefunde mit z > 5 auf dem Holdout.
+
+### 5.2 Freiheitsgrade
+- **Tokenisierung:** 3 Glyphendefinitionen × 2 Komma-Regeln. Die Regel „Ausschluss in allen 6
+  Varianten“ ist konservativ gegenüber dieser Wahl, aber nicht gegenüber *ungeprüften* Definitionen.
+- **Generatoren:** Naibbe 276 Tabelleneinträge plus Deck und Spacing; Codebuch mit freiem
+  Codewort-Inventar; H-050 72 und H-051 24 Gitterpunkte. Eine Nähe bei Familien mit vielen
+  Freiheitsgraden ist kein Beleg. Das Kriterium „besser als Zufallszuordnungen gleicher
+  Freiheitsgrade“ ist für keine Familie erfüllt oder auch nur geprüft (Abschnitt 4, Punkt 2).
+- **Fable-Hypothesen:** etwa 150 explorative Statistiken für 10 Vorschläge. Deshalb gilt nur der Holdout,
+  mit Holm über 7.
+
+### 5.3 Mehrfachtests
+- Holm wurde innerhalb jeder Hypothese korrigiert, bei mehreren Teiltests (H-001/002, H-041/042/043,
+  H-061…067), nicht global über alle 26.
+- Die Ausschlüsse beruhen auf σ-Abständen von 12–75σ und sind gegen globale Korrektur robust. Die
+  knappen Ergebnisse (H-041 mit 0,051 bit gegen die Schwelle 0,05; H-001 mit d = 0,165 gegen 0,2)
+  sind es nicht.
+- Phase 3 enthält viele beschreibende z-Werte ohne Korrektur. Sie sind Beschreibung, keine Tests.
+
+### 5.4 Transliterations-Unsicherheit
+- Zeichenebene: 1,5–3,8 % Abweichung zwischen Transkribenten. Am unsichersten sind ausgerechnet die
+  Endzeichen (`s`, `m`, `r`) und `a`/`o`/`e`, die die Slot-Struktur tragen.
+- Unsichere Wortgrenzen (8 % aller Grenzen) sind in jedem zweiten Fall strittig. Alle
+  Wort-Kennzahlen wurden mit beiden Komma-Regeln gerechnet. Die Ausschlüsse hängen nicht davon ab,
+  Teilbefunde aber schon (z. B. Δrep).
+- Alle Tests laufen auf ZL. Eine Wiederholung auf IT oder GC fehlt noch und wäre der direkteste Test
+  der Transliterationsabhängigkeit.
+
+### 5.5 Vergleichsbasis
+- **Sprachauswahl:** Nur acht Sprachen, alle Prosa. Zwei Texte sind Übersetzungen, drei liegen in
+  normalisierter Editionsschreibung vor, einer ist OCR mit Fehlern.
+- **h2-Spanne:** Natürliche Sprachen mit sehr kleinem Alphabet oder sehr regelmäßiger Silbenstruktur
+  könnten näher an 2,1–2,5 bit liegen. Eine Sprache dieser Art ist nicht getestet.
+- **Seitengrenzen:** Die Pseudo-Seiten der Vergleichstexte haben feste 30 Zeilen. Voynich-Seiten
+  variieren. Das wirkt auf seitenbasierte Nullmodelle.
+
+## 6. Verbrauch
+
+| Lauf | Modell | Tokens (ca.) | Kosten zum API-Preis (ca.) |
+|---|---|---:|---:|
+| Folio-Tagger (204 Bilder, inkl. Wiederholung b16) | Haiku 5.5 | 2,2 Mio. | < 1 US-$ |
+| Zeilen-Stichprobe mit Ködern | Haiku 5.5 | 0,6 Mio. | < 0,2 US-$ |
+| Köder-Nachtest | Sonnet 5.5 | 0,15 Mio. | 0,2–0,4 US-$ |
+| Köder-Nachtest und Blindtranskription | Opus 5.5 | 0,72 Mio. | 3–4 US-$ |
+| Hypothesengenerator | Fable 5.2 | 0,16 Mio. | 2–4 US-$ |
+| Korpusbeschaffung, Recherche | Opus 5.5 (Subagenten) | 0,5 Mio. | 2–3 US-$ |
+
+Rechenläufe (Permutationen, Bootstraps) liefen lokal.
