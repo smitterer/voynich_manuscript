@@ -1,0 +1,41 @@
+{
+ "folio": "f93r",
+ "observations": [
+  {
+   "pdf_page": 167,
+   "folio": "f93r",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One whole plant: a tall stem with a dense rounded-pointed spike head covered in small dots at the top, paired crescent-shaped broad green leaves along the stem, and a root system of many fine reddish-brown branches at the bottom.",
+    "plant": {
+     "n_plants": 1,
+     "root": "branching_roots",
+     "leaf": "broad_simple",
+     "flower": "cone_or_spike",
+     "colours": [
+      "green",
+      "brown",
+      "other"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "much",
+    "approx_lines": 34,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [],
+   "notable": [
+    "page number 93 at top right",
+    "olive-green and brown water stain down the left text column",
+    "spike head is beige and dotted, counted as other",
+    "roots are fine and reddish"
+   ],
+   "confidence": "high",
+   "repairs": []
+  }
+ ]
+}

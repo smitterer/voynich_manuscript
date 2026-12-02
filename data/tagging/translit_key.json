@@ -1,0 +1,437 @@
+{
+ "f2r": [
+  {
+   "line": 1,
+   "text": "kydainy.ypchol.daiin.otchal.ypchaiin.kodaiin",
+   "decoy": true,
+   "replaced": "ckholsy",
+   "by": "kodaiin",
+   "pos": 5,
+   "id": "f2r-L1"
+  },
+  {
+   "line": 3,
+   "text": "qotaiin.cthey.y.chor.chy.ydy.chaiin",
+   "decoy": false,
+   "id": "f2r-L2"
+  },
+  {
+   "line": 5,
+   "text": "otochor.al.shodaiin.chol.dan.ytchaiin.dan",
+   "decoy": false,
+   "id": "f2r-L3"
+  },
+  {
+   "line": 10,
+   "text": "qoky.cholaiin.shol.sheky.daiin.cthey.keol.saiin.eaiin",
+   "decoy": false,
+   "id": "f2r-L4"
+  }
+ ],
+ "f8r": [
+  {
+   "line": 2,
+   "text": "tchty.sh.kcheals.sho.okche.l.dchy.dain.al",
+   "decoy": true,
+   "replaced": "do",
+   "by": "l",
+   "pos": 5,
+   "id": "f8r-L1"
+  },
+  {
+   "line": 17,
+   "text": "chol.dchy.qokar.chl.aiin.chean.cky.char.chaiin",
+   "decoy": false,
+   "id": "f8r-L2"
+  },
+  {
+   "line": 1,
+   "text": "pshol.chor.otshal.chopy.cphol.chody.shy.cfhodar.shor",
+   "decoy": false,
+   "id": "f8r-L3"
+  },
+  {
+   "line": 10,
+   "text": "daiin.cheey.teeodan.dy.cheocthy.oksheo.dol.dairg",
+   "decoy": false,
+   "id": "f8r-L4"
+  }
+ ],
+ "f17r": [
+  {
+   "line": 7,
+   "text": "ksheo.qokchy.choldshy.zepchy.dca.opchordy",
+   "decoy": false,
+   "id": "f17r-L1"
+  },
+  {
+   "line": 2,
+   "text": "ydair.choky.okshy.qodar.ckhody.dor.otchol.qodcthy.ods",
+   "decoy": false,
+   "id": "f17r-L2"
+  },
+  {
+   "line": 10,
+   "text": "dar.chear.dcheor.sain.y.mol",
+   "decoy": false,
+   "id": "f17r-L3"
+  },
+  {
+   "line": 6,
+   "text": "tsho.qof.os.qokcheor.cheteg",
+   "decoy": true,
+   "replaced": "cho",
+   "by": "os",
+   "pos": 2,
+   "id": "f17r-L4"
+  }
+ ],
+ "f23r": [
+  {
+   "line": 10,
+   "text": "qok.okaiin.chkchy.s.yteain.odal.chal.dy.dar.ykain",
+   "decoy": false,
+   "id": "f23r-L1"
+  },
+  {
+   "line": 8,
+   "text": "qokshy.char.daiir.qokaiin.olol.qoaiin.ykchy.s.dal.okchy",
+   "decoy": false,
+   "id": "f23r-L2"
+  },
+  {
+   "line": 1,
+   "text": "pydchdom.chy.fcholdy.oty.otchol.shy.lkaiin.y.yfchy.daiin.ololdy.dal",
+   "decoy": true,
+   "replaced": "opyaiin",
+   "by": "lkaiin",
+   "pos": 6,
+   "id": "f23r-L3"
+  },
+  {
+   "line": 6,
+   "text": "tshol.y.kor.qokaiin.yky.dar.okol.dchey.daiidal.dam.ytcho.ldals",
+   "decoy": false,
+   "id": "f23r-L4"
+  }
+ ],
+ "f28r": [
+  {
+   "line": 3,
+   "text": "qotchaiin.shor.cthol.cthol.shor.chotchy.tchodar",
+   "decoy": false,
+   "id": "f28r-L1"
+  },
+  {
+   "line": 2,
+   "text": "otchor.otchor.cthol.cty.ctheol.dy.dchar.chakod.dly",
+   "decoy": false,
+   "id": "f28r-L2"
+  },
+  {
+   "line": 9,
+   "text": "ytchol.deey.yteol.qotain",
+   "decoy": true,
+   "replaced": "deaiin",
+   "by": "qotain",
+   "pos": 3,
+   "id": "f28r-L3"
+  },
+  {
+   "line": 6,
+   "text": "qokchol.qodaiin.otcholchy.daiin.cho.qokol.o.kam",
+   "decoy": false,
+   "id": "f28r-L4"
+  }
+ ],
+ "f35r": [
+  {
+   "line": 5,
+   "text": "otchor.sho.tcheey.scheey.daiin.dain.or",
+   "decoy": false,
+   "id": "f35r-L1"
+  },
+  {
+   "line": 6,
+   "text": "schaiin.char.qokal.daiin",
+   "decoy": true,
+   "replaced": "chan",
+   "by": "qokal",
+   "pos": 2,
+   "id": "f35r-L2"
+  },
+  {
+   "line": 3,
+   "text": "dchaiin.cthey.qotchey.taiin.cthory",
+   "decoy": false,
+   "id": "f35r-L3"
+  },
+  {
+   "line": 14,
+   "text": "cthol.chol.aiin.qotchy.otchor.daiin.shol.qotaiin",
+   "decoy": false,
+   "id": "f35r-L4"
+  }
+ ],
+ "f41r": [
+  {
+   "line": 8,
+   "text": "dair.chedy.chckhy.qokey.lchdy.qokedy.qokal.chekedy.qodar.ag",
+   "decoy": false,
+   "id": "f41r-L1"
+  },
+  {
+   "line": 3,
+   "text": "qok.say.qokedy.ychdykchdy.kechy.qokedy.shekchy.cheky.daly",
+   "decoy": true,
+   "replaced": "qokedy",
+   "by": "kechy",
+   "pos": 4,
+   "id": "f41r-L2"
+  },
+  {
+   "line": 11,
+   "text": "ykeod.ykeedy.chekeedy.cheked",
+   "decoy": false,
+   "id": "f41r-L3"
+  },
+  {
+   "line": 5,
+   "text": "qotchy.sal.yteedy.kchdy.dchedy.keedy.dchedy.dalain",
+   "decoy": false,
+   "id": "f41r-L4"
+  }
+ ],
+ "f47r": [
+  {
+   "line": 4,
+   "text": "qokcheo.cthey.chokain.chol.daiin.kchdal",
+   "decoy": false,
+   "id": "f47r-L1"
+  },
+  {
+   "line": 3,
+   "text": "dor.chol.chy.chaiin.ckhey.chol.dain.okaiin",
+   "decoy": false,
+   "id": "f47r-L2"
+  },
+  {
+   "line": 5,
+   "text": "dain.olshey.qokchedy",
+   "decoy": true,
+   "replaced": "chokolg",
+   "by": "qokchedy",
+   "pos": 2,
+   "id": "f47r-L3"
+  },
+  {
+   "line": 11,
+   "text": "dsho.cphy.daiin.daiiny",
+   "decoy": false,
+   "id": "f47r-L4"
+  }
+ ],
+ "f52r": [
+  {
+   "line": 5,
+   "text": "oky.chor.okchal.okchar.shor.tol.ykair.ytchdam",
+   "decoy": false,
+   "id": "f52r-L1"
+  },
+  {
+   "line": 8,
+   "text": "or.chol.dor.shey.kom.s.cheey.dchom.daiin",
+   "decoy": true,
+   "replaced": "cheey",
+   "by": "chol",
+   "pos": 1,
+   "id": "f52r-L2"
+  },
+  {
+   "line": 6,
+   "text": "daiin.shedaiin.qodal.dy.chokam.otchordy.okchol.do",
+   "decoy": false,
+   "id": "f52r-L3"
+  },
+  {
+   "line": 2,
+   "text": "oty.shor.ykoldy.qoky.koldal.oteees.dals.otar.dl",
+   "decoy": false,
+   "id": "f52r-L4"
+  }
+ ],
+ "f57r": [
+  {
+   "line": 6,
+   "text": "tcheodal.okam.chckhey.okchdy.doctho.opchey.dy.kedaiin.oforam",
+   "decoy": false,
+   "id": "f57r-L1"
+  },
+  {
+   "line": 3,
+   "text": "qokeeody.cheooky.qokeody.sheey.okeody.cheody.cheeody.cheekeody",
+   "decoy": false,
+   "id": "f57r-L2"
+  },
+  {
+   "line": 7,
+   "text": "daiis.sheedy.qokeedy.chetey.oteeod.shekey.tedy.oyteedy",
+   "decoy": true,
+   "replaced": "okaldg",
+   "by": "oyteedy",
+   "pos": 7,
+   "id": "f57r-L3"
+  },
+  {
+   "line": 2,
+   "text": "daiir.air.chety.cheo.ckhy.chockhy.cheotey.sh.kchey.s.odaiin.shey",
+   "decoy": false,
+   "id": "f57r-L4"
+  }
+ ],
+ "f79r": [
+  {
+   "line": 41,
+   "text": "qokain.shedy.qotain.oteedy.chkain.ol.ol.chedy.oly",
+   "decoy": false,
+   "id": "f79r-L1"
+  },
+  {
+   "line": 25,
+   "text": "cholchey.qotshy.qol.shey.qokar.shedy.oteey.chcthy",
+   "decoy": false,
+   "id": "f79r-L2"
+  },
+  {
+   "line": 27,
+   "text": "qokeedy.sheey.kas.cheey.olkaiin.ol.ram.cholor.oty.oky",
+   "decoy": true,
+   "replaced": "ory",
+   "by": "ram",
+   "pos": 6,
+   "id": "f79r-L3"
+  },
+  {
+   "line": 5,
+   "text": "qokal.shedy.chcthy.or.chear.salchey.qol.shal.chey.l.cheol.chol.chy",
+   "decoy": false,
+   "id": "f79r-L4"
+  }
+ ],
+ "f85r1": [
+  {
+   "line": 15,
+   "text": "qokeeodaiin.chey.okaiin.okal.al.dl.sheokey.cheokaiin.ol.keeo.dal.olky",
+   "decoy": false,
+   "id": "f85r1-L1"
+  },
+  {
+   "line": 18,
+   "text": "olkeey.otchey.qokedy.qodaiin.chctahy.checphey.otshey.qokshey.schdy.dam",
+   "decoy": false,
+   "id": "f85r1-L2"
+  },
+  {
+   "line": 11,
+   "text": "pdar.ol.shdair.qopcheedy.dal.chdal.chor.shefshoro.raiin.dolor.aiin.opakam",
+   "decoy": false,
+   "id": "f85r1-L3"
+  },
+  {
+   "line": 5,
+   "text": "tchedy.kchedy.qodaiin.olkeedy.oraiin.olshedy.qokol.kedy.tedy.tdam",
+   "decoy": true,
+   "replaced": "okchy",
+   "by": "qokol",
+   "pos": 6,
+   "id": "f85r1-L4"
+  }
+ ],
+ "f99r": [
+  {
+   "line": 15,
+   "text": "pcheody.oteody.daiin.cpheey.tshol.dal.cfheol.olaiin.sar",
+   "decoy": false,
+   "id": "f99r-L1"
+  },
+  {
+   "line": 31,
+   "text": "chees.okeey.qotol.sheol.daiin.qotol.okeol",
+   "decoy": false,
+   "id": "f99r-L2"
+  },
+  {
+   "line": 50,
+   "text": "qokeeo.okeey.qokeey.okesy.qokeeo.oty.sheseky.or.al",
+   "decoy": true,
+   "replaced": "sar",
+   "by": "oty",
+   "pos": 5,
+   "id": "f99r-L3"
+  },
+  {
+   "line": 18,
+   "text": "qokeor.chol.ykol.cheey.chody.ckhol.daiin.okeoly.daiin.ckhy",
+   "decoy": false,
+   "id": "f99r-L4"
+  }
+ ],
+ "f107v": [
+  {
+   "line": 20,
+   "text": "palar.or.air.kalkal.okaiin.chpal.cheody.qopchedy.pcholkal.opalkam",
+   "decoy": false,
+   "id": "f107v-L1"
+  },
+  {
+   "line": 26,
+   "text": "oraiin.sheor.qokain.cheody.qokain.otal.okaiin.olkeeo.r.ar.al.oldy",
+   "decoy": false,
+   "id": "f107v-L2"
+  },
+  {
+   "line": 14,
+   "text": "dcheo.shaiin.okaiin.qokar.qokal.qokal.cheody.qokain.okchdy.dlkal",
+   "decoy": true,
+   "replaced": "daiin",
+   "by": "dcheo",
+   "pos": 0,
+   "id": "f107v-L3"
+  },
+  {
+   "line": 33,
+   "text": "orain.chol.qodaiin.odain.aiin.okain.chkaly.raiin.y.kaiin.aldy",
+   "decoy": false,
+   "id": "f107v-L4"
+  }
+ ],
+ "f114v": [
+  {
+   "line": 3,
+   "text": "oeos.qotcheo.odain.qotain.otar.qotchd.dol.qotchedy.choty.ol.lchdaiin.dal",
+   "decoy": false,
+   "id": "f114v-L1"
+  },
+  {
+   "line": 40,
+   "text": "eeo.cheo.y.oteey.qotaiin.cheo.l.oteeey.daiin.oteey.teeedy.dm",
+   "decoy": false,
+   "id": "f114v-L2"
+  },
+  {
+   "line": 19,
+   "text": "o.shsodaiin.chotain.qotar",
+   "decoy": false,
+   "id": "f114v-L3"
+  },
+  {
+   "line": 2,
+   "text": "dshedal.qoteody.choddy.otol.saiin.otain.chedol.chedain.shedy.qotched.dl",
+   "decoy": true,
+   "replaced": "chedal",
+   "by": "saiin",
+   "pos": 4,
+   "id": "f114v-L4"
+  }
+ ]
+}

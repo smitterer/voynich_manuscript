@@ -1,0 +1,39 @@
+{
+ "folio": "f90r2",
+ "observations": [
+  {
+   "pdf_page": 164,
+   "folio": "f90r2",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One whole plant on a branching stem with many round teal-green fruit or berry clusters and cup-shaped capsules at the tips of the upper branches. The stem ends in a bulbous, lumpy tuber with a long tendril-like root at the bottom. Leaves are barely visible.",
+    "plant": {
+     "n_plants": 1,
+     "root": "bulbous_tuber",
+     "leaf": "none_visible",
+     "flower": "berries_or_fruit",
+     "colours": [
+      "green",
+      "brown"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 11,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [],
+   "notable": [
+    "many round teal fruit clusters",
+    "bulbous tuber with long root",
+    "leaves hard to see"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

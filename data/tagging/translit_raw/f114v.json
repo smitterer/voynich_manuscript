@@ -1,0 +1,6 @@
+{"page": "f114v", "lines": [
+{"id": "f114v-L1", "verdict": "cannot_judge", "word_position": null, "detail": "Line 3 (12 words) not reliably locatable: the first text line of the top tile shows a tall gallows-like initial, but the transliteration line starts with a non-gallows word, and the line order cannot be confirmed at tile resolution."},
+{"id": "f114v-L2", "verdict": "cannot_judge", "word_position": null, "detail": "Line 40 (12 words) not reliably locatable among the lower text blocks; no confident word-level comparison possible."},
+{"id": "f114v-L3", "verdict": "cannot_judge", "word_position": null, "detail": "Line 19 (4 words) not reliably locatable; the short line cannot be matched to a confidently identified image line."},
+{"id": "f114v-L4", "verdict": "cannot_judge", "word_position": null, "detail": "Line 2 (11 words) near the top of the text block; line order against line_before and line_after cannot be confirmed, so no word-level comparison is made."}
+]}

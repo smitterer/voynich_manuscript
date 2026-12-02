@@ -1,0 +1,21 @@
+{
+  "pdf_page": 14,
+  "image_notes": "Full-page scan with a translucent tape band on the left edge; faint bleed-through of a second plant in the left margin.",
+  "panels": [
+    {
+      "folio": "f6v",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with a branched root, a central stem carrying round spiky blue-rimmed flower heads, and star-shaped spiky green leaves on the lower stem.",
+        "plant": {"n_plants": 1, "root": "branching_roots", "leaf": "needle_or_spiky", "flower": "other", "colours": ["green", "blue", "brown"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 22, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": ["Round spiky flower heads with blue rims on the upper stem", "Faint greyish-green ghost of another plant in the left margin"],
+      "confidence": "medium"
+    }
+  ]
+}

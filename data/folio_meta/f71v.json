@@ -1,0 +1,36 @@
+{
+ "folio": "f71v",
+ "observations": [
+  {
+   "pdf_page": 130,
+   "folio": "f71v",
+   "section": "zodiac",
+   "illustration": {
+    "summary": "Circle with a central reddish animal with a green head and a word nearby; ring of human figures in tubs in red, green and blue clothing, with stars and ring text between.",
+    "plant": null,
+    "astro": {
+     "n_circles": 3,
+     "zodiac_sign": "unclear",
+     "centre_image": "reddish animal with green head",
+     "n_human_figures": 14,
+     "n_stars": 6,
+     "sun_or_moon_face": false
+    },
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "little",
+    "approx_lines": 0,
+    "paragraph_text_position": "in_rings"
+   },
+   "labels": [],
+   "notable": [
+    "red and green clothing",
+    "figure with a green hat in the top ring"
+   ],
+   "confidence": "low",
+   "repairs": []
+  }
+ ]
+}

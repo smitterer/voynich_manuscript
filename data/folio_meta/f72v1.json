@@ -1,0 +1,42 @@
+{
+ "folio": "f72v1",
+ "observations": [
+  {
+   "pdf_page": 132,
+   "folio": "f72v1",
+   "section": "zodiac",
+   "illustration": {
+    "summary": "Circle with a balance scale (Libra) at the centre, pans tinted blue and a word beneath; ring of human figures, some in tubs, with stars and ring text.",
+    "plant": null,
+    "astro": {
+     "n_circles": 3,
+     "zodiac_sign": "libra",
+     "centre_image": "balance scales with a word beneath",
+     "n_human_figures": 18,
+     "n_stars": 10,
+     "sun_or_moon_face": false
+    },
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "little",
+    "approx_lines": 0,
+    "paragraph_text_position": "in_rings"
+   },
+   "labels": [
+    {
+     "x": 0.52,
+     "y": 0.45,
+     "near": "word beneath the balance scales"
+    }
+   ],
+   "notable": [
+    "blue-tinted scale pans",
+    "round hole in the page at the right of the circle"
+   ],
+   "confidence": "high",
+   "repairs": []
+  }
+ ]
+}

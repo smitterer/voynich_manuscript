@@ -1,0 +1,21 @@
+{
+  "pdf_page": 78,
+  "image_notes": "Full page. Masking-tape strip along the left edge; no neighbouring panels visible.",
+  "panels": [
+    {
+      "folio": "f39v",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with two large cluster-shaped heads of small white and blue flowers on thin stalks, deeply lobed green leaves along the stem, and reddish-brown roots at the base.",
+        "plant": {"n_plants": 1, "root": "branching_roots", "leaf": "lobed", "flower": "cluster_umbel", "colours": ["green", "blue", "white", "brown", "red"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 14, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["Paragraph text across the top of the page", "Roots coloured in reddish-brown tones"],
+      "confidence": "medium"
+    }
+  ]
+}

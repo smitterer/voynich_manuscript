@@ -1,0 +1,23 @@
+{
+  "pdf_page": 151,
+  "image_notes": "Full page scan; folio number 83 in the upper right corner; translucent scan band along the left edge; faint sketch of a neighbouring page at the far left (ignored).",
+  "panels": [
+    {
+      "folio": "f83r",
+      "section": "balneological",
+      "illustration": {
+        "summary": "Text in the upper and middle parts of the page. Left: a woman at a bowl-shaped vessel. Centre-left: a blue-rimmed arch with a woman beside it. Centre-right: a woman holding a pipe. Lower right: a figure in a small tub with a spout.",
+        "plant": null,
+        "astro": null,
+        "balneo": {"n_human_figures": 3, "n_pools": 2, "tubes_or_pipes": true, "water_colour": "blue"},
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 22, "paragraph_text_position": "top"},
+      "labels": [
+        {"x": 0.34, "y": 0.72, "near": "word at the left of the lower figures"}
+      ],
+      "notable": ["Folio number 83 in the upper right corner", "Blue arch drawn in the centre-left", "Figure count is approximate"],
+      "confidence": "medium"
+    }
+  ]
+}

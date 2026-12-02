@@ -1,0 +1,39 @@
+{
+ "folio": "f8r",
+ "observations": [
+  {
+   "pdf_page": 17,
+   "folio": "f8r",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant: a large teal, notched broad leaf at the top of a long pale stem that runs down between two text columns to a branched, tan root at the bottom.",
+    "plant": {
+     "n_plants": 1,
+     "root": "branching_roots",
+     "leaf": "lobed",
+     "flower": "none",
+     "colours": [
+      "green",
+      "brown"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "much",
+    "approx_lines": 30,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [],
+   "notable": [
+    "Stem runs through the middle of the text block in two columns",
+    "Leaf has a few pointed lobes with a light midrib",
+    "Page number 8 in the top right"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

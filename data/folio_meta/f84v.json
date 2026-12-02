@@ -1,0 +1,46 @@
+{
+ "folio": "f84v",
+ "observations": [
+  {
+   "pdf_page": 154,
+   "folio": "f84v",
+   "section": "balneological",
+   "illustration": {
+    "summary": "Two blue-rimmed round baths in the right margin, each with several women, joined by a pipe that runs down the right side. Paragraph text fills the left and centre of the page.",
+    "plant": null,
+    "astro": null,
+    "balneo": {
+     "n_human_figures": 14,
+     "n_pools": 2,
+     "tubes_or_pipes": true,
+     "water_colour": "blue"
+    },
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "much",
+    "approx_lines": 28,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [
+    {
+     "x": 0.93,
+     "y": 0.48,
+     "near": "words in the right margin beside the lower bath"
+    },
+    {
+     "x": 0.93,
+     "y": 0.65,
+     "near": "words in the right margin beside the lower bath"
+    }
+   ],
+   "notable": [
+    "Pipe runs down the right margin between the two baths",
+    "Small writing in the right margin",
+    "Figure count is approximate"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

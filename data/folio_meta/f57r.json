@@ -1,0 +1,39 @@
+{
+ "folio": "f57r",
+ "observations": [
+  {
+   "pdf_page": 113,
+   "folio": "f57r",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant: a pale stem with many green lobed leaves, a few blue tubular flowers on the stem and top, and a tan root mass with branching roots at the base.",
+    "plant": {
+     "n_plants": 1,
+     "root": "branching_roots",
+     "leaf": "lobed",
+     "flower": "multiple_blooms",
+     "colours": [
+      "green",
+      "blue",
+      "other"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 9,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "page number 57 visible at top right",
+    "flowers are tubular and blue"
+   ],
+   "confidence": "high",
+   "repairs": []
+  }
+ ]
+}

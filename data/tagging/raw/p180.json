@@ -1,0 +1,60 @@
+{
+  "pdf_page": 180,
+  "image_notes": "Three-panel foldout spread shown left to right: left page, centre page, right foldout. Edges of neighbouring pages visible at the top left; ignored.",
+  "panels": [
+    {
+      "folio": "f101v",
+      "section": "herbal",
+      "illustration": {
+        "summary": "Left page: about 10 whole plants in rows at the top, green leaves, some with red and brown roots; lower part has paragraph text.",
+        "plant": {"n_plants": 10, "root": "branching_roots", "leaf": "mixed", "flower": "other", "colours": ["green", "red", "brown", "blue"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 8, "paragraph_text_position": "bottom"},
+      "labels": [
+        {"x": 0.12, "y": 0.09, "near": "label above first plant top left"},
+        {"x": 0.42, "y": 0.09, "near": "label above plant top centre"},
+        {"x": 0.70, "y": 0.10, "near": "label above plant top right"},
+        {"x": 0.45, "y": 0.52, "near": "label beside plant in lower middle"}
+      ],
+      "notable": ["Several plants have red-brown roots"],
+      "confidence": "medium"
+    },
+    {
+      "folio": "f102r1",
+      "section": "herbal",
+      "illustration": {
+        "summary": "Centre page: jar column (red and green) along left edge. About 5 large plants with orange-brown roots and broad green leaves; paragraph text in the middle and lower part.",
+        "plant": {"n_plants": 5, "root": "branching_roots", "leaf": "broad_simple", "flower": "none", "colours": ["green", "brown", "red"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 12, "paragraph_text_position": "around_drawing"},
+      "labels": [
+        {"x": 0.40, "y": 0.17, "near": "label above top plant"}
+      ],
+      "notable": ["Jar column of red and green jars on left edge"],
+      "confidence": "medium"
+    },
+    {
+      "folio": "f102r2",
+      "section": "herbal",
+      "illustration": {
+        "summary": "Right foldout: plants at the top with broad green leaves and brown stems, a blue star-shaped flower at top right. Paragraph text in the middle. Bottom strip shows zoomorphic brown creatures in a row.",
+        "plant": {"n_plants": 4, "root": "zoomorphic", "leaf": "mixed", "flower": "other", "colours": ["green", "brown", "blue"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 9, "paragraph_text_position": "around_drawing"},
+      "labels": [
+        {"x": 0.62, "y": 0.93, "near": "label beside bottom creature strip"}
+      ],
+      "notable": ["Zoomorphic brown figures in bottom strip", "Blue star-shaped flower at top right"],
+      "confidence": "low"
+    }
+  ]
+}

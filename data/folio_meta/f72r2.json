@@ -1,0 +1,36 @@
+{
+ "folio": "f72r2",
+ "observations": [
+  {
+   "pdf_page": 130,
+   "folio": "f72r2",
+   "section": "zodiac",
+   "illustration": {
+    "summary": "Circle with two standing figures at the centre, one in a blue robe and one in green, surrounded by a ring of figures and stars and ring text.",
+    "plant": null,
+    "astro": {
+     "n_circles": 3,
+     "zodiac_sign": "none",
+     "centre_image": "two standing figures, one in a blue robe",
+     "n_human_figures": 16,
+     "n_stars": 6,
+     "sun_or_moon_face": false
+    },
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "little",
+    "approx_lines": 0,
+    "paragraph_text_position": "in_rings"
+   },
+   "labels": [],
+   "notable": [
+    "blue robe on the central figure",
+    "green clothing on the second figure"
+   ],
+   "confidence": "low",
+   "repairs": []
+  }
+ ]
+}

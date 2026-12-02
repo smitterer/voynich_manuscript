@@ -1,0 +1,21 @@
+{
+  "pdf_page": 29,
+  "image_notes": "Single page with grey tape strip down the centre-right; edge of the facing page visible at right.",
+  "panels": [
+    {
+      "folio": "f15r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with a sun-like radiating burst at the top, two pale blue bell-shaped flowers with blue tips, and green pinnate leaves with pale bead-like buds along the lower stems. A red root with horizontal branches lies at the base.",
+        "plant": {"n_plants": 1, "root": "single_taproot", "leaf": "compound_pinnate", "flower": "multiple_blooms", "colours": ["green", "blue", "red", "beige", "white", "yellow"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 24, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": ["Handwritten page numbers 15 and 16 at top right (non-Voynich numerals)", "Radiating starburst above the flowers is unusual for the herbal section", "Hole in the page below the flowers"],
+      "confidence": "medium"
+    }
+  ]
+}

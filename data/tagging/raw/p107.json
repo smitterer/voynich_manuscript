@@ -1,0 +1,21 @@
+{
+  "pdf_page": 107,
+  "image_notes": "Single page photo; tape strip at the top-left and stacked page edges at the left. Only panel f54r described.",
+  "panels": [
+    {
+      "folio": "f54r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant: two pale green ovoid cone-like heads with red-and-white tips at the top, long green pinnate leaves with serrated edges along a central stem, and brown fan-like branching roots at the base.",
+        "plant": {"n_plants": 1, "root": "branching_roots", "leaf": "compound_pinnate", "flower": "cone_or_spike", "colours": ["green", "white", "red", "brown"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 17, "paragraph_text_position": "top_and_bottom"},
+      "labels": [],
+      "notable": ["page number 54 visible at top right", "fan-shaped roots drawn with brown lines"],
+      "confidence": "high"
+    }
+  ]
+}

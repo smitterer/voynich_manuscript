@@ -1,0 +1,41 @@
+{
+ "folio": "f22v",
+ "observations": [
+  {
+   "pdf_page": 44,
+   "folio": "f22v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One tall plant with a rounded pale head at the top (yellow-tipped with blue spots), branching stems carrying lobed green fan-shaped clusters with scalloped white edges, a pale bulb-like base with fibrous roots, and a thorny red-brown stem-like structure running along the bottom.",
+    "plant": {
+     "n_plants": 1,
+     "root": "bulbous_tuber",
+     "leaf": "lobed",
+     "flower": "single_bloom",
+     "colours": [
+      "green",
+      "yellow",
+      "blue",
+      "brown",
+      "white"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 14,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [],
+   "notable": [
+    "Paragraph text in two blocks, left and top right of the plant",
+    "Faint blue-green shadow shapes at left of the plant, probably offset from the page below"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

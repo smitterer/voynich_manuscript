@@ -1,0 +1,41 @@
+{
+ "folio": "f11v",
+ "observations": [
+  {
+   "pdf_page": 24,
+   "folio": "f11v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant with a large rounded, cone-like head made of overlapping green and brown scales, topped by a blue and white tuft. Thin stem runs down to a branching root system with small rounded tips in red and brown outlines.",
+    "plant": {
+     "n_plants": 1,
+     "root": "branching_roots",
+     "leaf": "other",
+     "flower": "cone_or_spike",
+     "colours": [
+      "green",
+      "brown",
+      "blue",
+      "white",
+      "red"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "little",
+    "approx_lines": 10,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [],
+   "notable": [
+    "Paragraph text in two columns beside the stem",
+    "Small dark hole in the scale mass at left"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

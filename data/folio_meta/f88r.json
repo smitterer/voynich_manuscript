@@ -1,0 +1,85 @@
+{
+ "folio": "f88r",
+ "observations": [
+  {
+   "pdf_page": 161,
+   "folio": "f88r",
+   "section": "pharmaceutical",
+   "illustration": {
+    "summary": "Three tall jars with red, green and cream bands stacked along the left edge. The rest of the page shows separate plant parts: roots of several shapes, bulb-like and tuberous pieces, leaves, small round flower heads and a branch with leaves at the upper right. No whole plant is drawn.",
+    "plant": null,
+    "astro": null,
+    "balneo": null,
+    "pharma": {
+     "n_containers": 3,
+     "n_plant_fragments": 20
+    }
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 12,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [
+    {
+     "x": 0.23,
+     "y": 0.09,
+     "near": "first root at top left"
+    },
+    {
+     "x": 0.38,
+     "y": 0.11,
+     "near": "second root in top row"
+    },
+    {
+     "x": 0.52,
+     "y": 0.11,
+     "near": "third root in top row"
+    },
+    {
+     "x": 0.76,
+     "y": 0.11,
+     "near": "fifth root in top row"
+    },
+    {
+     "x": 0.18,
+     "y": 0.36,
+     "near": "left root in middle row"
+    },
+    {
+     "x": 0.36,
+     "y": 0.34,
+     "near": "brown root in middle row"
+    },
+    {
+     "x": 0.58,
+     "y": 0.34,
+     "near": "green tuber in middle row"
+    },
+    {
+     "x": 0.86,
+     "y": 0.31,
+     "near": "leaves on branch at upper right"
+    },
+    {
+     "x": 0.24,
+     "y": 0.64,
+     "near": "lower root beside the lowest jar"
+    },
+    {
+     "x": 0.72,
+     "y": 0.58,
+     "near": "plant fragment in lower middle"
+    }
+   ],
+   "notable": [
+    "page number 88 at top right",
+    "three jars stacked on the left edge",
+    "no whole plant drawn",
+    "greenish and brown wash behind some drawings"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

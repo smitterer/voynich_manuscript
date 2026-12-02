@@ -1,0 +1,21 @@
+{
+  "pdf_page": 45,
+  "image_notes": "Full manuscript page photo with a tape strip along the right edge; page is evenly lit, no panel boundaries.",
+  "panels": [
+    {
+      "folio": "f23r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "Two plants with lobed green palmate leaves on thin stems, small blue five-petalled flowers in clusters at the tops of the stems, and a horizontal segmented rhizome along the bottom with downward roots.",
+        "plant": {"n_plants": 2, "root": "rhizome_horizontal", "leaf": "lobed", "flower": "cluster_umbel", "colours": ["green", "blue", "brown", "white"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 10, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["Handwritten page number 23 at top right", "Paragraph text occupies the top band only"],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "pdf_page": 91,
+  "image_notes": "Single page scan, black background at edges, grey tape strip over the left third, page number visible at top right, marginal ornaments on the right page edge.",
+  "panels": [
+    {
+      "folio": "f46r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "Three plants with tongue-shaped green leaves stacked along upright stems, pale yellow and white flower heads on top, and a mass of thin pale roots below. Paragraph text at the top.",
+        "plant": {"n_plants": 3, "root": "branching_roots", "leaf": "broad_simple", "flower": "multiple_blooms", "colours": ["green", "yellow", "white", "brown"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 12, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["page number 46 at top right", "leaves have curled tips", "red and blue marginal ornaments on the right page edge"],
+      "confidence": "medium"
+    }
+  ]
+}

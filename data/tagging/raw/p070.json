@@ -1,0 +1,21 @@
+{
+  "pdf_page": 70,
+  "image_notes": "Gutter at right edge; faint blue-grey plant-like wash shapes across the left half (bleed-through); a small partial drawing visible at the far left edge.",
+  "panels": [
+    {
+      "folio": "f35v",
+      "section": "herbal",
+      "illustration": {
+        "summary": "A tall plant with a thick green stem, dark-green lobed leaves at the top, clusters of small blue flowers and a few red berries along the branches, and reddish-brown roots at the base that spread into splayed shapes.",
+        "plant": {"n_plants": 1, "root": "branching_roots", "leaf": "lobed", "flower": "cluster_umbel", "colours": ["green", "blue", "red", "brown"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 24, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": ["No page number visible", "Dense paragraph text in one column to the left of the plant", "Faint blue-grey bleed-through shapes fill the left half of the page"],
+      "confidence": "medium"
+    }
+  ]
+}

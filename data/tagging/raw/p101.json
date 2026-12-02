@@ -1,0 +1,21 @@
+{
+  "pdf_page": 101,
+  "image_notes": "Grey archival tape strip along the right edge; page number 51 in the top right corner.",
+  "panels": [
+    {
+      "folio": "f51r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with a thick reddish-brown taproot that forks at the base. A tall stem carries five green, lobed, spiky-tipped leaves and a cluster of five small flowers with red and white petals at the top.",
+        "plant": {"n_plants": 1, "root": "single_taproot", "leaf": "lobed", "flower": "cluster_umbel", "colours": ["green", "red", "white", "brown"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 14, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["Page number 51 in the top right corner", "Faint grey-green ghost drawing on the left of the page"],
+      "confidence": "high"
+    }
+  ]
+}

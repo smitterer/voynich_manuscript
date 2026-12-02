@@ -1,0 +1,21 @@
+{
+  "pdf_page": 116,
+  "image_notes": "Full page with tape strip along the left edge. Page number partly visible top right. Large empty area in the lower part of the page.",
+  "panels": [
+    {
+      "folio": "f58v",
+      "section": "text_with_marginal_stars",
+      "illustration": {
+        "summary": "No illustration. Text in several paragraph blocks, with a small star drawing at the top left.",
+        "plant": null,
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 30, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["Star drawing at top left", "Lower third of page without text", "Paragraph blocks start with a separate marked line"],
+      "confidence": "medium"
+    }
+  ]
+}

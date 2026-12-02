@@ -1,0 +1,40 @@
+{
+ "folio": "f34v",
+ "observations": [
+  {
+   "pdf_page": 68,
+   "folio": "f34v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "A branching plant with many round green and brown fruit-like bodies hanging from spreading stems, three thistle-like flower or seed heads at the top, and broad reddish-brown roots spreading along the bottom of the page.",
+    "plant": {
+     "n_plants": 1,
+     "root": "branching_roots",
+     "leaf": "none_visible",
+     "flower": "berries_or_fruit",
+     "colours": [
+      "green",
+      "brown",
+      "white"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 11,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "No page number visible",
+    "Three spiky flower or seed heads with pale brown and cream tones at the top of the plant",
+    "Some fruit-like bodies are green, others brown"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

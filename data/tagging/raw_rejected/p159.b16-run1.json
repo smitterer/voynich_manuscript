@@ -1,0 +1,21 @@
+{
+  "pdf_page": 159,
+  "image_notes": "Single page. Printed number 87 at top right.",
+  "panels": [
+    {
+      "folio": "f87r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant: broad green lobed leaves on a stem, several small blue flowers at the top, and a brown root with several branches at the base.",
+        "plant": {"n_plants": 1, "root": "branching_roots", "leaf": "lobed", "flower": "multiple_blooms", "colours": ["green", "brown", "blue"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 15, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": ["Blue flowers at the top of the stem"],
+      "confidence": "medium"
+    }
+  ]
+}

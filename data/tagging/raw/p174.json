@@ -1,0 +1,21 @@
+{
+  "pdf_page": 174,
+  "image_notes": "Single page with no clearly visible printed page number. Faint bleed-through of a plant from the facing page at left-centre. Right edge shows part of a neighbouring page.",
+  "panels": [
+    {
+      "folio": "f96v",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One tall stem with long arrowhead-shaped green leaves along both sides, clusters of pale red round berries hanging from the lower side branches, and a single tan rough tuber with fine rootlets at the base.",
+        "plant": {"n_plants": 1, "root": "bulbous_tuber", "leaf": "broad_simple", "flower": "berries_or_fruit", "colours": ["green", "red", "brown"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 13, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["Short heading line at top right above the text block", "Faint bleed-through of a plant from the facing page"],
+      "confidence": "medium"
+    }
+  ]
+}

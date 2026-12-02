@@ -1,0 +1,21 @@
+{
+  "pdf_page": 77,
+  "image_notes": "Full page. Page edge and masking-tape strip visible at the right; no neighbouring panel included.",
+  "panels": [
+    {
+      "folio": "f39r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "A horizontal rhizome with pale pinkish-brown root filaments at the bottom, from which several upright shoots with elongated green dotted leaves rise; one blue bloom with a yellow-and-white centre sits on a long pale stalk at the upper right.",
+        "plant": {"n_plants": 1, "root": "rhizome_horizontal", "leaf": "broad_simple", "flower": "single_bloom", "colours": ["green", "blue", "brown", "yellow", "white"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 15, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["Page number 39 at top right", "Leaves marked with small dark dots", "Paragraph text across the top of the page, with one short line below the flower"],
+      "confidence": "high"
+    }
+  ]
+}

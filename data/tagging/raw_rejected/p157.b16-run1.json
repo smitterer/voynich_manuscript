@@ -1,0 +1,36 @@
+{
+  "pdf_page": 157,
+  "image_notes": "Two-page spread. Left page is text only. Right page shows tubes and spray-like dots. A printed number 86 is visible on the left page and a number 129 at the bottom right of the right page.",
+  "panels": [
+    {
+      "folio": "f86v5",
+      "section": "text_only",
+      "illustration": {
+        "summary": "No drawing on this panel. Dense paragraph text in blocks over the full page.",
+        "plant": null,
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 33, "paragraph_text_position": "full_page"},
+      "labels": [],
+      "notable": ["Printed number 86 at top of the page"],
+      "confidence": "high"
+    },
+    {
+      "folio": "f86v3",
+      "section": "other",
+      "illustration": {
+        "summary": "Drawn tubes with scalloped or shell-like ends, some ending in small dot sprays. Several text blocks sit around them. No human figures are visible.",
+        "plant": null,
+        "astro": null,
+        "balneo": {"n_human_figures": 0, "n_pools": 0, "tubes_or_pipes": true, "water_colour": "none"},
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 30, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": ["Tubes with spray dots and no human figures visible", "Printed number 129 at bottom right"],
+      "confidence": "low"
+    }
+  ]
+}

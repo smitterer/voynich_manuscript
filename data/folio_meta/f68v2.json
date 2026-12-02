@@ -1,0 +1,29 @@
+{
+ "folio": "f68v2",
+ "observations": [
+  {
+   "pdf_page": 124,
+   "folio": "f68v2",
+   "section": "cosmological",
+   "illustration": {
+    "summary": "Circle with a dark blue eight-petal star at the centre, thin rays running out to the outer ring, and small gold-brown stars (some green) arranged between the rays; paragraph text in lines at top.",
+    "plant": null,
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "little",
+    "approx_lines": 5,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "blue petals with pale outlines",
+    "a few green stars"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

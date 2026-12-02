@@ -1,0 +1,21 @@
+{
+  "pdf_page": 39,
+  "image_notes": "Small low-resolution scan of one manuscript page; printed folio number at upper right; left edge shows a fragment of the neighbouring page, which is ignored.",
+  "panels": [
+    {
+      "folio": "f20r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One bushy plant: many small green pinnate leaves spread from a short base, with red and green bud-like clusters along the stems and several small dark blue flower tips at the top of thin upright stems.",
+        "plant": {"n_plants": 1, "root": "other", "leaf": "compound_pinnate", "flower": "multiple_blooms", "colours": ["green", "red", "blue", "brown"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 10, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["Image is low resolution, so small details are uncertain", "Root base is only faintly visible"],
+      "confidence": "low"
+    }
+  ]
+}

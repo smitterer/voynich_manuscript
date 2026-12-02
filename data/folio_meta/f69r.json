@@ -1,0 +1,36 @@
+{
+ "folio": "f69r",
+ "observations": [
+  {
+   "pdf_page": 125,
+   "folio": "f69r",
+   "section": "cosmological",
+   "illustration": {
+    "summary": "Circle of small scalloped segments around a ring of radial bars alternating green and blue, with a central compass-like star inside a small disc; ring text between the segments and four lines of paragraph text at top.",
+    "plant": null,
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "little",
+    "approx_lines": 4,
+    "paragraph_text_position": "top"
+   },
+   "labels": [
+    {
+     "x": 0.5,
+     "y": 0.5,
+     "near": "small numerals in the central disc around the star"
+    }
+   ],
+   "notable": [
+    "radial bars in green and blue",
+    "faded blue-green wash",
+    "page number 69 top right"
+   ],
+   "confidence": "high",
+   "repairs": []
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+  "pdf_page": 144,
+  "image_notes": "Full-page photo, dark background at edges, slight perspective. Right-hand edge and spine visible at right; left margin shows a sliver of the neighbouring page with a faint drawing.",
+  "panels": [
+    {
+      "folio": "f79v",
+      "section": "balneological",
+      "illustration": {
+        "summary": "Three human figures in the left margin: a woman in an arched tub at top, a figure reaching out beside a tall tube in the middle, and a figure in a large green pool at the bottom. Animals, including a dog-like and a cat-like figure, sit in the green pool at lower right.",
+        "plant": null,
+        "astro": null,
+        "balneo": {"n_human_figures": 3, "n_pools": 1, "tubes_or_pipes": true, "water_colour": "green"},
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 35, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": [
+        "Animals (dog-like and cat-like figures) in the green pool at lower right",
+        "Tall tube or column running down the left margin",
+        "Faint drawing on neighbouring page visible at left edge"
+      ],
+      "confidence": "medium"
+    }
+  ]
+}

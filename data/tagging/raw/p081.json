@@ -1,0 +1,21 @@
+{
+  "pdf_page": 81,
+  "image_notes": "Full page. Masking-tape strip along the left edge; binding visible at the right edge; no neighbouring panel visible.",
+  "panels": [
+    {
+      "folio": "f41r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with a central stem carrying clusters of fan-shaped, fringed green leaves in an upright arrangement, a pale feathery top, and a pair of brown tuber-like roots at the base.",
+        "plant": {"n_plants": 1, "root": "branching_roots", "leaf": "lobed", "flower": "cluster_umbel", "colours": ["green", "brown"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 22, "paragraph_text_position": "top_and_bottom"},
+      "labels": [],
+      "notable": ["Page number 41 at top right", "Four text blocks: two above and two below the plant", "Brown roots shaped like paired tubers"],
+      "confidence": "high"
+    }
+  ]
+}

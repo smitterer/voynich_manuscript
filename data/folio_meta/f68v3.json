@@ -1,0 +1,35 @@
+{
+ "folio": "f68v3",
+ "observations": [
+  {
+   "pdf_page": 124,
+   "folio": "f68v3",
+   "section": "cosmological",
+   "illustration": {
+    "summary": "Coiled spiral-like band of blue and brown scalloped loops with small gold-brown stars, enclosed by a thin circle and an outer ring of text; paragraph text in lines at top.",
+    "plant": null,
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "little",
+    "approx_lines": 4,
+    "paragraph_text_position": "top"
+   },
+   "labels": [
+    {
+     "x": 0.42,
+     "y": 0.46,
+     "near": "short word group in the centre of the spiral"
+    }
+   ],
+   "notable": [
+    "blue and brown ink wash",
+    "small gold-brown stars inside the spiral"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

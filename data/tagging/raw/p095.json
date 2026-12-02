@@ -1,0 +1,21 @@
+{
+  "pdf_page": 95,
+  "image_notes": "Grey archival tape strip along the right edge; page number 48 in the top right corner.",
+  "panels": [
+    {
+      "folio": "f48r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with a thin stalk and pale branching roots. About ten green claw- or fan-shaped leaf clusters with spiky tips hang along the stalk, and three pale cream fluffy flower heads sit at the top.",
+        "plant": {"n_plants": 1, "root": "branching_roots", "leaf": "needle_or_spiky", "flower": "other", "colours": ["green", "white", "brown"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 8, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["Page number 48 in the top right corner", "Paragraph text fills the top of the page in dense lines"],
+      "confidence": "medium"
+    }
+  ]
+}

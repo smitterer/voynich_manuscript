@@ -1,0 +1,21 @@
+{
+  "pdf_page": 31,
+  "image_notes": "Single page; faint ghost of a drawing at the lower left; grey tape strip on the right edge.",
+  "panels": [
+    {
+      "folio": "f16r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with palmate, spiky-lobed green leaves on a pale stem. A branched cluster of small red-dotted flowers and green buds rises at the top. Below, a tan root with fibrous side branches.",
+        "plant": {"n_plants": 1, "root": "branching_roots", "leaf": "lobed", "flower": "cluster_umbel", "colours": ["green", "red", "tan", "brown", "white"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 14, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["Handwritten page number 16 at top right (non-Voynich numeral)", "Faint sun-like ghost drawing at the left (bleed-through)"],
+      "confidence": "medium"
+    }
+  ]
+}

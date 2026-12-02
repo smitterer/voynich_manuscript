@@ -1,0 +1,27 @@
+{
+  "pdf_page": 119,
+  "image_notes": "Full page with text in dense lines. Left margin has a column of short words beside small drawings. Page number 66 at top right.",
+  "panels": [
+    {
+      "folio": "f66r",
+      "section": "balneological",
+      "illustration": {
+        "summary": "Mostly text. Small circular tub shapes with a few figures in the left margin, and a small nude figure lying at the bottom left.",
+        "plant": null,
+        "astro": null,
+        "balneo": {"n_human_figures": 1, "n_pools": 2, "tubes_or_pipes": false, "water_colour": "none"},
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 30, "paragraph_text_position": "top"},
+      "labels": [
+        {"x": 0.04, "y": 0.2, "near": "left margin word beside a small circle"},
+        {"x": 0.04, "y": 0.45, "near": "left margin word beside a small figure"},
+        {"x": 0.04, "y": 0.6, "near": "left margin word beside a small circle"},
+        {"x": 0.12, "y": 0.84, "near": "short line of text above the small figure at bottom left"},
+        {"x": 0.08, "y": 0.86, "near": "small figure at bottom left, lying down"}
+      ],
+      "notable": ["Small nude figure lying at the bottom left", "Small circular tub shapes in the bottom left", "Page number 66 top right"],
+      "confidence": "low"
+    }
+  ]
+}

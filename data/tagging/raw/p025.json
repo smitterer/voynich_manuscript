@@ -1,0 +1,21 @@
+{
+  "pdf_page": 25,
+  "image_notes": "Single page with grey tape strip down the centre-right; a partial page edge at far right.",
+  "panels": [
+    {
+      "folio": "f13r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with broad, lobed green and olive leaves on a central stem with small white and blue buds at the top. Below, a thick reddish-brown bulbous root with fine side roots.",
+        "plant": {"n_plants": 1, "root": "bulbous_tuber", "leaf": "lobed", "flower": "cluster_umbel", "colours": ["green", "brown", "blue", "white", "red"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "little", "approx_lines": 7, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["Handwritten page numbers 13 and 16 in the top right corner (non-Voynich numerals)"],
+      "confidence": "medium"
+    }
+  ]
+}

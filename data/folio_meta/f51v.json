@@ -1,0 +1,39 @@
+{
+ "folio": "f51v",
+ "observations": [
+  {
+   "pdf_page": 102,
+   "folio": "f51v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One tall plant with a green stem and S-shaped curving green leaves wrapped around it. Clusters of small blue berries hang from the top and sides, and tan branching roots lie at the base.",
+    "plant": {
+     "n_plants": 1,
+     "root": "branching_roots",
+     "leaf": "other",
+     "flower": "berries_or_fruit",
+     "colours": [
+      "green",
+      "blue",
+      "brown"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "much",
+    "approx_lines": 19,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "Paragraph text in two blocks above the plant, left and right",
+    "Faint grey-green ghost drawing on the left of the page"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

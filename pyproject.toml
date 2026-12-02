@@ -13,4 +13,5 @@ dependencies = [
     "regex>=2026.11.30",
     "scikit-learn>=1.9.1",
     "scipy>=1.18.1",
+    "tabulate>=0.10.0",
 ]

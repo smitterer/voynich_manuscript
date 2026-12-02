@@ -1,0 +1,28 @@
+{
+  "pdf_page": 153,
+  "image_notes": "Full page scan; folio number 84 in the upper right corner; no overlay; right edge shows the binding.",
+  "panels": [
+    {
+      "folio": "f84r",
+      "section": "balneological",
+      "illustration": {
+        "summary": "Top: scalloped canopy hanging over about thirteen women in green water. Middle: green tub with about nine women and a pipe at the left. Bottom: blue-rimmed pool with about twelve women, a pipe entering from the left. Text lines sit between the figure bands.",
+        "plant": null,
+        "astro": null,
+        "balneo": {"n_human_figures": 34, "n_pools": 3, "tubes_or_pipes": true, "water_colour": "green"},
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 35, "paragraph_text_position": "around_drawing"},
+      "labels": [
+        {"x": 0.20, "y": 0.10, "near": "word under the scalloped canopy"},
+        {"x": 0.31, "y": 0.11, "near": "word under the scalloped canopy"},
+        {"x": 0.45, "y": 0.11, "near": "word under the scalloped canopy"},
+        {"x": 0.62, "y": 0.11, "near": "word under the scalloped canopy"},
+        {"x": 0.81, "y": 0.11, "near": "word under the scalloped canopy"},
+        {"x": 0.07, "y": 0.59, "near": "word at the left of the middle tub"}
+      ],
+      "notable": ["Folio number 84 in the upper right corner", "Bottom pool is blue while top and middle are green", "Figure count is approximate"],
+      "confidence": "low"
+    }
+  ]
+}

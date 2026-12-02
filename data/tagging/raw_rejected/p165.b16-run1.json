@@ -1,0 +1,36 @@
+{
+  "pdf_page": 165,
+  "image_notes": "Problem: the job lists two panel ids but the image shows one main page plus a sliver of a neighbouring page at the left edge, which is ignored. The main page is described as f90r1. f90r2 has no visible content and is a placeholder.",
+  "panels": [
+    {
+      "folio": "f90r1",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant: long green pointed leaflets in a pinnate arrangement, three blue cross-shaped flowers at the top, and a thick tan root that bends and ends in claw-like tips at the base.",
+        "plant": {"n_plants": 1, "root": "other", "leaf": "compound_pinnate", "flower": "multiple_blooms", "colours": ["green", "blue", "other"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 12, "paragraph_text_position": "top_and_bottom"},
+      "labels": [],
+      "notable": ["Tan root with claw-like tips", "Text blocks above and below the plant"],
+      "confidence": "medium"
+    },
+    {
+      "folio": "f90r2",
+      "section": "other",
+      "illustration": {
+        "summary": "not visible in this image",
+        "plant": null,
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "none", "approx_lines": null, "paragraph_text_position": "none"},
+      "labels": [],
+      "notable": ["Panel id given in job but not visible in this image"],
+      "confidence": "low"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "pdf_page": 19,
+  "image_notes": "Full-page scan with a slight shadow along the left gutter; no tape band visible.",
+  "panels": [
+    {
+      "folio": "f9r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with lobed, fleshy green leaves on red-brown stems, a thick brown hairy root, and upper stems bearing dotted reddish-brown spike clusters.",
+        "plant": {"n_plants": 1, "root": "single_taproot", "leaf": "lobed", "flower": "cone_or_spike", "colours": ["green", "brown", "other"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 14, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["Dotted reddish-brown spike clusters at the top of the upper stems", "Red stems", "Root has fine hair-like rootlets", "Page number 9 in the top right"],
+      "confidence": "medium"
+    }
+  ]
+}

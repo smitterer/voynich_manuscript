@@ -1,0 +1,44 @@
+{
+ "folio": "f102r1",
+ "observations": [
+  {
+   "pdf_page": 180,
+   "folio": "f102r1",
+   "section": "herbal",
+   "illustration": {
+    "summary": "Centre page: jar column (red and green) along left edge. About 5 large plants with orange-brown roots and broad green leaves; paragraph text in the middle and lower part.",
+    "plant": {
+     "n_plants": 5,
+     "root": "branching_roots",
+     "leaf": "broad_simple",
+     "flower": "none",
+     "colours": [
+      "green",
+      "brown",
+      "red"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 12,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [
+    {
+     "x": 0.4,
+     "y": 0.17,
+     "near": "label above top plant"
+    }
+   ],
+   "notable": [
+    "Jar column of red and green jars on left edge"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

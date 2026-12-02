@@ -1,0 +1,21 @@
+{
+  "pdf_page": 40,
+  "image_notes": "Full-page scan of one manuscript page; faded printed folio number at upper right; tape strip along the left edge; a short dark stroke near the top edge is not part of the drawing.",
+  "panels": [
+    {
+      "folio": "f20v",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant: several dark blue cup-shaped flower heads with pale spiky bracts on thin stalks, long narrow green leaves with white stripes running diagonally along the stem, and a tan bulbous base at the bottom edge.",
+        "plant": {"n_plants": 1, "root": "bulbous_tuber", "leaf": "narrow_linear", "flower": "multiple_blooms", "colours": ["green", "blue", "white", "brown"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 11, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["Striped leaves: green segments alternating with pale gaps", "Root base cut off by the lower page edge"],
+      "confidence": "medium"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+ "folio": "f71r",
+ "observations": [
+  {
+   "pdf_page": 129,
+   "folio": "f71r",
+   "section": "zodiac",
+   "illustration": {
+    "summary": "Circle with a central horned animal (goat or ram) and a word beneath it; ring of standing human figures in tubs with red, green and blue clothing and stars between them; ring text in between.",
+    "plant": null,
+    "astro": {
+     "n_circles": 3,
+     "zodiac_sign": "unclear",
+     "centre_image": "horned goat-like animal with a word beneath",
+     "n_human_figures": 12,
+     "n_stars": 10,
+     "sun_or_moon_face": false
+    },
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "little",
+    "approx_lines": 0,
+    "paragraph_text_position": "in_rings"
+   },
+   "labels": [
+    {
+     "x": 0.45,
+     "y": 0.52,
+     "near": "word beneath the central animal"
+    }
+   ],
+   "notable": [
+    "red, green and blue clothing and tubs",
+    "page number 71 top right"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

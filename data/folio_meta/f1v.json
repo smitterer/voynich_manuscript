@@ -1,0 +1,40 @@
+{
+ "folio": "f1v",
+ "observations": [
+  {
+   "pdf_page": 4,
+   "folio": "f1v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One branching plant with alternating green and ochre-yellow oval leaves on a central stem, a white flower with a brown bud at the top, and a scalloped mound drawn as its base.",
+    "plant": {
+     "n_plants": 1,
+     "root": "other",
+     "leaf": "broad_simple",
+     "flower": "single_bloom",
+     "colours": [
+      "green",
+      "yellow",
+      "brown",
+      "white"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "much",
+    "approx_lines": 18,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [],
+   "notable": [
+    "four text blocks flank the lower stem, two on each side",
+    "base drawn as a stacked scalloped mound"
+   ],
+   "confidence": "high",
+   "repairs": []
+  }
+ ]
+}

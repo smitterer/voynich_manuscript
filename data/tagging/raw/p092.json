@@ -1,0 +1,21 @@
+{
+  "pdf_page": 92,
+  "image_notes": "Single page scan, black background at edges, grey tape strip at the top edge, no page number visible.",
+  "panels": [
+    {
+      "folio": "f46v",
+      "section": "herbal",
+      "illustration": {
+        "summary": "Single plant with jagged-edged dark-green leaves, branched stalks carrying blue-cupped flower heads with yellow centres, and a starburst of tan roots with red marks at the crown. Paragraph text at the top in two blocks.",
+        "plant": {"n_plants": 1, "root": "branching_roots", "leaf": "lobed", "flower": "cluster_umbel", "colours": ["green", "blue", "yellow", "brown", "red"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 16, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["red marks at the root crown", "no page number visible", "faint green wash at the top of the page"],
+      "confidence": "medium"
+    }
+  ]
+}

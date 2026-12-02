@@ -1,0 +1,43 @@
+{
+ "folio": "f16v",
+ "observations": [
+  {
+   "pdf_page": 32,
+   "folio": "f16v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "Plant with a large dark blue flower at the top and three smaller red starburst flower heads on curved stalks. A pale central stem rises from a tan bulb-like root with several lobes. No leaves clearly visible.",
+    "plant": {
+     "n_plants": 1,
+     "root": "bulbous_tuber",
+     "leaf": "none_visible",
+     "flower": "multiple_blooms",
+     "colours": [
+      "blue",
+      "red",
+      "white",
+      "other"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 14,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "Numeral 29 in the bottom right corner (non-Voynich, folio-style numbering)",
+    "Faint green-grey ghost of another plant at the left (bleed-through)"
+   ],
+   "confidence": "medium",
+   "repairs": [
+    "panel 0: colour 'beige' -> 'other'",
+    "panel 0: colour 'tan' -> 'other'"
+   ]
+  }
+ ]
+}

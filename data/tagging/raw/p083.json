@@ -1,0 +1,21 @@
+{
+  "pdf_page": 83,
+  "image_notes": "Full page. Masking-tape strip along the left edge; page edge and binding visible at the right; no neighbouring panel visible.",
+  "panels": [
+    {
+      "folio": "f42r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with a large single green ovate leaf at the upper right, a long stem running down to a set of thin pale roots, and two small reddish lobed leaves beside the stem; no flower visible.",
+        "plant": {"n_plants": 1, "root": "branching_roots", "leaf": "broad_simple", "flower": "none", "colours": ["green", "red", "brown"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 22, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": ["Page number 42 at top right", "Ornamental initial at the top left of the text block", "Large leaf reaches the upper page edge"],
+      "confidence": "high"
+    }
+  ]
+}

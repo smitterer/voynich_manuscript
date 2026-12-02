@@ -1,0 +1,39 @@
+{
+ "folio": "f94v",
+ "observations": [
+  {
+   "pdf_page": 170,
+   "folio": "f94v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "Left panel: a tall stem topped by a dark-centred round flower head with a green bud, a fan of elongated green leaves below it with some dark blue tips, and orange-brown and dark brown bulbous roots or fruits at the base.",
+    "plant": {
+     "n_plants": 1,
+     "root": "bulbous_tuber",
+     "leaf": "broad_simple",
+     "flower": "single_bloom",
+     "colours": [
+      "green",
+      "blue",
+      "brown"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 9,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "Foldout panel: left of three",
+    "Dark bulbous shapes at the base may be roots or fruits"
+   ],
+   "confidence": "low",
+   "repairs": []
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+  "pdf_page": 12,
+  "image_notes": "Full page photo; the page is slightly tilted and the adjacent page edges are visible at the margins.",
+  "panels": [
+    {
+      "folio": "f5v",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with jagged, serrated green leaves on thin stems, several small red and blue flowers at the upper stems, and a brown tuber with thin roots at the base. A faint blue-green wash lies behind the plant.",
+        "plant": {
+          "n_plants": 1,
+          "root": "bulbous_tuber",
+          "leaf": "lobed",
+          "flower": "multiple_blooms",
+          "colours": ["green", "red", "blue", "brown"]
+        },
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 9, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": [
+        "small red and blue flowers on the upper stems",
+        "faint blue-green cloud-like wash behind the plant"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

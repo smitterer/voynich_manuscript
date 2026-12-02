@@ -1,0 +1,50 @@
+{
+  "pdf_page": 131,
+  "image_notes": "Two-panel spread; page numbers 72 and 73 partly visible at the top right; the left circle sits on a shadowed fold; photo shows a horizontal crease.",
+  "panels": [
+    {
+      "folio": "f72v3",
+      "section": "zodiac",
+      "illustration": {
+        "summary": "Circle with a central grey-brown horse-like animal with a red spot and a word beneath; outer rings of human figures, animals and stars with ring text.",
+        "plant": null,
+        "astro": {
+          "n_circles": 3,
+          "zodiac_sign": "unclear",
+          "centre_image": "grey-brown horse-like animal with a red spot",
+          "n_human_figures": 16,
+          "n_stars": 6,
+          "sun_or_moon_face": false
+        },
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "little", "approx_lines": 0, "paragraph_text_position": "in_rings"},
+      "labels": [{"x": 0.42, "y": 0.66, "near": "word beneath the central animal"}],
+      "notable": ["red spot on the animal", "page number 72 partly visible top right"],
+      "confidence": "medium"
+    },
+    {
+      "folio": "f72v2",
+      "section": "zodiac",
+      "illustration": {
+        "summary": "Circle with a central standing figure in a blue robe, outer rings of figures and animals with stars and ring text.",
+        "plant": null,
+        "astro": {
+          "n_circles": 3,
+          "zodiac_sign": "none",
+          "centre_image": "standing figure in a blue robe",
+          "n_human_figures": 14,
+          "n_stars": 6,
+          "sun_or_moon_face": false
+        },
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "little", "approx_lines": 0, "paragraph_text_position": "in_rings"},
+      "labels": [],
+      "notable": ["blue robe is the only coloured figure", "page number 73 partly visible top right"],
+      "confidence": "medium"
+    }
+  ]
+}

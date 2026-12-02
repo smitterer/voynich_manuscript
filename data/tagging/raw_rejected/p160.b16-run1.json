@@ -1,0 +1,30 @@
+{
+  "pdf_page": 160,
+  "image_notes": "Single page. Printed number 88 at top right. Roots and leaves are drawn in brown, tan and green and some are faded.",
+  "panels": [
+    {
+      "folio": "f87v",
+      "section": "pharmaceutical",
+      "illustration": {
+        "summary": "Three red-and-green jars stacked in a column at the left edge. Roots, bulbs and leaf fragments in rows across the top and middle. Text blocks sit between the rows.",
+        "plant": null,
+        "astro": null,
+        "balneo": null,
+        "pharma": {"n_containers": 3, "n_plant_fragments": 14}
+      },
+      "text_amount": {"level": "medium", "approx_lines": 15, "paragraph_text_position": "around_drawing"},
+      "labels": [
+        {"x": 0.24, "y": 0.09, "near": "root in top row, first from left"},
+        {"x": 0.33, "y": 0.11, "near": "root in top row, second from left"},
+        {"x": 0.40, "y": 0.12, "near": "root in top row, third from left"},
+        {"x": 0.47, "y": 0.11, "near": "root in top row, fourth from left"},
+        {"x": 0.61, "y": 0.10, "near": "root in top row, fifth from left"},
+        {"x": 0.74, "y": 0.11, "near": "root in top row, sixth from left"},
+        {"x": 0.20, "y": 0.37, "near": "plant fragment in middle row, left"},
+        {"x": 0.50, "y": 0.38, "near": "jar-shaped plant part in middle row"}
+      ],
+      "notable": ["Printed number 88 at top right", "Roots and leaves faded in places"],
+      "confidence": "medium"
+    }
+  ]
+}

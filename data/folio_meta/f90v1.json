@@ -1,0 +1,38 @@
+{
+ "folio": "f90v1",
+ "observations": [
+  {
+   "pdf_page": 166,
+   "folio": "f90v1",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant: two large blue globular flower heads with white bases on long stalks, spiky green lobed leaves at the centre, and a tan branching root below.",
+    "plant": {
+     "n_plants": 1,
+     "root": "branching_roots",
+     "leaf": "lobed",
+     "flower": "multiple_blooms",
+     "colours": [
+      "blue",
+      "green",
+      "other"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 18,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [],
+   "notable": [
+    "Two large blue flower heads with white bases"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

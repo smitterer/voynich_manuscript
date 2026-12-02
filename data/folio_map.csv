@@ -163,8 +163,8 @@ pdf_page,png,iiif_canvas,iiif_label,iiif_canvas_id,zl_pages,confidence,note,aspe
 162,data/pages/pdf162.png,162,88v and 89r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006233,f88v f89r1 f89r2,high,,2.378
 163,data/pages/pdf163.png,163,89v (part),https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006234,f89v2,medium,label '89v (part)',1.115
 164,data/pages/pdf164.png,164,89v (part) and 90r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006235,f89v1 f90r1 f90r2,medium,label '89v (part) and 90r',2.003
-165,data/pages/pdf165.png,165,90r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006236,f90r1 f90r2,low,"label '90r': second shot, panel not resolved",0.731
-166,data/pages/pdf166.png,166,90v (part),https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006237,f90v2 f90v1,low,label '90v (part)': only one canvas for both panels,0.811
+165,data/pages/pdf165.png,165,90r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006236,f90r1 f90r2,low,"label '90r': single page (folio no. 90) whose plant matches neither panel of p164; panel unresolved, tagger output not merged",0.731
+166,data/pages/pdf166.png,166,90v (part),https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006237,f90v2,medium,"label '90v (part)': single page; fern-like leaves (tagger, blind) match the ZL comment on f90v2 'Leaves of Osmunda regalis'; f90v1 has no separate image",0.811
 167,data/pages/pdf167.png,167,93r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006238,f93r,high,,0.723
 168,data/pages/pdf168.png,168,93v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006239,f93v,high,,0.817
 169,data/pages/pdf169.png,169,94r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006240,f94r,high,,0.715

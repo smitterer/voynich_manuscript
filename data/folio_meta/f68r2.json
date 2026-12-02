@@ -1,0 +1,42 @@
+{
+ "folio": "f68r2",
+ "observations": [
+  {
+   "pdf_page": 123,
+   "folio": "f68r2",
+   "section": "astronomical",
+   "illustration": {
+    "summary": "Scattered star field with labels, a moon-like face at the top and another face in a circle at the bottom.",
+    "plant": null,
+    "astro": {
+     "n_circles": 2,
+     "zodiac_sign": "none",
+     "centre_image": "moon-like face at top",
+     "n_human_figures": null,
+     "n_stars": 50,
+     "sun_or_moon_face": true
+    },
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "little",
+    "approx_lines": 4,
+    "paragraph_text_position": "top"
+   },
+   "labels": [
+    {
+     "x": 0.5,
+     "y": 0.4,
+     "near": "larger star in the centre of the field"
+    }
+   ],
+   "notable": [
+    "Stars in a loose field, each with a label",
+    "Lower circle with a face and blue accents"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

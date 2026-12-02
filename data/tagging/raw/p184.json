@@ -1,0 +1,21 @@
+{
+  "pdf_page": 184,
+  "image_notes": "Single page. Translucent grey band from a protective overlay runs down the left part of the image. Neighbouring leaves visible at the left edge.",
+  "panels": [
+    {
+      "folio": "f103v",
+      "section": "text_with_marginal_stars",
+      "illustration": {
+        "summary": "Text-only page. Dense paragraphs of running text with red star-shaped marks in the left margin. No drawings.",
+        "plant": null,
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 42, "paragraph_text_position": "full_page"},
+      "labels": [],
+      "notable": ["Red star-shaped marks in left margin, about 14", "Translucent protective overlay over left part of page"],
+      "confidence": "high"
+    }
+  ]
+}

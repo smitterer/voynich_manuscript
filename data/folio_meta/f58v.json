@@ -1,0 +1,30 @@
+{
+ "folio": "f58v",
+ "observations": [
+  {
+   "pdf_page": 116,
+   "folio": "f58v",
+   "section": "text_with_marginal_stars",
+   "illustration": {
+    "summary": "No illustration. Text in several paragraph blocks, with a small star drawing at the top left.",
+    "plant": null,
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "much",
+    "approx_lines": 30,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "Star drawing at top left",
+    "Lower third of page without text",
+    "Paragraph blocks start with a separate marked line"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

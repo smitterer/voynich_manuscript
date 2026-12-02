@@ -1,0 +1,39 @@
+{
+ "folio": "f29v",
+ "observations": [
+  {
+   "pdf_page": 58,
+   "folio": "f29v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant with spiky, curved green leaves at the base, a tall stalk with green bud-like forms along it, and a cluster of dark blue blooms at the top. The root is a grey-brown horizontal form at the bottom.",
+    "plant": {
+     "n_plants": 1,
+     "root": "other",
+     "leaf": "needle_or_spiky",
+     "flower": "multiple_blooms",
+     "colours": [
+      "green",
+      "blue",
+      "brown"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 14,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [],
+   "notable": [
+    "page number 30 at top right",
+    "faint green marks at left edge"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "folio": "f81r",
+ "observations": [
+  {
+   "pdf_page": 147,
+   "folio": "f81r",
+   "section": "balneological",
+   "illustration": {
+    "summary": "Two green-filled tubs: an oval tub at the top with seven women, and a larger tub at the bottom with six women. A blue pipe links the two tubs along the left side. Continuous paragraph text fills the middle of the page.",
+    "plant": null,
+    "astro": null,
+    "balneo": {
+     "n_human_figures": 13,
+     "n_pools": 2,
+     "tubes_or_pipes": true,
+     "water_colour": "green"
+    },
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "much",
+    "approx_lines": 32,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [],
+   "notable": [
+    "Folio number 81 in the upper right corner",
+    "Blue pipe connects the top tub to the bottom tub",
+    "Lower tub stands on visible legs or a stand"
+   ],
+   "confidence": "high",
+   "repairs": []
+  }
+ ]
+}

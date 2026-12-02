@@ -1,0 +1,43 @@
+{
+ "folio": "f43r",
+ "observations": [
+  {
+   "pdf_page": 85,
+   "folio": "f43r",
+   "section": "herbal",
+   "illustration": {
+    "summary": "Row of about nine small plants with green rounded leaves, blue-grey stems and pale flower heads with yellow centres along the top; a dense mass of reddish-brown roots forms the base. Paragraph text only, above the drawing.",
+    "plant": {
+     "n_plants": 9,
+     "root": "branching_roots",
+     "leaf": "round",
+     "flower": "multiple_blooms",
+     "colours": [
+      "green",
+      "brown",
+      "blue",
+      "yellow",
+      "white"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "much",
+    "approx_lines": 15,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "page number 43 at top right",
+    "stems tinted blue-grey",
+    "flower heads with yellow centres",
+    "roots form a dense mass across the full width"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

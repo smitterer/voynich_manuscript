@@ -1,0 +1,40 @@
+{
+ "folio": "f4v",
+ "observations": [
+  {
+   "pdf_page": 10,
+   "folio": "f4v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant with a dark-blue bell-shaped flower at the top right, green star-shaped buds along the stem, crescent-shaped green leaves on a pale stalk, and a brown bulbous root with branching roots at the bottom. A faint green ghost plant lies in the left half.",
+    "plant": {
+     "n_plants": 1,
+     "root": "bulbous_tuber",
+     "leaf": "other",
+     "flower": "single_bloom",
+     "colours": [
+      "blue",
+      "green",
+      "brown"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 13,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "crescent or hook-shaped green leaves",
+    "green star-shaped spiky buds along the stem",
+    "faint green ghost plant in the left half"
+   ],
+   "confidence": "high",
+   "repairs": []
+  }
+ ]
+}

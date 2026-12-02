@@ -1,0 +1,30 @@
+{
+  "pdf_page": 163,
+  "image_notes": "Open spread; only the right-hand page is described here (panel f89v2). Page number 89 at top right. Thin strip of the neighbouring page is visible at the far left edge and is ignored. Pale green, blue and red-brown washes across the drawings.",
+  "panels": [
+    {
+      "folio": "f89v2",
+      "section": "pharmaceutical",
+      "illustration": {
+        "summary": "Three tall jars with blue, green and cream bands down the left side. The rest of the page shows plant parts in pale brown, red-brown and green: root systems with fine hairs, leaf-like green blobs and fragments, bulbs and tuber-like pieces. No whole plant with a clear stem and leaves is drawn.",
+        "plant": null,
+        "astro": null,
+        "balneo": null,
+        "pharma": {"n_containers": 3, "n_plant_fragments": 15}
+      },
+      "text_amount": {"level": "medium", "approx_lines": 18, "paragraph_text_position": "around_drawing"},
+      "labels": [
+        {"x": 0.16, "y": 0.21, "near": "top-left root"},
+        {"x": 0.16, "y": 0.44, "near": "red-brown root beside the middle jar"},
+        {"x": 0.27, "y": 0.44, "near": "green bulb on a stalk"},
+        {"x": 0.45, "y": 0.44, "near": "pale plant part in the centre"},
+        {"x": 0.65, "y": 0.46, "near": "green plant part with a red root"},
+        {"x": 0.21, "y": 0.86, "near": "lower left plant under the bottom jar"},
+        {"x": 0.33, "y": 0.87, "near": "green leaf in lower middle"},
+        {"x": 0.57, "y": 0.85, "near": "lower middle plant with pale roots"}
+      ],
+      "notable": ["page number 89 at top right", "neighbouring page strip at the far left edge ignored", "three jars with blue bands on the left", "no whole plant clearly drawn"],
+      "confidence": "medium"
+    }
+  ]
+}

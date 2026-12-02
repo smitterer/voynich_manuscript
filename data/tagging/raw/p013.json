@@ -1,0 +1,31 @@
+{
+  "pdf_page": 13,
+  "image_notes": "Full page photo; a faint shape at the right edge may belong to the facing page.",
+  "panels": [
+    {
+      "folio": "f6r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with long pinnate green leaves whose lobes end in fingers, a tall stem topped by tubular green pods with red-rimmed openings, and a cluster of pale wavy roots at the base. Faint green star-shaped washes lie to the left.",
+        "plant": {
+          "n_plants": 1,
+          "root": "branching_roots",
+          "leaf": "compound_pinnate",
+          "flower": "other",
+          "colours": ["green", "red", "white"]
+        },
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 16, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": [
+        "tubular green pods with red-rimmed openings at the top",
+        "page number at the top right",
+        "faint green star-shaped washes on the left"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

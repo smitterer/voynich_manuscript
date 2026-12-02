@@ -1,0 +1,21 @@
+{
+  "pdf_page": 161,
+  "image_notes": "Spread of three panels: left jars and roots, centre a plant with blue flower heads, right a plant with teal round clusters. Only the leftmost panel is described, since the job lists one id. The centre and right panels are extra and not described. Printed number 89 at top right.",
+  "panels": [
+    {
+      "folio": "f88r",
+      "section": "pharmaceutical",
+      "illustration": {
+        "summary": "Three jars stacked in a column on the left side of the panel, with roots and leaf fragments in the upper and lower areas and text lines between them.",
+        "plant": null,
+        "astro": null,
+        "balneo": null,
+        "pharma": {"n_containers": 3, "n_plant_fragments": 12}
+      },
+      "text_amount": {"level": "medium", "approx_lines": 14, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": ["Printed number 89 at top right of the spread"],
+      "confidence": "medium"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+ "folio": "f101v",
+ "observations": [
+  {
+   "pdf_page": 179,
+   "folio": "f101v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "About 8 plants in the upper half, green leaves with orange-brown roots, some broad rounded leaves. Column of jars (red, blue, white) along the left edge. Lower-left shows a cluster of small green leaves. Paragraph text in the middle band.",
+    "plant": {
+     "n_plants": 8,
+     "root": "branching_roots",
+     "leaf": "mixed",
+     "flower": "other",
+     "colours": [
+      "green",
+      "brown",
+      "red",
+      "blue"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 8,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [
+    {
+     "x": 0.34,
+     "y": 0.22,
+     "near": "label beside upper plant"
+    },
+    {
+     "x": 0.62,
+     "y": 0.58,
+     "near": "label above lower plant"
+    }
+   ],
+   "notable": [
+    "Column of jars along left edge",
+    "Translucent foldout sheet covers right third"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  },
+  {
+   "pdf_page": 180,
+   "folio": "f101v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "Left page: about 10 whole plants in rows at the top, green leaves, some with red and brown roots; lower part has paragraph text.",
+    "plant": {
+     "n_plants": 10,
+     "root": "branching_roots",
+     "leaf": "mixed",
+     "flower": "other",
+     "colours": [
+      "green",
+      "red",
+      "brown",
+      "blue"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 8,
+    "paragraph_text_position": "bottom"
+   },
+   "labels": [
+    {
+     "x": 0.12,
+     "y": 0.09,
+     "near": "label above first plant top left"
+    },
+    {
+     "x": 0.42,
+     "y": 0.09,
+     "near": "label above plant top centre"
+    },
+    {
+     "x": 0.7,
+     "y": 0.1,
+     "near": "label above plant top right"
+    },
+    {
+     "x": 0.45,
+     "y": 0.52,
+     "near": "label beside plant in lower middle"
+    }
+   ],
+   "notable": [
+    "Several plants have red-brown roots"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

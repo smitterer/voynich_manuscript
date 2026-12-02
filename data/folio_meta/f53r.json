@@ -1,0 +1,41 @@
+{
+ "folio": "f53r",
+ "observations": [
+  {
+   "pdf_page": 105,
+   "folio": "f53r",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant: a branching stem with about nine blossoms at the top (white petals with red-tinged edges, one large open bloom), brown and green spiky elongated leaves along the stem, and a tan lumpy base structure at the bottom.",
+    "plant": {
+     "n_plants": 1,
+     "root": "other",
+     "leaf": "other",
+     "flower": "multiple_blooms",
+     "colours": [
+      "green",
+      "brown",
+      "red",
+      "white",
+      "other"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 9,
+    "paragraph_text_position": "bottom"
+   },
+   "labels": [],
+   "notable": [
+    "page number 53 visible at top right",
+    "faint ghosted plant shapes at the left edge from a neighbouring page"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

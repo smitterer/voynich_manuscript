@@ -1,0 +1,39 @@
+{
+ "folio": "f96r",
+ "observations": [
+  {
+   "pdf_page": 173,
+   "folio": "f96r",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant with a large dark blue-grey hood-shaped structure with a pale feathery edge at the top, spiky green star-shaped leaves radiating along the stems, and a broad brown-tan root with fine rootlets at the base.",
+    "plant": {
+     "n_plants": 1,
+     "root": "branching_roots",
+     "leaf": "needle_or_spiky",
+     "flower": "other",
+     "colours": [
+      "green",
+      "blue",
+      "brown"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 13,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "Printed page number 96 at top right",
+    "Blue-grey hood at top is not clearly a flower"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

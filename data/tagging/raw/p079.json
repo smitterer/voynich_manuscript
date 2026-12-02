@@ -1,0 +1,21 @@
+{
+  "pdf_page": 79,
+  "image_notes": "Full page. Masking-tape strip along the left edge; binding visible at the right edge; no neighbouring panel visible.",
+  "panels": [
+    {
+      "folio": "f40r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with a large blue daisy-like flower head at the top above a green sheath, a stem with several feathery teal-green leaves with spiky edges, and pale brown roots at the base.",
+        "plant": {"n_plants": 1, "root": "branching_roots", "leaf": "needle_or_spiky", "flower": "single_bloom", "colours": ["green", "blue", "white", "brown"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 20, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": ["Page number 40 at top right", "Two text columns flank the flower stem", "Faint pale blue smudges above the flower head"],
+      "confidence": "high"
+    }
+  ]
+}

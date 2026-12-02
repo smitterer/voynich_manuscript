@@ -1,0 +1,21 @@
+{
+  "pdf_page": 171,
+  "image_notes": "Single page with printed page number at top right. A sheet fold overlaps the left part of the page. Blue-red berried sprig from the neighbouring page is visible at the left edge.",
+  "panels": [
+    {
+      "folio": "f95v2",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with a branched pale stem bearing clusters of round unopened buds with brown outlines at the top, several large green leaves with scalloped ruffled edges in the middle, and thick reddish-brown branching roots at the base.",
+        "plant": {"n_plants": 1, "root": "branching_roots", "leaf": "round", "flower": "cluster_umbel", "colours": ["green", "brown"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 7, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["Printed page number 95 at top right", "Blue-red sprig at left edge is from the neighbouring page"],
+      "confidence": "medium"
+    }
+  ]
+}

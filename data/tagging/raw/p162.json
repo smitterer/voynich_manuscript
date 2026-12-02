@@ -1,0 +1,80 @@
+{
+  "pdf_page": 162,
+  "image_notes": "Wide horizontal foldout spanning three sub-panels. A translucent strip runs down the left edge. A dark mark sits near the centre right. Panel boundaries are approximate.",
+  "panels": [
+    {
+      "folio": "f88v",
+      "section": "pharmaceutical",
+      "illustration": {
+        "summary": "Left sub-panel: a column of three banded jars on the left edge, and a row of plant parts including roots, leaves and a few stems, drawn in green, brown and red. Text lines run beneath the plant rows.",
+        "plant": null,
+        "astro": null,
+        "balneo": null,
+        "pharma": {"n_containers": 3, "n_plant_fragments": 10}
+      },
+      "text_amount": {"level": "medium", "approx_lines": 12, "paragraph_text_position": "around_drawing"},
+      "labels": [
+        {"x": 0.35, "y": 0.11, "near": "word above top-left jar"},
+        {"x": 0.79, "y": 0.11, "near": "word right of top plant"},
+        {"x": 0.38, "y": 0.34, "near": "word beside second jar"},
+        {"x": 0.67, "y": 0.76, "near": "word below bottom-middle plant"}
+      ],
+      "notable": [
+        "Translucent strip along the left edge of the whole spread",
+        "Jars banded in red and white",
+        "Container and fragment counts are estimates"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "folio": "f89r1",
+      "section": "pharmaceutical",
+      "illustration": {
+        "summary": "Middle sub-panel: a column of three jars at the left, a central cluster of root-like and leafy plant parts in green and brown, and a few small plants at the right. Text lines fill the band below the drawings.",
+        "plant": null,
+        "astro": null,
+        "balneo": null,
+        "pharma": {"n_containers": 3, "n_plant_fragments": 12}
+      },
+      "text_amount": {"level": "medium", "approx_lines": 10, "paragraph_text_position": "around_drawing"},
+      "labels": [
+        {"x": 0.18, "y": 0.11, "near": "word above left plant"},
+        {"x": 0.46, "y": 0.11, "near": "word above middle plant"},
+        {"x": 0.24, "y": 0.36, "near": "word beside left jar"},
+        {"x": 0.49, "y": 0.43, "near": "word beside central plant"},
+        {"x": 0.90, "y": 0.31, "near": "word beside right plant"}
+      ],
+      "notable": [
+        "Dark ink or dirt mark near the centre of the spread",
+        "Jars are shown with red bands and a green cap",
+        "Fragment count is an estimate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "folio": "f89r2",
+      "section": "pharmaceutical",
+      "illustration": {
+        "summary": "Right sub-panel: four jars in two columns, with a mix of leafy and root-like plant parts in green, ochre and brown. Text lines run in bands between the drawing rows.",
+        "plant": null,
+        "astro": null,
+        "balneo": null,
+        "pharma": {"n_containers": 4, "n_plant_fragments": 16}
+      },
+      "text_amount": {"level": "medium", "approx_lines": 12, "paragraph_text_position": "around_drawing"},
+      "labels": [
+        {"x": 0.15, "y": 0.12, "near": "word above left jar"},
+        {"x": 0.48, "y": 0.12, "near": "word above right plant"},
+        {"x": 0.78, "y": 0.29, "near": "word beside right plant"},
+        {"x": 0.18, "y": 0.39, "near": "word below first jar"},
+        {"x": 0.15, "y": 0.92, "near": "word below bottom-left plant"}
+      ],
+      "notable": [
+        "Right sub-panel has several plants drawn with larger, ochre-coloured roots",
+        "Jars with red and green banding",
+        "Container and fragment counts are estimates"
+      ],
+      "confidence": "medium"
+    }
+  ]
+}

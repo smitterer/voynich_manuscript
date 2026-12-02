@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "folio_meta.schema.json",
+  "title": "Image description of one PDF page image (one or more folio panels)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["pdf_page", "image_notes", "panels"],
+  "properties": {
+    "pdf_page": {"type": "integer", "minimum": 1, "maximum": 209},
+    "image_notes": {"type": "string", "description": "photo-level notes: neighbouring pages visible, folds, damage"},
+    "panels": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["folio", "section", "illustration", "text_amount", "labels", "notable", "confidence"],
+        "properties": {
+          "folio": {"type": "string", "pattern": "^f[0-9A-Za-z]+$"},
+          "section": {"enum": ["herbal", "astronomical", "zodiac", "cosmological", "balneological",
+                               "pharmaceutical", "text_with_marginal_stars", "text_only", "other"]},
+          "illustration": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["summary", "plant", "astro", "balneo", "pharma"],
+            "properties": {
+              "summary": {"type": "string", "maxLength": 400},
+              "plant": {
+                "type": ["object", "null"],
+                "additionalProperties": false,
+                "required": ["n_plants", "root", "leaf", "flower"],
+                "properties": {
+                  "n_plants": {"type": "integer", "minimum": 0},
+                  "root": {"enum": ["bulbous_tuber", "branching_roots", "single_taproot", "zoomorphic", "rhizome_horizontal", "not_visible", "other"]},
+                  "leaf": {"enum": ["broad_simple", "lobed", "compound_pinnate", "narrow_linear", "needle_or_spiky", "round", "mixed", "none_visible", "other"]},
+                  "flower": {"enum": ["none", "single_bloom", "multiple_blooms", "cluster_umbel", "berries_or_fruit", "cone_or_spike", "other"]},
+                  "colours": {"type": "array", "items": {"enum": ["green", "blue", "red", "brown", "yellow", "white", "other"]}}
+                }
+              },
+              "astro": {
+                "type": ["object", "null"],
+                "additionalProperties": false,
+                "required": ["n_circles", "zodiac_sign", "n_human_figures", "n_stars", "sun_or_moon_face"],
+                "properties": {
+                  "n_circles": {"type": "integer", "minimum": 0},
+                  "zodiac_sign": {"enum": ["aries", "taurus", "gemini", "cancer", "leo", "virgo", "libra", "scorpio", "sagittarius", "capricorn", "aquarius", "pisces", "unclear", "none"]},
+                  "centre_image": {"type": "string", "maxLength": 120},
+                  "n_human_figures": {"type": ["integer", "null"], "minimum": 0},
+                  "n_stars": {"type": ["integer", "null"], "minimum": 0},
+                  "sun_or_moon_face": {"type": "boolean"}
+                }
+              },
+              "balneo": {
+                "type": ["object", "null"],
+                "additionalProperties": false,
+                "required": ["n_human_figures", "n_pools", "tubes_or_pipes"],
+                "properties": {
+                  "n_human_figures": {"type": ["integer", "null"], "minimum": 0},
+                  "n_pools": {"type": ["integer", "null"], "minimum": 0},
+                  "tubes_or_pipes": {"type": "boolean"},
+                  "water_colour": {"enum": ["green", "blue", "none", "other"]}
+                }
+              },
+              "pharma": {
+                "type": ["object", "null"],
+                "additionalProperties": false,
+                "required": ["n_containers", "n_plant_fragments"],
+                "properties": {
+                  "n_containers": {"type": ["integer", "null"], "minimum": 0},
+                  "n_plant_fragments": {"type": ["integer", "null"], "minimum": 0}
+                }
+              }
+            }
+          },
+          "text_amount": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["level", "approx_lines"],
+            "properties": {
+              "level": {"enum": ["none", "labels_only", "little", "medium", "much"]},
+              "approx_lines": {"type": ["integer", "null"], "minimum": 0},
+              "paragraph_text_position": {"enum": ["top", "bottom", "top_and_bottom", "around_drawing", "full_page", "in_rings", "none"]}
+            }
+          },
+          "labels": {
+            "type": "array",
+            "description": "short isolated words/groups next to drawing elements; x,y = approx. centre, 0..1 within the panel (0,0 top-left)",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["x", "y", "near"],
+              "properties": {
+                "x": {"type": "number", "minimum": 0, "maximum": 1},
+                "y": {"type": "number", "minimum": 0, "maximum": 1},
+                "near": {"type": "string", "maxLength": 80}
+              }
+            }
+          },
+          "notable": {"type": "array", "items": {"type": "string", "maxLength": 200}},
+          "confidence": {"enum": ["low", "medium", "high"]}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "pdf_page": 157,
+  "image_notes": "Open spread with two panels: left page is text only (page number 86 at top right of the page); right page carries drawings of tube-like structures with scaled ends, and paragraph text in several blocks. Dark background at the image edges.",
+  "panels": [
+    {
+      "folio": "f86v5",
+      "section": "text_only",
+      "illustration": {
+        "summary": "Full page of handwritten paragraph text in justified blocks, no drawings.",
+        "plant": null,
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 30, "paragraph_text_position": "full_page"},
+      "labels": [],
+      "notable": ["page number 86 written at top right", "no drawing on this page"],
+      "confidence": "high"
+    },
+    {
+      "folio": "f86v3",
+      "section": "balneological",
+      "illustration": {
+        "summary": "Several tube- and pipe-like structures drawn in brown ink with scale-like patterns, ends drawn as bulbous or cup-shaped forms, some with blue tinting; a few are connected by curved pipes. No human figures are visible on this page.",
+        "plant": null,
+        "astro": null,
+        "balneo": {"n_human_figures": 0, "n_pools": null, "tubes_or_pipes": true, "water_colour": "none"},
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 30, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": ["no human figures visible despite tube drawings", "blue tinting on some scaled shapes", "page number 129 written at bottom right"],
+      "confidence": "low"
+    }
+  ]
+}

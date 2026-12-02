@@ -1,0 +1,65 @@
+{
+ "folio": "f82v",
+ "observations": [
+  {
+   "pdf_page": 150,
+   "folio": "f82v",
+   "section": "balneological",
+   "illustration": {
+    "summary": "Top: woman in a cup-shaped bath with a blue rim at the left, a woman in a bath near the centre-top, and a figure at the top right beside a rainbow-like arc. Lower part: green pool with arches, a few women at the lower left and a spout at the lower right. Text lines sit between the figure bands.",
+    "plant": null,
+    "astro": null,
+    "balneo": {
+     "n_human_figures": 6,
+     "n_pools": 2,
+     "tubes_or_pipes": true,
+     "water_colour": "green"
+    },
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 20,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [
+    {
+     "x": 0.35,
+     "y": 0.06,
+     "near": "word above top-left bath figure"
+    },
+    {
+     "x": 0.57,
+     "y": 0.06,
+     "near": "word above top-centre figure"
+    },
+    {
+     "x": 0.76,
+     "y": 0.12,
+     "near": "word beside rainbow-like arc"
+    },
+    {
+     "x": 0.47,
+     "y": 0.72,
+     "near": "word above bottom-left figures"
+    },
+    {
+     "x": 0.74,
+     "y": 0.73,
+     "near": "word above right arch"
+    },
+    {
+     "x": 0.92,
+     "y": 0.72,
+     "near": "word above bottom-right figure"
+    }
+   ],
+   "notable": [
+    "Label positions are approximate",
+    "Green pool drawn in the lower third"
+   ],
+   "confidence": "low",
+   "repairs": []
+  }
+ ]
+}

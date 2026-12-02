@@ -1,0 +1,39 @@
+{
+ "folio": "f27r",
+ "observations": [
+  {
+   "pdf_page": 53,
+   "folio": "f27r",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant with a central stem carrying large pale-green lanceolate leaves at the top, round lobed leaves on a side branch at the lower right, dark blue tubular flower buds at the top, and brown roots at the base.",
+    "plant": {
+     "n_plants": 1,
+     "root": "branching_roots",
+     "leaf": "mixed",
+     "flower": "other",
+     "colours": [
+      "green",
+      "blue",
+      "brown"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 14,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [],
+   "notable": [
+    "Handwritten page number 27 at top right",
+    "Two text blocks, upper left and lower left of the plant"
+   ],
+   "confidence": "high",
+   "repairs": []
+  }
+ ]
+}

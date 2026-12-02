@@ -1,0 +1,21 @@
+{
+  "pdf_page": 146,
+  "image_notes": "Full page scan; translucent scan band across the left third; faint sketch of a neighbouring page at the far left edge (ignored).",
+  "panels": [
+    {
+      "folio": "f80v",
+      "section": "balneological",
+      "illustration": {
+        "summary": "Central text block with figures at the margins: a woman in a bath with a pipe at the left, women at the top-left and top-right edges, a figure in a blue-rimmed bath at the lower left, and a blue-water basin with two figures along the bottom edge.",
+        "plant": null,
+        "astro": null,
+        "balneo": {"n_human_figures": 9, "n_pools": 3, "tubes_or_pipes": true, "water_colour": "blue"},
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 28, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": ["Blue-tinted water in several basins", "Pipe or tube runs along the left margin", "No folio number visible"],
+      "confidence": "medium"
+    }
+  ]
+}

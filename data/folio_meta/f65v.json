@@ -1,0 +1,40 @@
+{
+ "folio": "f65v",
+ "observations": [
+  {
+   "pdf_page": 118,
+   "folio": "f65v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant with a tall green stem, several branches with greenish flower heads, narrow green leaves, a blue flower at the top, and brown branched roots at the base.",
+    "plant": {
+     "n_plants": 1,
+     "root": "branching_roots",
+     "leaf": "narrow_linear",
+     "flower": "multiple_blooms",
+     "colours": [
+      "green",
+      "blue",
+      "other"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "little",
+    "approx_lines": 10,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [],
+   "notable": [
+    "Two text blocks beside the stem, about five lines each",
+    "Brown roots",
+    "Part of the neighbouring page visible at the right edge"
+   ],
+   "confidence": "high",
+   "repairs": []
+  }
+ ]
+}

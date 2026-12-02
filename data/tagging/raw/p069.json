@@ -1,0 +1,21 @@
+{
+  "pdf_page": 69,
+  "image_notes": "Left edge shows a partial drawing of the neighbouring page with a dark-pink fragment; faint pale blue-grey bush drawing bleeds through in the left half; gutter at right edge.",
+  "panels": [
+    {
+      "folio": "f35r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "A large cup-shaped brown body with a jagged green rim, topped by a blue claw-like flower with a red inner band, on a red-pink stem that ends in splayed red-brown roots at the bottom.",
+        "plant": {"n_plants": 1, "root": "other", "leaf": "other", "flower": "other", "colours": ["brown", "green", "blue", "red"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 15, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": ["Page number 35 written at top right", "Two text blocks, one upper left and one lower left to right of the stem", "Pale blue-grey shapes at the left are bleed-through from the facing page"],
+      "confidence": "medium"
+    }
+  ]
+}

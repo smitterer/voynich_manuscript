@@ -1,0 +1,41 @@
+{
+ "folio": "f22r",
+ "observations": [
+  {
+   "pdf_page": 43,
+   "folio": "f22r",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant: a tall stem with green cup-shaped leaves with pale rims, dark blue flower heads at the top, and red spiked clusters on branches above the leaves; spreading reddish-brown roots at the base.",
+    "plant": {
+     "n_plants": 1,
+     "root": "branching_roots",
+     "leaf": "round",
+     "flower": "multiple_blooms",
+     "colours": [
+      "green",
+      "blue",
+      "red",
+      "brown",
+      "white"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "much",
+    "approx_lines": 14,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [],
+   "notable": [
+    "Paragraph text is above and beside the plant, not inside it",
+    "Red beaded spikes on the upper branches"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

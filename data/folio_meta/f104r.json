@@ -1,0 +1,29 @@
+{
+ "folio": "f104r",
+ "observations": [
+  {
+   "pdf_page": 185,
+   "folio": "f104r",
+   "section": "text_with_marginal_stars",
+   "illustration": {
+    "summary": "Text-only page. Dense paragraphs of running text with red star-shaped marks in the left margin, one per paragraph. No drawings.",
+    "plant": null,
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "much",
+    "approx_lines": 38,
+    "paragraph_text_position": "full_page"
+   },
+   "labels": [],
+   "notable": [
+    "Red star-shaped marks in left margin, about 12",
+    "Image resolution lower than neighbouring pages"
+   ],
+   "confidence": "high",
+   "repairs": []
+  }
+ ]
+}

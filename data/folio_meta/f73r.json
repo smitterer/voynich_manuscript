@@ -1,0 +1,42 @@
+{
+ "folio": "f73r",
+ "observations": [
+  {
+   "pdf_page": 133,
+   "folio": "f73r",
+   "section": "zodiac",
+   "illustration": {
+    "summary": "Circle with a central greyish-blue animal (dog or wolf-like) with a star above and a word beneath; ring of human figures with stars and ring text.",
+    "plant": null,
+    "astro": {
+     "n_circles": 3,
+     "zodiac_sign": "unclear",
+     "centre_image": "dog or wolf-like animal with a word beneath",
+     "n_human_figures": 20,
+     "n_stars": 10,
+     "sun_or_moon_face": false
+    },
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "little",
+    "approx_lines": 0,
+    "paragraph_text_position": "in_rings"
+   },
+   "labels": [
+    {
+     "x": 0.43,
+     "y": 0.52,
+     "near": "word beneath the central animal"
+    }
+   ],
+   "notable": [
+    "blue-grey wash on the central animal",
+    "page number 73 top right"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

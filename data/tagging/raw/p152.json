@@ -1,0 +1,21 @@
+{
+  "pdf_page": 152,
+  "image_notes": "Full page scan; no folio number visible; no overlay; neighbouring page not visible.",
+  "panels": [
+    {
+      "folio": "f83v",
+      "section": "balneological",
+      "illustration": {
+        "summary": "Two round green-filled bulbs joined by a pipe in the centre, each with a woman at its outer end. A woman at the left holds a pipe, and a figure at the lower right sits in a green loop. Text lies above and below the drawing.",
+        "plant": null,
+        "astro": null,
+        "balneo": {"n_human_figures": 4, "n_pools": 2, "tubes_or_pipes": true, "water_colour": "green"},
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 25, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": ["Water sprays drawn below the bulbs", "No folio number visible"],
+      "confidence": "medium"
+    }
+  ]
+}

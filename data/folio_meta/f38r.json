@@ -1,0 +1,41 @@
+{
+ "folio": "f38r",
+ "observations": [
+  {
+   "pdf_page": 75,
+   "folio": "f38r",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One upright plant with a tall, serrated green pinnate leaf, pale notches along its edges, a stem with two or three small pale bud-like structures near the base, and a fan of brown and red-brown roots at the bottom.",
+    "plant": {
+     "n_plants": 1,
+     "root": "branching_roots",
+     "leaf": "compound_pinnate",
+     "flower": "other",
+     "colours": [
+      "green",
+      "brown",
+      "red",
+      "white"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 16,
+    "paragraph_text_position": "bottom"
+   },
+   "labels": [],
+   "notable": [
+    "Page numbers 38 and 39 visible at top right; text fragments of neighbouring page at right edge",
+    "Small dark hole or mark in the centre of the leaf",
+    "Two text blocks side by side below the plant"
+   ],
+   "confidence": "high",
+   "repairs": []
+  }
+ ]
+}

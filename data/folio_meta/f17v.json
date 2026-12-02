@@ -1,0 +1,39 @@
+{
+ "folio": "f17v",
+ "observations": [
+  {
+   "pdf_page": 34,
+   "folio": "f17v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant: a long branching stem with red berry-like clusters at the top, teal ovate leaves along an upright stem on the right, a thin wavy green stem on the left edge, and a large tan bulbous root with fine hairs plus a lower tuber-like branch.",
+    "plant": {
+     "n_plants": 1,
+     "root": "bulbous_tuber",
+     "leaf": "broad_simple",
+     "flower": "berries_or_fruit",
+     "colours": [
+      "green",
+      "red",
+      "brown"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "much",
+    "approx_lines": 17,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [],
+   "notable": [
+    "Paragraph text sits between the left stem and the leaves",
+    "Lower page half is empty apart from the root"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{"page": "f79r", "lines": [
+{"id": "f79r-L1", "verdict": "cannot_judge", "word_position": null, "detail": "Line 41 (9 words) not reliably locatable in the tiles: the lower text block has no distinct anchor glyphs to match against the neighbour lines; no word-level comparison possible."},
+{"id": "f79r-L2", "verdict": "cannot_judge", "word_position": null, "detail": "Line 25 (8 words) not reliably locatable: line_number is off relative to the visible text blocks and the neighbour lines do not match a distinct region."},
+{"id": "f79r-L3", "verdict": "cannot_judge", "word_position": null, "detail": "Line 27 (10 words) not reliably locatable in the tiles; no distinct gallows pattern found to anchor it."},
+{"id": "f79r-L4", "verdict": "cannot_judge", "word_position": null, "detail": "Line 5 (13 words) near the top of the text block, but the word-by-word comparison (gallows, word-final glyphs) is too unclear at tile resolution to confirm or refute."}
+]}

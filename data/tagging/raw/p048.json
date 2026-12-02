@@ -1,0 +1,21 @@
+{
+  "pdf_page": 48,
+  "image_notes": "Full manuscript page photo with a tape strip along the left edge; page is evenly lit, no panel boundaries.",
+  "panels": [
+    {
+      "folio": "f24v",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with rounded teal leaves that end in long curved tails, a pale stem, a cluster of blue and white flowers at the top, and reddish-brown tapered roots at the bottom.",
+        "plant": {"n_plants": 1, "root": "branching_roots", "leaf": "broad_simple", "flower": "multiple_blooms", "colours": ["green", "blue", "white", "brown"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 16, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": ["Handwritten page number 39 at bottom right", "Faint green wash shapes at the left of the page"],
+      "confidence": "high"
+    }
+  ]
+}

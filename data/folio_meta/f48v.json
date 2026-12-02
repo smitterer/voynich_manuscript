@@ -1,0 +1,40 @@
+{
+ "folio": "f48v",
+ "observations": [
+  {
+   "pdf_page": 96,
+   "folio": "f48v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant with many lobed, serrated green leaves along a branching stem. Two small flowers with dark blue and white petals sit at the top, and pale branching roots lie at the base.",
+    "plant": {
+     "n_plants": 1,
+     "root": "branching_roots",
+     "leaf": "lobed",
+     "flower": "multiple_blooms",
+     "colours": [
+      "green",
+      "blue",
+      "white",
+      "brown"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 14,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "Paragraph text in three blocks: top band, and two blocks left and right below it",
+    "Small numeral in bottom right corner"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

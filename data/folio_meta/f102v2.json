@@ -1,0 +1,61 @@
+{
+ "folio": "f102v2",
+ "observations": [
+  {
+   "pdf_page": 181,
+   "folio": "f102v2",
+   "section": "herbal",
+   "illustration": {
+    "summary": "Top of page: about 6 plants drawn mainly by their roots, bulbous and tuber-like brown roots with green leaves at the top. Column of red and blue jars along the left edge. Paragraph text in the middle. Bottom: three plants with orange-brown branching roots.",
+    "plant": {
+     "n_plants": 9,
+     "root": "bulbous_tuber",
+     "leaf": "mixed",
+     "flower": "other",
+     "colours": [
+      "brown",
+      "green",
+      "red",
+      "blue"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 9,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [
+    {
+     "x": 0.37,
+     "y": 0.22,
+     "near": "label beside top plant"
+    },
+    {
+     "x": 0.55,
+     "y": 0.22,
+     "near": "label beside top centre plant"
+    },
+    {
+     "x": 0.57,
+     "y": 0.52,
+     "near": "label beside bottom-middle plant"
+    },
+    {
+     "x": 0.76,
+     "y": 0.52,
+     "near": "label beside bottom-right plant"
+    }
+   ],
+   "notable": [
+    "Column of jars along left edge",
+    "Partial page number at bottom right"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

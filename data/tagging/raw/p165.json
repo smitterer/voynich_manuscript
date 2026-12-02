@@ -1,0 +1,27 @@
+{
+  "pdf_page": 165,
+  "image_notes": "Job listed two panels (f90r1, f90r2), but this image shows one page only: a single plant with page number 90 at top right. No second panel is visible, so only f90r1 is described; f90r2 is not described here. A strip of the neighbouring page at the left edge (partial plant, vertical text) is ignored.",
+  "panels": [
+    {
+      "folio": "f90r1",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One whole plant: a tall central stem with long pinnate green leaves along its length and three white-green flower heads with green bracts at the top. The stem ends at the bottom in a reddish-brown root with several long branches.",
+        "plant": {
+          "n_plants": 1,
+          "root": "branching_roots",
+          "leaf": "compound_pinnate",
+          "flower": "cluster_umbel",
+          "colours": ["green", "brown", "white"]
+        },
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 12, "paragraph_text_position": "bottom"},
+      "labels": [],
+      "notable": ["page number 90 at top right", "only one page visible in this image", "neighbouring page strip at left edge ignored"],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+ "folio": "f70r2",
+ "observations": [
+  {
+   "pdf_page": 126,
+   "folio": "f70r2",
+   "section": "astronomical",
+   "illustration": {
+    "summary": "Circle with an eight-pointed blue star-like figure whose centre holds a face (sun or moon) with rays to the outer ring; a block of paragraph text stands to the right of the drawing.",
+    "plant": null,
+    "astro": {
+     "n_circles": 2,
+     "zodiac_sign": "none",
+     "centre_image": "face inside a blue star-shaped figure",
+     "n_human_figures": 0,
+     "n_stars": null,
+     "sun_or_moon_face": true
+    },
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 14,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [],
+   "notable": [
+    "sun-like face at the centre",
+    "blue wash on the star petals",
+    "text block to the right of the drawing"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

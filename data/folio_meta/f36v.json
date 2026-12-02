@@ -1,0 +1,40 @@
+{
+ "folio": "f36v",
+ "observations": [
+  {
+   "pdf_page": 72,
+   "folio": "f36v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "A plant with many spiky rosette-like green leaves on thin stems, a few pale brown fluffy tufts at the top, a few dark-brown dotted marks in the stem area, and reddish-brown roots spreading at the bottom.",
+    "plant": {
+     "n_plants": 1,
+     "root": "branching_roots",
+     "leaf": "lobed",
+     "flower": "other",
+     "colours": [
+      "green",
+      "brown",
+      "yellow"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 14,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "No page number visible",
+    "Two text blocks: one at upper left, one at upper right of the plant",
+    "Small dark dots and a slit-like mark on the lower root area"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

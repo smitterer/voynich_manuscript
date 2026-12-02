@@ -1,0 +1,21 @@
+{
+  "pdf_page": 42,
+  "image_notes": "Full-page scan of one manuscript page; printed folio number at upper right; tape strip along the right edge.",
+  "panels": [
+    {
+      "folio": "f21v",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant: an upright stem with pinnate-like pairs of green leaves divided into striped segments, several dark blue cup-shaped flowers with red-tipped bracts at the top, and a tan base at the bottom edge.",
+        "plant": {"n_plants": 1, "root": "bulbous_tuber", "leaf": "compound_pinnate", "flower": "multiple_blooms", "colours": ["green", "blue", "red", "white", "brown"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 11, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["Leaf segments are green with white inner bands", "Red tips on the flower bracts"],
+      "confidence": "medium"
+    }
+  ]
+}

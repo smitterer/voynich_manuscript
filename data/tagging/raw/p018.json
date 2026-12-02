@@ -1,0 +1,21 @@
+{
+  "pdf_page": 18,
+  "image_notes": "Full-page scan with a translucent tape band on the left edge; faint grey-green ghost of a leaf shape on the left.",
+  "panels": [
+    {
+      "folio": "f8v",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with a basal rosette of oval green leaves with a central stem; red-orange and blue-tipped tubular flower buds sit at the tips of the stems, and a few leaves are pale.",
+        "plant": {"n_plants": 1, "root": "branching_roots", "leaf": "broad_simple", "flower": "multiple_blooms", "colours": ["green", "blue", "brown", "other"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 30, "paragraph_text_position": "top_and_bottom"},
+      "labels": [],
+      "notable": ["Red-orange and blue tubular buds at the top of the stems", "Blue dots on some leaves", "Faint grey-green ghost of a leaf on the left"],
+      "confidence": "medium"
+    }
+  ]
+}

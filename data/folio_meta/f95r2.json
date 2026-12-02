@@ -1,0 +1,39 @@
+{
+ "folio": "f95r2",
+ "observations": [
+  {
+   "pdf_page": 170,
+   "folio": "f95r2",
+   "section": "herbal",
+   "illustration": {
+    "summary": "Right panel: a plant with a rounded green-yellow base cushion, upright narrow green leaves fanning out, several small green capsule-like fruits on the tips, and reddish-brown roots below the base.",
+    "plant": {
+     "n_plants": 1,
+     "root": "branching_roots",
+     "leaf": "narrow_linear",
+     "flower": "berries_or_fruit",
+     "colours": [
+      "green",
+      "yellow",
+      "brown"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 7,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "Right panel of foldout: three panels in total",
+    "Green-yellow base looks like a bowl or cushion"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

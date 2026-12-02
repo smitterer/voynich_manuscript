@@ -1,0 +1,39 @@
+{
+ "folio": "f54v",
+ "observations": [
+  {
+   "pdf_page": 108,
+   "folio": "f54v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant: a long stem with about eight long pointed oval green leaves, a curving stalk at the upper right carrying a row of blue beaded fruit or buds, and a chain of reddish bulbous tubers at the base.",
+    "plant": {
+     "n_plants": 1,
+     "root": "bulbous_tuber",
+     "leaf": "broad_simple",
+     "flower": "berries_or_fruit",
+     "colours": [
+      "green",
+      "blue",
+      "red"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 12,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "no page number visible",
+    "faint blue-grey wash in the left half"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "pdf_page": 106,
+  "image_notes": "Single page photo; tape strip and stacked page edges at the left. Faint blue-grey wash on the left side. Only panel f53v described.",
+  "panels": [
+    {
+      "folio": "f53v",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant: a tall stem with long serrated green leaves, three flower heads at the upper right (white petals, red edges, blue centres), and tan branching roots at the base.",
+        "plant": {"n_plants": 1, "root": "branching_roots", "leaf": "narrow_linear", "flower": "multiple_blooms", "colours": ["green", "red", "white", "blue", "other"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 7, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["no page number visible"],
+      "confidence": "medium"
+    }
+  ]
+}

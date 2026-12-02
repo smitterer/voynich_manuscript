@@ -1,0 +1,21 @@
+{
+  "pdf_page": 114,
+  "image_notes": "Full page photographed with a tape strip along the left edge and pale green watercolour stains in the lower half. Page number 5 at bottom right. Red marks at bottom edge.",
+  "panels": [
+    {
+      "folio": "f57v",
+      "section": "cosmological",
+      "illustration": {
+        "summary": "Concentric circles of text rings around a central flower-like shape with small figures; four human heads or figures arranged around the centre.",
+        "plant": null,
+        "astro": {"n_circles": 5, "zodiac_sign": "none", "centre_image": "flower-like rosette with four human figures", "n_human_figures": 4, "n_stars": 0, "sun_or_moon_face": false},
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": null, "paragraph_text_position": "in_rings"},
+      "labels": [],
+      "notable": ["Text arranged in concentric rings, not in paragraphs", "Pale green watercolour stains in lower half of page", "Page number 5 bottom right"],
+      "confidence": "medium"
+    }
+  ]
+}

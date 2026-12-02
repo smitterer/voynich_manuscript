@@ -1,0 +1,30 @@
+{
+  "pdf_page": 9,
+  "image_notes": "Full page photo; faint shapes from the facing page may show at the left edge.",
+  "panels": [
+    {
+      "folio": "f4r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One slender plant with narrow paired leaves in green and red-tipped tones, a cluster of small buds at the top, and fine whisker-like roots at the base. A faded second plant lies to the left.",
+        "plant": {
+          "n_plants": 1,
+          "root": "branching_roots",
+          "leaf": "narrow_linear",
+          "flower": "cluster_umbel",
+          "colours": ["green", "red", "white", "brown"]
+        },
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 15, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": [
+        "faint ghost plant in the left half",
+        "page number at the top right"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

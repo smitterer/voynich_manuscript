@@ -1,0 +1,30 @@
+{
+  "pdf_page": 135,
+  "image_notes": "Full-page photo, dark background at edges, slight perspective. Right-hand page edge and spine visible at right.",
+  "panels": [
+    {
+      "folio": "f75r",
+      "section": "balneological",
+      "illustration": {
+        "summary": "Nude human figures in a green-coloured channel that runs from the top down to a pool at the centre, with a second pool lower right holding a group of figures. A seated or standing figure sits in a bath at lower centre. A small figure stands at right edge of the central pool. Fan-shaped structure at top with blue ornament.",
+        "plant": null,
+        "astro": null,
+        "balneo": {"n_human_figures": 12, "n_pools": 2, "tubes_or_pipes": true, "water_colour": "green"},
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 60, "paragraph_text_position": "around_drawing"},
+      "labels": [
+        {"x": 0.33, "y": 0.21, "near": "short word group in arch beside top of green channel"},
+        {"x": 0.34, "y": 0.27, "near": "short word group in arch beside top of green channel"},
+        {"x": 0.36, "y": 0.31, "near": "short word group in arch beside top of green channel"}
+      ],
+      "notable": [
+        "Page number 75 written in the top right corner",
+        "Green colouring is applied to the water channels and pools",
+        "Paragraph text in left and right columns plus a block at bottom",
+        "Figure count is approximate"
+      ],
+      "confidence": "medium"
+    }
+  ]
+}

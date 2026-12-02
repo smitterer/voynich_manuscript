@@ -1,0 +1,25 @@
+{
+  "pdf_page": 3,
+  "image_notes": "Full page photo, dark binding edge at left; no adjacent folio clearly visible.",
+  "panels": [
+    {
+      "folio": "f1r",
+      "section": "text_only",
+      "illustration": {
+        "summary": "No drawing outlines. Faint green-blue leaf-shaped washes lie behind the paragraph text in the middle and lower half of the page; two red ornamental initial strokes at the left margin.",
+        "plant": null,
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 30, "paragraph_text_position": "full_page"},
+      "labels": [],
+      "notable": [
+        "faint green-blue leaf washes behind the text, not outlined",
+        "two red ornamental initials at the left margin",
+        "red mark and page number at the top right"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

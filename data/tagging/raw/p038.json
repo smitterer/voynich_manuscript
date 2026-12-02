@@ -1,0 +1,21 @@
+{
+  "pdf_page": 38,
+  "image_notes": "Full-page scan of one manuscript page; printed folio number at upper right, partly faded; transparent tape strip along the right edge.",
+  "panels": [
+    {
+      "folio": "f19v",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One tall plant: a thin stem rising from a reddish-brown star-shaped base with spreading roots, carrying two dense clumps of serrated green fan-shaped leaves and three dark blue bud tips at the top of the stem.",
+        "plant": {"n_plants": 1, "root": "branching_roots", "leaf": "mixed", "flower": "other", "colours": ["green", "brown", "blue"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 14, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["Two separate leaf clusters on the same stem", "Star-shaped reddish-brown root base"],
+      "confidence": "medium"
+    }
+  ]
+}

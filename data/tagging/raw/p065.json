@@ -1,0 +1,21 @@
+{
+  "pdf_page": 65,
+  "image_notes": "Gutter at right edge; neighbouring page edges visible at left; a faint grey smudge at upper left.",
+  "panels": [
+    {
+      "folio": "f33r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with broad teardrop-shaped toothed green leaves, two large green-and-cream disc-shaped flower heads with seed-like centres and one small bud, and a horizontal brown rhizome band with branching roots below.",
+        "plant": {"n_plants": 1, "root": "rhizome_horizontal", "leaf": "broad_simple", "flower": "other", "colours": ["green", "brown", "white"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 8, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["Page number 33 written at top right", "Two human-like faces drawn at the left and right ends of the horizontal root band at the bottom"],
+      "confidence": "high"
+    }
+  ]
+}

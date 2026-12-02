@@ -1,0 +1,36 @@
+{
+ "folio": "f72r1",
+ "observations": [
+  {
+   "pdf_page": 130,
+   "folio": "f72r1",
+   "section": "zodiac",
+   "illustration": {
+    "summary": "Circle with a large central red animal (horse or bull-like) and ring text; figures in red and blue clothing in the outer ring, some in tubs.",
+    "plant": null,
+    "astro": {
+     "n_circles": 3,
+     "zodiac_sign": "unclear",
+     "centre_image": "large red animal",
+     "n_human_figures": 12,
+     "n_stars": 8,
+     "sun_or_moon_face": false
+    },
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "little",
+    "approx_lines": 0,
+    "paragraph_text_position": "in_rings"
+   },
+   "labels": [],
+   "notable": [
+    "large red animal in the centre",
+    "red and blue figure clothing"
+   ],
+   "confidence": "low",
+   "repairs": []
+  }
+ ]
+}

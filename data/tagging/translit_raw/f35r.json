@@ -1,0 +1,6 @@
+{"page": "f35r", "lines": [
+{"id": "f35r-L1", "verdict": "cannot_judge", "word_position": null, "detail": "Text block is upside down and spans tiles r1c1/r2c1; at this resolution word boundaries and gallows glyphs are not reliably countable, so no line-level comparison is possible."},
+{"id": "f35r-L2", "verdict": "cannot_judge", "word_position": null, "detail": "Same block as L1 (upside-down, spans tile seams); the line could not be located with confidence in the tiles."},
+{"id": "f35r-L3", "verdict": "cannot_judge", "word_position": null, "detail": "Line sits in the lower text block (r2c2/r3c1 area), which is too unclear at tile resolution to match word by word."},
+{"id": "f35r-L4", "verdict": "cannot_judge", "word_position": null, "detail": "Line could not be located with confidence; the lower text block in r3c1/r3c2 is upside down and too small to count words reliably."}
+]}

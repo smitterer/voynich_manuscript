@@ -1,0 +1,51 @@
+{
+  "pdf_page": 124,
+  "image_notes": "Three-panel foldout (folio 68 spread); page number 68 visible top right; folds run vertically between panels; dark background at image edges.",
+  "panels": [
+    {
+      "folio": "f68v3",
+      "section": "cosmological",
+      "illustration": {
+        "summary": "Coiled spiral-like band of blue and brown scalloped loops with small gold-brown stars, enclosed by a thin circle and an outer ring of text; paragraph text in lines at top.",
+        "plant": null,
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "little", "approx_lines": 4, "paragraph_text_position": "top"},
+      "labels": [{"x": 0.42, "y": 0.46, "near": "short word group in the centre of the spiral"}],
+      "notable": ["blue and brown ink wash", "small gold-brown stars inside the spiral"],
+      "confidence": "medium"
+    },
+    {
+      "folio": "f68v2",
+      "section": "cosmological",
+      "illustration": {
+        "summary": "Circle with a dark blue eight-petal star at the centre, thin rays running out to the outer ring, and small gold-brown stars (some green) arranged between the rays; paragraph text in lines at top.",
+        "plant": null,
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "little", "approx_lines": 5, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["blue petals with pale outlines", "a few green stars"],
+      "confidence": "medium"
+    },
+    {
+      "folio": "f68v1",
+      "section": "cosmological",
+      "illustration": {
+        "summary": "Circle with a blue sixteen-point star-shaped figure at the centre and a central disc, rays to the outer ring, and many small stars between the rays inside a ring of text.",
+        "plant": null,
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "little", "approx_lines": 0, "paragraph_text_position": "in_rings"},
+      "labels": [],
+      "notable": ["blue petals on the central star", "continuous text ring around the figure"],
+      "confidence": "medium"
+    }
+  ]
+}

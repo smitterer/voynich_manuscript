@@ -1,0 +1,30 @@
+{
+ "folio": "f86v4",
+ "observations": [
+  {
+   "pdf_page": 156,
+   "folio": "f86v4",
+   "section": "cosmological",
+   "illustration": {
+    "summary": "Large rosette of many concentric rings of scalloped petal-like shapes, some tipped with blue; a crescent moon-like figure in the white centre; text written in an outer ring around the rosette.",
+    "plant": null,
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 14,
+    "paragraph_text_position": "in_rings"
+   },
+   "labels": [],
+   "notable": [
+    "crescent figure in the centre",
+    "blue tips on the outer petal rings",
+    "text in outer ring"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

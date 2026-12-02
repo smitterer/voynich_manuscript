@@ -1,0 +1,25 @@
+{
+  "pdf_page": 137,
+  "image_notes": "Full-page photo, dark background at edges, slight perspective. Right-hand edge and spine visible at right.",
+  "panels": [
+    {
+      "folio": "f76r",
+      "section": "text_only",
+      "illustration": {
+        "summary": "No drawing. Continuous paragraph text in dense brown ink lines, with a decorated initial at the top left and paragraph marks in the left margin.",
+        "plant": null,
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 45, "paragraph_text_position": "full_page"},
+      "labels": [],
+      "notable": [
+        "Page number 76 written in the top right corner",
+        "Decorated initial at top left",
+        "Small paragraph marks in the left margin"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "pdf_page": 128,
+  "image_notes": "Single page, full-page wheel diagram on a leaf with a stacked edge of leaves visible at the left. A small handwritten mark sits in the lower-right corner.",
+  "panels": [
+    {
+      "folio": "f70v1",
+      "section": "zodiac",
+      "illustration": {
+        "summary": "Circular wheel diagram with three concentric zones. The central disc shows a horned goat-like animal with green shading. Human figures, many seated in tubs or barrels, stand around the outer and inner rings, with a small star between most of them. Continuous text fills the rings.",
+        "plant": null,
+        "astro": {
+          "n_circles": 3,
+          "zodiac_sign": "unclear",
+          "centre_image": "horned goat-like animal with green shading, standing on a small ground line in the central disc",
+          "n_human_figures": 18,
+          "n_stars": 12,
+          "sun_or_moon_face": false
+        },
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 4, "paragraph_text_position": "in_rings"},
+      "labels": [
+        {"x": 0.58, "y": 0.48, "near": "word in central disc below the animal"},
+        {"x": 0.52, "y": 0.34, "near": "word beside inner-ring figure in tub, upper left"}
+      ],
+      "notable": [
+        "Continuous text in the outer and inner rings, not counted as labels",
+        "One figure in the lower right has green-coloured clothing",
+        "Small reddish stain on the left side of the wheel",
+        "Figure count is an estimate from the rings"
+      ],
+      "confidence": "medium"
+    }
+  ]
+}

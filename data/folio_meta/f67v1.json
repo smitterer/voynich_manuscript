@@ -1,0 +1,37 @@
+{
+ "folio": "f67v1",
+ "observations": [
+  {
+   "pdf_page": 122,
+   "folio": "f67v1",
+   "section": "astronomical",
+   "illustration": {
+    "summary": "Large circle with a sun face at the centre, radiating rays, and a ring of small stars in segments. Text along the outer ring and among the rays.",
+    "plant": null,
+    "astro": {
+     "n_circles": 2,
+     "zodiac_sign": "none",
+     "centre_image": "sun face with rays",
+     "n_human_figures": null,
+     "n_stars": 40,
+     "sun_or_moon_face": true
+    },
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "labels_only",
+    "approx_lines": null,
+    "paragraph_text_position": "in_rings"
+   },
+   "labels": [],
+   "notable": [
+    "Text labels along the rays",
+    "Outer ring of text",
+    "Blue accent on the sun face"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+  "pdf_page": 179,
+  "image_notes": "Single page. A translucent folded foldout sheet overlaps the right third of the image and is not part of this panel. Page edges of the stacked leaves are visible at the left.",
+  "panels": [
+    {
+      "folio": "f101v",
+      "section": "herbal",
+      "illustration": {
+        "summary": "About 8 plants in the upper half, green leaves with orange-brown roots, some broad rounded leaves. Column of jars (red, blue, white) along the left edge. Lower-left shows a cluster of small green leaves. Paragraph text in the middle band.",
+        "plant": {"n_plants": 8, "root": "branching_roots", "leaf": "mixed", "flower": "other", "colours": ["green", "brown", "red", "blue"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 8, "paragraph_text_position": "around_drawing"},
+      "labels": [
+        {"x": 0.34, "y": 0.22, "near": "label beside upper plant"},
+        {"x": 0.62, "y": 0.58, "near": "label above lower plant"}
+      ],
+      "notable": ["Column of jars along left edge", "Translucent foldout sheet covers right third"],
+      "confidence": "medium"
+    }
+  ]
+}

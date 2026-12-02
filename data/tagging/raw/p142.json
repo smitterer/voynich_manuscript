@@ -1,0 +1,25 @@
+{
+  "pdf_page": 142,
+  "image_notes": "Photo of a tilted page with a transparent tape strip down the left side and a fold near the left edge. Neighbouring leaves visible at the left edge.",
+  "panels": [
+    {
+      "folio": "f78v",
+      "section": "balneological",
+      "illustration": {
+        "summary": "A row of about a dozen nude women seated or standing in a green-coloured band that sits on a white building base with a row of blue arched windows. A blue stream comes down from the top-left curve to the band.",
+        "plant": null,
+        "astro": null,
+        "balneo": {"n_human_figures": 12, "n_pools": 1, "tubes_or_pipes": true, "water_colour": "green"},
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 30, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": [
+        "Row of blue arched windows in the base below the figures",
+        "Tape strip across the left part of the photo",
+        "Figure count is approximate"
+      ],
+      "confidence": "medium"
+    }
+  ]
+}

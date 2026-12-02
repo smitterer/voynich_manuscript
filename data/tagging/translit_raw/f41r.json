@@ -1,0 +1,6 @@
+{"page": "f41r", "lines": [
+{"id": "f41r-L1", "verdict": "cannot_judge", "word_position": null, "detail": "The lower text block (r2c1/r2c2/r3c1/r3c2) is visible and roughly 10 words per row, but the line could not be tied to a specific row: its neighbour lines are not visible in the tiles and the row seams are unclear."},
+{"id": "f41r-L2", "verdict": "cannot_judge", "word_position": null, "detail": "Upper text block (r1c1/r1c2) is visible, but its rows are not clearly countable across the tile seam, so the 10-word line cannot be matched word by word."},
+{"id": "f41r-L3", "verdict": "cannot_judge", "word_position": null, "detail": "Probable last line of the lower block, but the bottom row continues across the r3c1/r3c2 seam and its word count (4 vs apparently more) could not be confirmed reliably; no firm deviation claimed."},
+{"id": "f41r-L4", "verdict": "cannot_judge", "word_position": null, "detail": "Line could not be located with confidence among the visible rows; neighbour lines are not in the tiles."}
+]}

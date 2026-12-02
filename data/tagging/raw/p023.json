@@ -1,0 +1,21 @@
+{
+  "pdf_page": 23,
+  "image_notes": "Full-page scan with a translucent tape band on the right side; lower-left text is very faint and partly illegible in the scan.",
+  "panels": [
+    {
+      "folio": "f11r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with a dome-shaped cluster of overlapping scale-like pale green leaves studded with small blue flowers, three pale stems below it, and a spiky tan root spreading to the lower left and right.",
+        "plant": {"n_plants": 1, "root": "branching_roots", "leaf": "other", "flower": "cluster_umbel", "colours": ["green", "blue", "white", "brown"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 6, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["Dome-shaped cluster of small blue flowers over scale-like leaves", "Faint grey-green ghost of a plant in the upper left", "Faint lower-left text block, nearly illegible", "Page number 11 and folio mark 6 in the top right"],
+      "confidence": "medium"
+    }
+  ]
+}

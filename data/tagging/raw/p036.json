@@ -1,0 +1,21 @@
+{
+  "pdf_page": 36,
+  "image_notes": "Full-page scan of one manuscript page; tape strips and page edges visible at the left; faint grey-blue background washes.",
+  "panels": [
+    {
+      "folio": "f18v",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant: a thistle-like round flower head with spiky bracts and red dots at the top, lobed green leaves along the stem, a fleshy tan root at the base, and a long horizontal spiny root that curls across the lower part of the page.",
+        "plant": {"n_plants": 1, "root": "rhizome_horizontal", "leaf": "lobed", "flower": "other", "colours": ["green", "brown", "red", "white"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 11, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["Flower head drawn as a spiky globe with red dots", "Horizontal root with curled tip at bottom right"],
+      "confidence": "medium"
+    }
+  ]
+}

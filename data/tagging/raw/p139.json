@@ -1,0 +1,35 @@
+{
+  "pdf_page": 139,
+  "image_notes": "Full-page photo, dark background at edges, slight perspective. Right-hand page edge and spine visible at right.",
+  "panels": [
+    {
+      "folio": "f77r",
+      "section": "balneological",
+      "illustration": {
+        "summary": "A curved arch at top holds a row of six basins with short words above each. Below it, a woman sits in a large bath with a tube, and a woman stands at the lower left beside a blue basin. A woman in a tub with a feathered or scaled basin sits at lower left.",
+        "plant": null,
+        "astro": null,
+        "balneo": {"n_human_figures": 4, "n_pools": 3, "tubes_or_pipes": true, "water_colour": "blue"},
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 45, "paragraph_text_position": "around_drawing"},
+      "labels": [
+        {"x": 0.19, "y": 0.11, "near": "word in arch above first basin"},
+        {"x": 0.32, "y": 0.11, "near": "word in arch above second basin"},
+        {"x": 0.42, "y": 0.11, "near": "word in arch above third basin"},
+        {"x": 0.54, "y": 0.11, "near": "word in arch above fourth basin"},
+        {"x": 0.62, "y": 0.11, "near": "word in arch above fifth basin"},
+        {"x": 0.80, "y": 0.11, "near": "word in arch at right end, near right-hand figure"},
+        {"x": 0.09, "y": 0.43, "near": "word left of middle figure at left edge"},
+        {"x": 0.10, "y": 0.76, "near": "word below lower-left figure"}
+      ],
+      "notable": [
+        "Page number 77 written in the top right corner",
+        "Six basins with short words above them in the top arch",
+        "Blue colouring on the water and basin",
+        "Figure count is approximate"
+      ],
+      "confidence": "medium"
+    }
+  ]
+}

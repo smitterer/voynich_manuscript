@@ -1,0 +1,39 @@
+{
+ "folio": "f41v",
+ "observations": [
+  {
+   "pdf_page": 82,
+   "folio": "f41v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant with finger-like lobed green leaves along a central stem, a dense blue-dotted flower cluster at the top, and two reddish-brown tuber-like roots at the base.",
+    "plant": {
+     "n_plants": 1,
+     "root": "bulbous_tuber",
+     "leaf": "lobed",
+     "flower": "cluster_umbel",
+     "colours": [
+      "green",
+      "blue",
+      "brown"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 16,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "Paragraph text in the upper part of the page, in two blocks",
+    "Blue dots scattered over the flower cluster"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

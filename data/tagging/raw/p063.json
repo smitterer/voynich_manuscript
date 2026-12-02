@@ -1,0 +1,21 @@
+{
+  "pdf_page": 63,
+  "image_notes": "Single page; page number 32 at top right; paragraph text at top and in a block at the middle-left; translucent tape strip on the left edge.",
+  "panels": [
+    {
+      "folio": "f32r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with ovate, toothed green leaves on a branching stem, several clusters of blue-and-white flower heads at branch tips and axils, and a pale base with a few horizontal lines.",
+        "plant": {"n_plants": 1, "root": "other", "leaf": "broad_simple", "flower": "cluster_umbel", "colours": ["green", "blue", "white", "yellow"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 15, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": ["page number 32 at top right", "blue-and-white flower clusters"],
+      "confidence": "high"
+    }
+  ]
+}

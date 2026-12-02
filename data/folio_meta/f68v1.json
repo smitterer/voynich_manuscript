@@ -1,0 +1,29 @@
+{
+ "folio": "f68v1",
+ "observations": [
+  {
+   "pdf_page": 124,
+   "folio": "f68v1",
+   "section": "cosmological",
+   "illustration": {
+    "summary": "Circle with a blue sixteen-point star-shaped figure at the centre and a central disc, rays to the outer ring, and many small stars between the rays inside a ring of text.",
+    "plant": null,
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "little",
+    "approx_lines": 0,
+    "paragraph_text_position": "in_rings"
+   },
+   "labels": [],
+   "notable": [
+    "blue petals on the central star",
+    "continuous text ring around the figure"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

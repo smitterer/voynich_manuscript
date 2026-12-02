@@ -1,0 +1,40 @@
+{
+ "folio": "f56r",
+ "observations": [
+  {
+   "pdf_page": 111,
+   "folio": "f56r",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant: a pale stem bearing a dark-blue and pale-green spiky flower or seed head at the top-left, a large curled blue spiral bloom with spiky petals to the right, and pale tapering shoots at the base.",
+    "plant": {
+     "n_plants": 1,
+     "root": "not_visible",
+     "leaf": "other",
+     "flower": "other",
+     "colours": [
+      "blue",
+      "green",
+      "white",
+      "other"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "much",
+    "approx_lines": 17,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "page number 56 visible at top right",
+    "curled spiral bloom with spiky blue petals"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

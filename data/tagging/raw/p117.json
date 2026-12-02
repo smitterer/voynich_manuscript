@@ -1,0 +1,21 @@
+{
+  "pdf_page": 117,
+  "image_notes": "Full page with tape strip along the right edge. Page number 65 top right. Watercolour, with blue-green wash spots near the top of the plant.",
+  "panels": [
+    {
+      "folio": "f65r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with a branched green stem and many lobed green leaves, an upper cluster of small star-shaped flower heads drawn in outline, and a set of red-brown tuberous roots spreading along the bottom of the page.",
+        "plant": {"n_plants": 1, "root": "bulbous_tuber", "leaf": "lobed", "flower": "cluster_umbel", "colours": ["green", "red"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "labels_only", "approx_lines": null, "paragraph_text_position": "none"},
+      "labels": [{"x": 0.2, "y": 0.68, "near": "short label beside the plant on the left, below the leaves"}],
+      "notable": ["Red-brown tubers at the root", "Blue-green wash spots behind the upper flower heads", "Page number 65 top right"],
+      "confidence": "high"
+    }
+  ]
+}

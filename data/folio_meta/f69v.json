@@ -1,0 +1,29 @@
+{
+ "folio": "f69v",
+ "observations": [
+  {
+   "pdf_page": 126,
+   "folio": "f69v",
+   "section": "cosmological",
+   "illustration": {
+    "summary": "Circle of radial blue tube-like structures with green rounded caps around a central star, enclosed by a ring of text; no paragraph text visible.",
+    "plant": null,
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "little",
+    "approx_lines": 0,
+    "paragraph_text_position": "in_rings"
+   },
+   "labels": [],
+   "notable": [
+    "green-capped blue tubes radiating from the centre",
+    "faint blue wash near the centre"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

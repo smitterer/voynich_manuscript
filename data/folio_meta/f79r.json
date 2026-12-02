@@ -1,0 +1,36 @@
+{
+ "folio": "f79r",
+ "observations": [
+  {
+   "pdf_page": 143,
+   "folio": "f79r",
+   "section": "balneological",
+   "illustration": {
+    "summary": "A vertical column of small vignettes at the left margin: a woman in an arched basin at top, a woman with a tube, a woman on a pedestal, two women in a tub, a woman in a blue basin, and a figure in a green pool at the bottom. Blue and green colouring on the water.",
+    "plant": null,
+    "astro": null,
+    "balneo": {
+     "n_human_figures": 8,
+     "n_pools": 3,
+     "tubes_or_pipes": true,
+     "water_colour": "other"
+    },
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "much",
+    "approx_lines": 40,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [],
+   "notable": [
+    "Page number 79 written in the top right corner",
+    "Blue water in the upper basins and green water in the bottom pool",
+    "Vignettes stacked in a column at the left margin",
+    "Figure count is approximate"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

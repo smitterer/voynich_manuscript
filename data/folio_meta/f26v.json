@@ -1,0 +1,41 @@
+{
+ "folio": "f26v",
+ "observations": [
+  {
+   "pdf_page": 52,
+   "folio": "f26v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant with feathery pinnate branches carrying many small rounded green leaflets, blue tubular flowers clustered at the top, and reddish-brown looping roots at the bottom.",
+    "plant": {
+     "n_plants": 1,
+     "root": "branching_roots",
+     "leaf": "compound_pinnate",
+     "flower": "cluster_umbel",
+     "colours": [
+      "green",
+      "blue",
+      "red",
+      "brown",
+      "white"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 10,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "Paragraph text in the top band only",
+    "Faint green wash shapes at the left of the page"
+   ],
+   "confidence": "high",
+   "repairs": []
+  }
+ ]
+}

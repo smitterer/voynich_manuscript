@@ -1,0 +1,21 @@
+{
+  "pdf_page": 155,
+  "image_notes": "Full page scan; folio number 85 in the upper right corner; binding edge at the right; no neighbouring page content visible.",
+  "panels": [
+    {
+      "folio": "f85r1",
+      "section": "text_only",
+      "illustration": {
+        "summary": "No drawing on this page; dense handwritten paragraph text only.",
+        "plant": null,
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 26, "paragraph_text_position": "full_page"},
+      "labels": [],
+      "notable": ["Folio number 85 in the upper right corner", "Text ends in the lower middle, leaving the bottom quarter blank"],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+ "folio": "f75v",
+ "observations": [
+  {
+   "pdf_page": 136,
+   "folio": "f75v",
+   "section": "balneological",
+   "illustration": {
+    "summary": "A row of about a dozen nude or lightly clad women seated or standing in a green band, each beneath a small box with a short word and a stalk leading up to a large blue-and-white fan-shaped canopy at top. Below, a second group of about a dozen women fills a green-blue pool at the bottom.",
+    "plant": null,
+    "astro": null,
+    "balneo": {
+     "n_human_figures": 26,
+     "n_pools": 2,
+     "tubes_or_pipes": true,
+     "water_colour": "green"
+    },
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "much",
+    "approx_lines": 30,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [
+    {
+     "x": 0.33,
+     "y": 0.34,
+     "near": "word inside box above first woman, top row"
+    },
+    {
+     "x": 0.39,
+     "y": 0.34,
+     "near": "word inside box above second woman, top row"
+    },
+    {
+     "x": 0.41,
+     "y": 0.36,
+     "near": "word inside box above third woman, top row"
+    },
+    {
+     "x": 0.48,
+     "y": 0.38,
+     "near": "word inside box above fourth woman, top row"
+    },
+    {
+     "x": 0.54,
+     "y": 0.39,
+     "near": "word inside box above fifth woman, top row"
+    },
+    {
+     "x": 0.61,
+     "y": 0.39,
+     "near": "word inside box above sixth woman, top row"
+    },
+    {
+     "x": 0.66,
+     "y": 0.4,
+     "near": "word inside box above seventh woman, top row"
+    },
+    {
+     "x": 0.69,
+     "y": 0.42,
+     "near": "word inside box above eighth woman, top row"
+    },
+    {
+     "x": 0.74,
+     "y": 0.41,
+     "near": "word inside box above ninth woman, top row"
+    },
+    {
+     "x": 0.79,
+     "y": 0.42,
+     "near": "word inside box above tenth woman, top row"
+    },
+    {
+     "x": 0.86,
+     "y": 0.42,
+     "near": "word inside box above eleventh woman, top row"
+    }
+   ],
+   "notable": [
+    "Each box above the top-row women holds a short isolated word",
+    "Green colouring on the figure band and the lower pool",
+    "Tape strip across the left part of the photo",
+    "Figure count is approximate"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

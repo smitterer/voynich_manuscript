@@ -1,0 +1,64 @@
+{
+ "folio": "f100r",
+ "observations": [
+  {
+   "pdf_page": 177,
+   "folio": "f100r",
+   "section": "pharmaceutical",
+   "illustration": {
+    "summary": "Two red jars at the left, one at the top and one at the middle-left, beside rows of whole green plants with roots, some with pale or blue tips, arranged in two rows with small labels above them.",
+    "plant": {
+     "n_plants": 11,
+     "root": "branching_roots",
+     "leaf": "mixed",
+     "flower": "none",
+     "colours": [
+      "green",
+      "red",
+      "brown",
+      "blue"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": {
+     "n_containers": 2,
+     "n_plant_fragments": 0
+    }
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 11,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [
+    {
+     "x": 0.2,
+     "y": 0.07,
+     "near": "word above top-left plant"
+    },
+    {
+     "x": 0.33,
+     "y": 0.07,
+     "near": "word above top-centre plant"
+    },
+    {
+     "x": 0.6,
+     "y": 0.13,
+     "near": "word beside top centre-right plant"
+    },
+    {
+     "x": 0.8,
+     "y": 0.09,
+     "near": "word above top-right plant"
+    }
+   ],
+   "notable": [
+    "Printed page number 100 at top right",
+    "Label positions are approximate"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

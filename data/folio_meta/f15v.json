@@ -1,0 +1,42 @@
+{
+ "folio": "f15v",
+ "observations": [
+  {
+   "pdf_page": 30,
+   "folio": "f15v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant with a single pale cream and white cone-like head at the top, curled beige tendrils beside it, and three broad green leaves at the top of a pale stem. The base has brownish tapering roots.",
+    "plant": {
+     "n_plants": 1,
+     "root": "branching_roots",
+     "leaf": "broad_simple",
+     "flower": "other",
+     "colours": [
+      "green",
+      "white",
+      "other",
+      "brown"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "little",
+    "approx_lines": 9,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "Small hole in one of the leaves",
+    "Paragraph text in the upper left"
+   ],
+   "confidence": "medium",
+   "repairs": [
+    "panel 0: colour 'beige' -> 'other'"
+   ]
+  }
+ ]
+}

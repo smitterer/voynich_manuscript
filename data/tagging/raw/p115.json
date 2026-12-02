@@ -1,0 +1,21 @@
+{
+  "pdf_page": 115,
+  "image_notes": "Full page with tape strip along the right edge. Page number 58 top right. Star drawings in the left margin.",
+  "panels": [
+    {
+      "folio": "f58r",
+      "section": "text_with_marginal_stars",
+      "illustration": {
+        "summary": "No illustration. Dense text in three blocks, with three small star drawings in the left margin.",
+        "plant": null,
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 40, "paragraph_text_position": "full_page"},
+      "labels": [],
+      "notable": ["Three small star drawings in the left margin", "Page number 58 top right", "Tape strip along right edge"],
+      "confidence": "high"
+    }
+  ]
+}

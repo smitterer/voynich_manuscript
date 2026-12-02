@@ -1,0 +1,21 @@
+{
+  "pdf_page": 50,
+  "image_notes": "Full manuscript page photo with a tape strip along the left edge; page is evenly lit, no panel boundaries.",
+  "panels": [
+    {
+      "folio": "f25v",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with a large spiky palmate green leaf of many pointed lobes, a stem running down to a pale orange-brown cone-shaped root base, and a small brown outline figure of an animal sitting at the lower right.",
+        "plant": {"n_plants": 1, "root": "bulbous_tuber", "leaf": "lobed", "flower": "none", "colours": ["green", "brown"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "little", "approx_lines": 9, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["Small brown outline animal figure at lower right, next to the leaf tip", "Paragraph text in the top band"],
+      "confidence": "medium"
+    }
+  ]
+}

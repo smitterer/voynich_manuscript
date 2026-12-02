@@ -1,0 +1,21 @@
+{
+  "pdf_page": 86,
+  "image_notes": "Single page scan, black background at edges, grey tape strip over the left third, no page number visible.",
+  "panels": [
+    {
+      "folio": "f43v",
+      "section": "herbal",
+      "illustration": {
+        "summary": "Two plants: on the left a green lanceolate-leaved plant with a white bud and a brown snake-shaped root with a head; on the right a plant with curled, lobed green leaves and small blue-tipped flower clusters. Paragraph text above both.",
+        "plant": {"n_plants": 2, "root": "zoomorphic", "leaf": "mixed", "flower": "cluster_umbel", "colours": ["green", "brown", "blue", "white"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 11, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["snake-like brown root with a head on the left plant", "curled leaf tips on the right plant", "no page number visible"],
+      "confidence": "medium"
+    }
+  ]
+}

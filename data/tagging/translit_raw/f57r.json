@@ -1,0 +1,6 @@
+{"page": "f57r", "lines": [
+{"id": "f57r-L1", "verdict": "cannot_judge", "word_position": null, "detail": "Dense text block in r1c1/r1c2; every row runs across the r1c1/r1c2 seam, and the line (around row 6) could not be separated from its neighbours with confidence, so no word-level comparison is possible."},
+{"id": "f57r-L2", "verdict": "cannot_judge", "word_position": null, "detail": "Probable row 3 of the block, but the row crosses the tile seam into r1c2 and its word count and gallows positions cannot be verified reliably."},
+{"id": "f57r-L3", "verdict": "cannot_judge", "word_position": null, "detail": "Probable row 7 of the block; rows are dense and cross the r1c1/r1c2 seam, so the 8-word line cannot be matched word by word."},
+{"id": "f57r-L4", "verdict": "cannot_judge", "word_position": null, "detail": "Probable row 2 at the top of the block; the long line (11 words) runs across the seam into r1c2 and could not be counted reliably."}
+]}

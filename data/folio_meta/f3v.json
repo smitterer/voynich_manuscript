@@ -1,0 +1,42 @@
+{
+ "folio": "f3v",
+ "observations": [
+  {
+   "pdf_page": 8,
+   "folio": "f3v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant with a tall blue-capped flower head that has white fuzzy bases, green lobed leaves on a central stem, and a red-brown curved horizontal root at the bottom. A faded second plant lies in the left half.",
+    "plant": {
+     "n_plants": 1,
+     "root": "rhizome_horizontal",
+     "leaf": "lobed",
+     "flower": "other",
+     "colours": [
+      "blue",
+      "green",
+      "white",
+      "red",
+      "brown"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 18,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [],
+   "notable": [
+    "two blue-black flower heads with white fuzzy bases",
+    "red-brown horizontal root with segments",
+    "faint ghost plant in the left half"
+   ],
+   "confidence": "high",
+   "repairs": []
+  }
+ ]
+}

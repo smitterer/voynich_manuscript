@@ -1,0 +1,40 @@
+{
+ "folio": "f44v",
+ "observations": [
+  {
+   "pdf_page": 88,
+   "folio": "f44v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "Single plant with lobed, crinkled green leaves, two red-striped seed capsules at the top right, a tan stem and a forked tan root. Paragraph text at the top in two blocks.",
+    "plant": {
+     "n_plants": 1,
+     "root": "branching_roots",
+     "leaf": "lobed",
+     "flower": "berries_or_fruit",
+     "colours": [
+      "green",
+      "brown",
+      "red"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "much",
+    "approx_lines": 15,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "two red-striped capsules at the top right of the plant",
+    "no page number visible",
+    "small green mark on the left edge"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

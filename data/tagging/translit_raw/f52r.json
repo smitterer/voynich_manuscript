@@ -1,0 +1,6 @@
+{"page": "f52r", "lines": [
+{"id": "f52r-L1", "verdict": "cannot_judge", "word_position": null, "detail": "Row 5 of the text block (r1c1/r2c1) is located, but it shows about 6-7 words vs 8 in the transliteration, and the row runs across the r1c1/r1c2 seam, so the count is not reliable enough to call a deviation."},
+{"id": "f52r-L2", "verdict": "matches", "word_position": null, "detail": "Last row of the text block (r2c1, below the 'saud ccodaud' row). Visible row shows about 9 words (ol, ccca, dol, ccog, Ilog, ?, ccca, doccoy, saud), consistent with the 9-word transliteration. No obvious deviation."},
+{"id": "f52r-L3", "verdict": "cannot_judge", "word_position": null, "detail": "Row 6 (r1c1/r2c1) is located, but it shows about 6 words vs 8 expected and the row crosses a tile seam, so no firm word-level comparison is possible."},
+{"id": "f52r-L4", "verdict": "cannot_judge", "word_position": null, "detail": "Row 2 of the block (r1c1/r1c2) is located, but its word count (7-8 visible vs 9) and the seam into r1c2 make a confident comparison impossible."}
+]}

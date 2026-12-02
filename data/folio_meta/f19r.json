@@ -1,0 +1,40 @@
+{
+ "folio": "f19r",
+ "observations": [
+  {
+   "pdf_page": 37,
+   "folio": "f19r",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant: several dark blue flower shapes with green calyces and small blue clusters on thin branching stems at the top, feathery compound green leaves in a fan around the base, and a tan branching root. A separate pinkish root-like shape stands at lower left.",
+    "plant": {
+     "n_plants": 1,
+     "root": "branching_roots",
+     "leaf": "compound_pinnate",
+     "flower": "multiple_blooms",
+     "colours": [
+      "green",
+      "blue",
+      "brown",
+      "other"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "much",
+    "approx_lines": 14,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "Pinkish-purple root-like shape at lower left is separate from the main plant",
+    "Blue-grey wash shapes at left edge"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

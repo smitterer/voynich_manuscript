@@ -1,0 +1,29 @@
+{
+ "folio": "f86v5",
+ "observations": [
+  {
+   "pdf_page": 157,
+   "folio": "f86v5",
+   "section": "text_only",
+   "illustration": {
+    "summary": "Full page of handwritten paragraph text in justified blocks, no drawings.",
+    "plant": null,
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "much",
+    "approx_lines": 30,
+    "paragraph_text_position": "full_page"
+   },
+   "labels": [],
+   "notable": [
+    "page number 86 written at top right",
+    "no drawing on this page"
+   ],
+   "confidence": "high",
+   "repairs": []
+  }
+ ]
+}

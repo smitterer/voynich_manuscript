@@ -1,0 +1,51 @@
+{
+  "pdf_page": 164,
+  "image_notes": "Problem: the job lists three panel ids but the image shows one main page (printed number 90 at top right) plus a sliver of a neighbouring page at the far left edge, which is ignored. The main page is described as f90r1. f89v1 and f90r2 have no visible content and are placeholders.",
+  "panels": [
+    {
+      "folio": "f89v1",
+      "section": "other",
+      "illustration": {
+        "summary": "not visible in this image",
+        "plant": null,
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "none", "approx_lines": null, "paragraph_text_position": "none"},
+      "labels": [],
+      "notable": ["Panel id given in job but not visible in this image"],
+      "confidence": "low"
+    },
+    {
+      "folio": "f90r1",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant: pinnate green leaflets along a central stem, three white-green umbel-like flower heads at the top, and a reddish-brown root with several branches at the base.",
+        "plant": {"n_plants": 1, "root": "branching_roots", "leaf": "compound_pinnate", "flower": "cluster_umbel", "colours": ["green", "white", "brown"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 12, "paragraph_text_position": "bottom"},
+      "labels": [],
+      "notable": ["Printed number 90 at top right", "Text in blocks in the lower half"],
+      "confidence": "high"
+    },
+    {
+      "folio": "f90r2",
+      "section": "other",
+      "illustration": {
+        "summary": "not visible in this image",
+        "plant": null,
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "none", "approx_lines": null, "paragraph_text_position": "none"},
+      "labels": [],
+      "notable": ["Panel id given in job but not visible in this image"],
+      "confidence": "low"
+    }
+  ]
+}

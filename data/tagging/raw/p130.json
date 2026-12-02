@@ -1,0 +1,94 @@
+{
+  "pdf_page": 130,
+  "image_notes": "Four-panel foldout of circular diagrams; the right-hand circle is partly folded and cut off at the far right edge; folds and creases across all panels.",
+  "panels": [
+    {
+      "folio": "f71v",
+      "section": "zodiac",
+      "illustration": {
+        "summary": "Circle with a central reddish animal with a green head and a word nearby; ring of human figures in tubs in red, green and blue clothing, with stars and ring text between.",
+        "plant": null,
+        "astro": {
+          "n_circles": 3,
+          "zodiac_sign": "unclear",
+          "centre_image": "reddish animal with green head",
+          "n_human_figures": 14,
+          "n_stars": 6,
+          "sun_or_moon_face": false
+        },
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "little", "approx_lines": 0, "paragraph_text_position": "in_rings"},
+      "labels": [],
+      "notable": ["red and green clothing", "figure with a green hat in the top ring"],
+      "confidence": "low"
+    },
+    {
+      "folio": "f72r1",
+      "section": "zodiac",
+      "illustration": {
+        "summary": "Circle with a large central red animal (horse or bull-like) and ring text; figures in red and blue clothing in the outer ring, some in tubs.",
+        "plant": null,
+        "astro": {
+          "n_circles": 3,
+          "zodiac_sign": "unclear",
+          "centre_image": "large red animal",
+          "n_human_figures": 12,
+          "n_stars": 8,
+          "sun_or_moon_face": false
+        },
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "little", "approx_lines": 0, "paragraph_text_position": "in_rings"},
+      "labels": [],
+      "notable": ["large red animal in the centre", "red and blue figure clothing"],
+      "confidence": "low"
+    },
+    {
+      "folio": "f72r2",
+      "section": "zodiac",
+      "illustration": {
+        "summary": "Circle with two standing figures at the centre, one in a blue robe and one in green, surrounded by a ring of figures and stars and ring text.",
+        "plant": null,
+        "astro": {
+          "n_circles": 3,
+          "zodiac_sign": "none",
+          "centre_image": "two standing figures, one in a blue robe",
+          "n_human_figures": 16,
+          "n_stars": 6,
+          "sun_or_moon_face": false
+        },
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "little", "approx_lines": 0, "paragraph_text_position": "in_rings"},
+      "labels": [],
+      "notable": ["blue robe on the central figure", "green clothing on the second figure"],
+      "confidence": "low"
+    },
+    {
+      "folio": "f72r3",
+      "section": "zodiac",
+      "illustration": {
+        "summary": "Far-right partial circle with figures and stars in the outer rings; the centre is cut off by the fold and cannot be read.",
+        "plant": null,
+        "astro": {
+          "n_circles": 2,
+          "zodiac_sign": "unclear",
+          "centre_image": "not visible (fold)",
+          "n_human_figures": null,
+          "n_stars": null,
+          "sun_or_moon_face": false
+        },
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "little", "approx_lines": 0, "paragraph_text_position": "in_rings"},
+      "labels": [],
+      "notable": ["partly folded and cut off at the right edge"],
+      "confidence": "low"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "pdf_page": 138,
+  "image_notes": "Full-page photo with a transparent tape strip running down the left side. Neighbouring leaves visible at the left edge.",
+  "panels": [
+    {
+      "folio": "f76v",
+      "section": "balneological",
+      "illustration": {
+        "summary": "Small vignettes in the left margin: a figure in an arched tube with a tall spout at top left, a standing woman holding a red object over a blue basin in the middle, and a woman with a scaled fish-like tail lower left with a stream of dots. A small figure with a stream sits at top right.",
+        "plant": null,
+        "astro": null,
+        "balneo": {"n_human_figures": 4, "n_pools": 1, "tubes_or_pipes": true, "water_colour": "blue"},
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 36, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": [
+        "Vignettes are confined to the left margin and the top-right corner",
+        "Red and blue colouring on the vignettes",
+        "Fish-like tail figure in the lower left"
+      ],
+      "confidence": "medium"
+    }
+  ]
+}

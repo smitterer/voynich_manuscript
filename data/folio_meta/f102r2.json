@@ -1,0 +1,45 @@
+{
+ "folio": "f102r2",
+ "observations": [
+  {
+   "pdf_page": 180,
+   "folio": "f102r2",
+   "section": "herbal",
+   "illustration": {
+    "summary": "Right foldout: plants at the top with broad green leaves and brown stems, a blue star-shaped flower at top right. Paragraph text in the middle. Bottom strip shows zoomorphic brown creatures in a row.",
+    "plant": {
+     "n_plants": 4,
+     "root": "zoomorphic",
+     "leaf": "mixed",
+     "flower": "other",
+     "colours": [
+      "green",
+      "brown",
+      "blue"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 9,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [
+    {
+     "x": 0.62,
+     "y": 0.93,
+     "near": "label beside bottom creature strip"
+    }
+   ],
+   "notable": [
+    "Zoomorphic brown figures in bottom strip",
+    "Blue star-shaped flower at top right"
+   ],
+   "confidence": "low",
+   "repairs": []
+  }
+ ]
+}

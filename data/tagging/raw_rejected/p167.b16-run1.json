@@ -1,0 +1,21 @@
+{
+  "pdf_page": 167,
+  "image_notes": "Single page. Printed number 93 at top right. A faint brown stain runs down the left side of the text block.",
+  "panels": [
+    {
+      "folio": "f93r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant: a column of broad green crescent-shaped leaflets along a central stem, a dotted brown cone-like head at the top, and thin red roots spreading at the base.",
+        "plant": {"n_plants": 1, "root": "branching_roots", "leaf": "compound_pinnate", "flower": "cone_or_spike", "colours": ["green", "brown", "red"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 38, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": ["Printed number 93 at top right", "Dotted brown head at top of the plant"],
+      "confidence": "medium"
+    }
+  ]
+}

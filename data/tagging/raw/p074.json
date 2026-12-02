@@ -1,0 +1,21 @@
+{
+  "pdf_page": 74,
+  "image_notes": "Full page. Masking-tape strip along the left edge and dark border at the page edge; no neighbouring panels visible.",
+  "panels": [
+    {
+      "folio": "f37v",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One upright plant with broad scalloped green leaves along the stem, three blooms at the top (two blue, one dark blue with red-and-white tips), and a thick brown branching root mass at the base.",
+        "plant": {"n_plants": 1, "root": "branching_roots", "leaf": "round", "flower": "multiple_blooms", "colours": ["green", "blue", "red", "white", "brown"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 24, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": ["Paragraph text in a single column to the left of the plant, not beneath it", "Faint grey-blue wash marks in the lower left"],
+      "confidence": "high"
+    }
+  ]
+}

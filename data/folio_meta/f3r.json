@@ -1,0 +1,52 @@
+{
+ "folio": "f3r",
+ "observations": [
+  {
+   "pdf_page": 7,
+   "folio": "f3r",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One whole plant drawn in the right half: a tall stem with a stacked, pinnate-looking head of banded leaves in green, red and white, a spiky top, a large pair of round green leaves at the base of the head, and a reddish-brown branching root system at the bottom.",
+    "plant": {
+     "n_plants": 1,
+     "root": "branching_roots",
+     "leaf": "compound_pinnate",
+     "flower": "cone_or_spike",
+     "colours": [
+      "green",
+      "red",
+      "white",
+      "brown"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "much",
+    "approx_lines": 20,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [
+    {
+     "x": 0.76,
+     "y": 0.53,
+     "near": "two short words right of stem, upper"
+    },
+    {
+     "x": 0.78,
+     "y": 0.62,
+     "near": "two short words right of stem, lower"
+    }
+   ],
+   "notable": [
+    "Paragraph text in the left half in four blocks of unequal length",
+    "Faint grey-green bleed-through of a plant from the reverse in the left half",
+    "Red and green paint on the plant head, reddish-brown roots"
+   ],
+   "confidence": "high",
+   "repairs": []
+  }
+ ]
+}

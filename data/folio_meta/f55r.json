@@ -1,0 +1,40 @@
+{
+ "folio": "f55r",
+ "observations": [
+  {
+   "pdf_page": 109,
+   "folio": "f55r",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant with three flowering stems: each stem ends in a red elongated bud with a white and blue flower cluster on top; fan-shaped lobed teal-green leaves line the stems; a tan bulbous base with root fibres sits at the bottom.",
+    "plant": {
+     "n_plants": 1,
+     "root": "bulbous_tuber",
+     "leaf": "lobed",
+     "flower": "multiple_blooms",
+     "colours": [
+      "green",
+      "red",
+      "blue",
+      "white",
+      "other"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 13,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "page number 55 visible at top right"
+   ],
+   "confidence": "high",
+   "repairs": []
+  }
+ ]
+}

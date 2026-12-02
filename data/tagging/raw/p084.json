@@ -1,0 +1,21 @@
+{
+  "pdf_page": 84,
+  "image_notes": "Single page scan, black background at edges, grey tape strip over the left third, page edges and adjacent leaves visible on the left.",
+  "panels": [
+    {
+      "folio": "f42v",
+      "section": "herbal",
+      "illustration": {
+        "summary": "Single plant with five broad, oval, dark-green leaves on a central stem; reddish-brown branching roots at the base. Dense paragraph text in four blocks around the plant; a yellow star-shaped ornament with a dark eye at the top right.",
+        "plant": {"n_plants": 1, "root": "branching_roots", "leaf": "broad_simple", "flower": "none", "colours": ["green", "brown"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 25, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": ["yellow star-shaped ornament with dark eye above the plant, top right", "ornate flourish at top left of text", "roots reddish-brown", "green mark on the left edge of the page"],
+      "confidence": "medium"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+ "folio": "f90r1",
+ "observations": [
+  {
+   "pdf_page": 164,
+   "folio": "f90r1",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One whole plant: two large dark-blue capsule or pod shapes with cream tips hang from the upper stems, green lobed leaves spread at the middle, and a stem ends in a branching root system at the bottom.",
+    "plant": {
+     "n_plants": 1,
+     "root": "branching_roots",
+     "leaf": "lobed",
+     "flower": "berries_or_fruit",
+     "colours": [
+      "blue",
+      "green",
+      "brown",
+      "white"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 12,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [],
+   "notable": [
+    "two dark-blue capsules with cream rims",
+    "root system is tan and drawn with fine lines"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{"page": "f99r", "lines": [
+{"id": "f99r-L1", "verdict": "cannot_judge", "word_position": null, "detail": "Line 15 (9 words) is the first text line of the page (line_before null). A gallows-initial word is visible near the start of the text block, but the following word lengths and the total word count cannot be confirmed at tile resolution; text is interleaved with drawings."},
+{"id": "f99r-L2", "verdict": "cannot_judge", "word_position": null, "detail": "Line 31 (7 words) not reliably locatable among the drawing-interleaved text blocks; no confident anchor for word-level comparison."},
+{"id": "f99r-L3", "verdict": "cannot_judge", "word_position": null, "detail": "Line 50 (9 words) not reliably locatable in the lower text blocks; word-level features (gallows, word-final glyphs) too unclear at tile resolution."},
+{"id": "f99r-L4", "verdict": "cannot_judge", "word_position": null, "detail": "Line 18 (10 words) not reliably locatable among the drawing-interleaved text; no confident word-level comparison possible."}
+]}

@@ -1,0 +1,21 @@
+{
+  "pdf_page": 71,
+  "image_notes": "Gutter at right edge; grey tape strip at left; faint blue-grey wash shapes at the lower left.",
+  "panels": [
+    {
+      "folio": "f36r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "A plant with a large round pale tuber at the base, brown roots below it, and lobed green and pale yellow leaves on several stems; small blue flowers appear at the top of the stems.",
+        "plant": {"n_plants": 1, "root": "bulbous_tuber", "leaf": "lobed", "flower": "multiple_blooms", "colours": ["green", "yellow", "blue", "brown"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 10, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["Page number 36 written at top right, with a second handwritten number 39 partly visible beside it", "Two paragraphs above the plant in narrow columns"],
+      "confidence": "medium"
+    }
+  ]
+}

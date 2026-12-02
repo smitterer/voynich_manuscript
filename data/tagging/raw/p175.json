@@ -1,0 +1,26 @@
+{
+  "pdf_page": 175,
+  "image_notes": "Single page with paragraph text between the drawings. Translucent grey scan strip at left. Vertical handwriting in the left margin.",
+  "panels": [
+    {
+      "folio": "f99r",
+      "section": "pharmaceutical",
+      "illustration": {
+        "summary": "Four red jars with pale bands stand in a column at the left. Beside them are rows of root-like plant parts in tan, red and green, a large tan root with fibres in the lower middle, and a green leafy sprig with small reddish fruits at the lower right.",
+        "plant": null,
+        "astro": null,
+        "balneo": null,
+        "pharma": {"n_containers": 4, "n_plant_fragments": 16}
+      },
+      "text_amount": {"level": "much", "approx_lines": 16, "paragraph_text_position": "around_drawing"},
+      "labels": [
+        {"x": 0.13, "y": 0.16, "near": "text on the top red jar"},
+        {"x": 0.14, "y": 0.36, "near": "text on the second red jar"},
+        {"x": 0.14, "y": 0.52, "near": "text on the third red jar"},
+        {"x": 0.14, "y": 0.72, "near": "text on the bottom red jar"}
+      ],
+      "notable": ["Four jars, each with writing on the body", "Lower right: green leafy sprig with small reddish fruits"],
+      "confidence": "medium"
+    }
+  ]
+}

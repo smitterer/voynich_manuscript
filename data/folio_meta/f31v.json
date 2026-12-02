@@ -1,0 +1,39 @@
+{
+ "folio": "f31v",
+ "observations": [
+  {
+   "pdf_page": 62,
+   "folio": "f31v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant with dense feathery green foliage at the right, a brown-tinged lower base, a dotted grey-blue cluster at the top of a stalk, two dark blue buds on the left, and thin branching roots at the bottom. A faded second plant is at the left.",
+    "plant": {
+     "n_plants": 1,
+     "root": "branching_roots",
+     "leaf": "compound_pinnate",
+     "flower": "cluster_umbel",
+     "colours": [
+      "green",
+      "brown",
+      "blue"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 13,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "faded second plant at left",
+    "dark blue buds beside stalk"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

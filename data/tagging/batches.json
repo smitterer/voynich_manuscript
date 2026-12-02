@@ -1,0 +1,1563 @@
+{
+ "out_dir": "./data/tagging/raw",
+ "batches": [
+  {
+   "id": "pilot",
+   "jobs": [
+    {
+     "pdf_page": 7,
+     "png": "./data/pages/pdf007.png",
+     "panels": [
+      "f3r"
+     ]
+    },
+    {
+     "pdf_page": 128,
+     "png": "./data/pages/pdf128.png",
+     "panels": [
+      "f70v1"
+     ]
+    },
+    {
+     "pdf_page": 140,
+     "png": "./data/pages/pdf140.png",
+     "panels": [
+      "f77v"
+     ]
+    },
+    {
+     "pdf_page": 158,
+     "png": "./data/pages/pdf158.png",
+     "panels": [
+      "fRos"
+     ]
+    },
+    {
+     "pdf_page": 162,
+     "png": "./data/pages/pdf162.png",
+     "panels": [
+      "f88v",
+      "f89r1",
+      "f89r2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b01",
+   "jobs": [
+    {
+     "pdf_page": 3,
+     "png": "./data/pages/pdf003.png",
+     "panels": [
+      "f1r"
+     ]
+    },
+    {
+     "pdf_page": 4,
+     "png": "./data/pages/pdf004.png",
+     "panels": [
+      "f1v"
+     ]
+    },
+    {
+     "pdf_page": 5,
+     "png": "./data/pages/pdf005.png",
+     "panels": [
+      "f2r"
+     ]
+    },
+    {
+     "pdf_page": 6,
+     "png": "./data/pages/pdf006.png",
+     "panels": [
+      "f2v"
+     ]
+    },
+    {
+     "pdf_page": 8,
+     "png": "./data/pages/pdf008.png",
+     "panels": [
+      "f3v"
+     ]
+    },
+    {
+     "pdf_page": 9,
+     "png": "./data/pages/pdf009.png",
+     "panels": [
+      "f4r"
+     ]
+    },
+    {
+     "pdf_page": 10,
+     "png": "./data/pages/pdf010.png",
+     "panels": [
+      "f4v"
+     ]
+    },
+    {
+     "pdf_page": 11,
+     "png": "./data/pages/pdf011.png",
+     "panels": [
+      "f5r"
+     ]
+    },
+    {
+     "pdf_page": 12,
+     "png": "./data/pages/pdf012.png",
+     "panels": [
+      "f5v"
+     ]
+    },
+    {
+     "pdf_page": 13,
+     "png": "./data/pages/pdf013.png",
+     "panels": [
+      "f6r"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "jobs": [
+    {
+     "pdf_page": 14,
+     "png": "./data/pages/pdf014.png",
+     "panels": [
+      "f6v"
+     ]
+    },
+    {
+     "pdf_page": 15,
+     "png": "./data/pages/pdf015.png",
+     "panels": [
+      "f7r"
+     ]
+    },
+    {
+     "pdf_page": 16,
+     "png": "./data/pages/pdf016.png",
+     "panels": [
+      "f7v"
+     ]
+    },
+    {
+     "pdf_page": 17,
+     "png": "./data/pages/pdf017.png",
+     "panels": [
+      "f8r"
+     ]
+    },
+    {
+     "pdf_page": 18,
+     "png": "./data/pages/pdf018.png",
+     "panels": [
+      "f8v"
+     ]
+    },
+    {
+     "pdf_page": 19,
+     "png": "./data/pages/pdf019.png",
+     "panels": [
+      "f9r"
+     ]
+    },
+    {
+     "pdf_page": 20,
+     "png": "./data/pages/pdf020.png",
+     "panels": [
+      "f9v"
+     ]
+    },
+    {
+     "pdf_page": 21,
+     "png": "./data/pages/pdf021.png",
+     "panels": [
+      "f10r"
+     ]
+    },
+    {
+     "pdf_page": 22,
+     "png": "./data/pages/pdf022.png",
+     "panels": [
+      "f10v"
+     ]
+    },
+    {
+     "pdf_page": 23,
+     "png": "./data/pages/pdf023.png",
+     "panels": [
+      "f11r"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "jobs": [
+    {
+     "pdf_page": 24,
+     "png": "./data/pages/pdf024.png",
+     "panels": [
+      "f11v"
+     ]
+    },
+    {
+     "pdf_page": 25,
+     "png": "./data/pages/pdf025.png",
+     "panels": [
+      "f13r"
+     ]
+    },
+    {
+     "pdf_page": 26,
+     "png": "./data/pages/pdf026.png",
+     "panels": [
+      "f13v"
+     ]
+    },
+    {
+     "pdf_page": 27,
+     "png": "./data/pages/pdf027.png",
+     "panels": [
+      "f14r"
+     ]
+    },
+    {
+     "pdf_page": 28,
+     "png": "./data/pages/pdf028.png",
+     "panels": [
+      "f14v"
+     ]
+    },
+    {
+     "pdf_page": 29,
+     "png": "./data/pages/pdf029.png",
+     "panels": [
+      "f15r"
+     ]
+    },
+    {
+     "pdf_page": 30,
+     "png": "./data/pages/pdf030.png",
+     "panels": [
+      "f15v"
+     ]
+    },
+    {
+     "pdf_page": 31,
+     "png": "./data/pages/pdf031.png",
+     "panels": [
+      "f16r"
+     ]
+    },
+    {
+     "pdf_page": 32,
+     "png": "./data/pages/pdf032.png",
+     "panels": [
+      "f16v"
+     ]
+    },
+    {
+     "pdf_page": 33,
+     "png": "./data/pages/pdf033.png",
+     "panels": [
+      "f17r"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "jobs": [
+    {
+     "pdf_page": 34,
+     "png": "./data/pages/pdf034.png",
+     "panels": [
+      "f17v"
+     ]
+    },
+    {
+     "pdf_page": 35,
+     "png": "./data/pages/pdf035.png",
+     "panels": [
+      "f18r"
+     ]
+    },
+    {
+     "pdf_page": 36,
+     "png": "./data/pages/pdf036.png",
+     "panels": [
+      "f18v"
+     ]
+    },
+    {
+     "pdf_page": 37,
+     "png": "./data/pages/pdf037.png",
+     "panels": [
+      "f19r"
+     ]
+    },
+    {
+     "pdf_page": 38,
+     "png": "./data/pages/pdf038.png",
+     "panels": [
+      "f19v"
+     ]
+    },
+    {
+     "pdf_page": 39,
+     "png": "./data/pages/pdf039.png",
+     "panels": [
+      "f20r"
+     ]
+    },
+    {
+     "pdf_page": 40,
+     "png": "./data/pages/pdf040.png",
+     "panels": [
+      "f20v"
+     ]
+    },
+    {
+     "pdf_page": 41,
+     "png": "./data/pages/pdf041.png",
+     "panels": [
+      "f21r"
+     ]
+    },
+    {
+     "pdf_page": 42,
+     "png": "./data/pages/pdf042.png",
+     "panels": [
+      "f21v"
+     ]
+    },
+    {
+     "pdf_page": 43,
+     "png": "./data/pages/pdf043.png",
+     "panels": [
+      "f22r"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "jobs": [
+    {
+     "pdf_page": 44,
+     "png": "./data/pages/pdf044.png",
+     "panels": [
+      "f22v"
+     ]
+    },
+    {
+     "pdf_page": 45,
+     "png": "./data/pages/pdf045.png",
+     "panels": [
+      "f23r"
+     ]
+    },
+    {
+     "pdf_page": 46,
+     "png": "./data/pages/pdf046.png",
+     "panels": [
+      "f23v"
+     ]
+    },
+    {
+     "pdf_page": 47,
+     "png": "./data/pages/pdf047.png",
+     "panels": [
+      "f24r"
+     ]
+    },
+    {
+     "pdf_page": 48,
+     "png": "./data/pages/pdf048.png",
+     "panels": [
+      "f24v"
+     ]
+    },
+    {
+     "pdf_page": 49,
+     "png": "./data/pages/pdf049.png",
+     "panels": [
+      "f25r"
+     ]
+    },
+    {
+     "pdf_page": 50,
+     "png": "./data/pages/pdf050.png",
+     "panels": [
+      "f25v"
+     ]
+    },
+    {
+     "pdf_page": 51,
+     "png": "./data/pages/pdf051.png",
+     "panels": [
+      "f26r"
+     ]
+    },
+    {
+     "pdf_page": 52,
+     "png": "./data/pages/pdf052.png",
+     "panels": [
+      "f26v"
+     ]
+    },
+    {
+     "pdf_page": 53,
+     "png": "./data/pages/pdf053.png",
+     "panels": [
+      "f27r"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "jobs": [
+    {
+     "pdf_page": 54,
+     "png": "./data/pages/pdf054.png",
+     "panels": [
+      "f27v"
+     ]
+    },
+    {
+     "pdf_page": 55,
+     "png": "./data/pages/pdf055.png",
+     "panels": [
+      "f28r"
+     ]
+    },
+    {
+     "pdf_page": 56,
+     "png": "./data/pages/pdf056.png",
+     "panels": [
+      "f28v"
+     ]
+    },
+    {
+     "pdf_page": 57,
+     "png": "./data/pages/pdf057.png",
+     "panels": [
+      "f29r"
+     ]
+    },
+    {
+     "pdf_page": 58,
+     "png": "./data/pages/pdf058.png",
+     "panels": [
+      "f29v"
+     ]
+    },
+    {
+     "pdf_page": 59,
+     "png": "./data/pages/pdf059.png",
+     "panels": [
+      "f30r"
+     ]
+    },
+    {
+     "pdf_page": 60,
+     "png": "./data/pages/pdf060.png",
+     "panels": [
+      "f30v"
+     ]
+    },
+    {
+     "pdf_page": 61,
+     "png": "./data/pages/pdf061.png",
+     "panels": [
+      "f31r"
+     ]
+    },
+    {
+     "pdf_page": 62,
+     "png": "./data/pages/pdf062.png",
+     "panels": [
+      "f31v"
+     ]
+    },
+    {
+     "pdf_page": 63,
+     "png": "./data/pages/pdf063.png",
+     "panels": [
+      "f32r"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "jobs": [
+    {
+     "pdf_page": 64,
+     "png": "./data/pages/pdf064.png",
+     "panels": [
+      "f32v"
+     ]
+    },
+    {
+     "pdf_page": 65,
+     "png": "./data/pages/pdf065.png",
+     "panels": [
+      "f33r"
+     ]
+    },
+    {
+     "pdf_page": 66,
+     "png": "./data/pages/pdf066.png",
+     "panels": [
+      "f33v"
+     ]
+    },
+    {
+     "pdf_page": 67,
+     "png": "./data/pages/pdf067.png",
+     "panels": [
+      "f34r"
+     ]
+    },
+    {
+     "pdf_page": 68,
+     "png": "./data/pages/pdf068.png",
+     "panels": [
+      "f34v"
+     ]
+    },
+    {
+     "pdf_page": 69,
+     "png": "./data/pages/pdf069.png",
+     "panels": [
+      "f35r"
+     ]
+    },
+    {
+     "pdf_page": 70,
+     "png": "./data/pages/pdf070.png",
+     "panels": [
+      "f35v"
+     ]
+    },
+    {
+     "pdf_page": 71,
+     "png": "./data/pages/pdf071.png",
+     "panels": [
+      "f36r"
+     ]
+    },
+    {
+     "pdf_page": 72,
+     "png": "./data/pages/pdf072.png",
+     "panels": [
+      "f36v"
+     ]
+    },
+    {
+     "pdf_page": 73,
+     "png": "./data/pages/pdf073.png",
+     "panels": [
+      "f37r"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "jobs": [
+    {
+     "pdf_page": 74,
+     "png": "./data/pages/pdf074.png",
+     "panels": [
+      "f37v"
+     ]
+    },
+    {
+     "pdf_page": 75,
+     "png": "./data/pages/pdf075.png",
+     "panels": [
+      "f38r"
+     ]
+    },
+    {
+     "pdf_page": 76,
+     "png": "./data/pages/pdf076.png",
+     "panels": [
+      "f38v"
+     ]
+    },
+    {
+     "pdf_page": 77,
+     "png": "./data/pages/pdf077.png",
+     "panels": [
+      "f39r"
+     ]
+    },
+    {
+     "pdf_page": 78,
+     "png": "./data/pages/pdf078.png",
+     "panels": [
+      "f39v"
+     ]
+    },
+    {
+     "pdf_page": 79,
+     "png": "./data/pages/pdf079.png",
+     "panels": [
+      "f40r"
+     ]
+    },
+    {
+     "pdf_page": 80,
+     "png": "./data/pages/pdf080.png",
+     "panels": [
+      "f40v"
+     ]
+    },
+    {
+     "pdf_page": 81,
+     "png": "./data/pages/pdf081.png",
+     "panels": [
+      "f41r"
+     ]
+    },
+    {
+     "pdf_page": 82,
+     "png": "./data/pages/pdf082.png",
+     "panels": [
+      "f41v"
+     ]
+    },
+    {
+     "pdf_page": 83,
+     "png": "./data/pages/pdf083.png",
+     "panels": [
+      "f42r"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "jobs": [
+    {
+     "pdf_page": 84,
+     "png": "./data/pages/pdf084.png",
+     "panels": [
+      "f42v"
+     ]
+    },
+    {
+     "pdf_page": 85,
+     "png": "./data/pages/pdf085.png",
+     "panels": [
+      "f43r"
+     ]
+    },
+    {
+     "pdf_page": 86,
+     "png": "./data/pages/pdf086.png",
+     "panels": [
+      "f43v"
+     ]
+    },
+    {
+     "pdf_page": 87,
+     "png": "./data/pages/pdf087.png",
+     "panels": [
+      "f44r"
+     ]
+    },
+    {
+     "pdf_page": 88,
+     "png": "./data/pages/pdf088.png",
+     "panels": [
+      "f44v"
+     ]
+    },
+    {
+     "pdf_page": 89,
+     "png": "./data/pages/pdf089.png",
+     "panels": [
+      "f45r"
+     ]
+    },
+    {
+     "pdf_page": 90,
+     "png": "./data/pages/pdf090.png",
+     "panels": [
+      "f45v"
+     ]
+    },
+    {
+     "pdf_page": 91,
+     "png": "./data/pages/pdf091.png",
+     "panels": [
+      "f46r"
+     ]
+    },
+    {
+     "pdf_page": 92,
+     "png": "./data/pages/pdf092.png",
+     "panels": [
+      "f46v"
+     ]
+    },
+    {
+     "pdf_page": 93,
+     "png": "./data/pages/pdf093.png",
+     "panels": [
+      "f47r"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "jobs": [
+    {
+     "pdf_page": 94,
+     "png": "./data/pages/pdf094.png",
+     "panels": [
+      "f47v"
+     ]
+    },
+    {
+     "pdf_page": 95,
+     "png": "./data/pages/pdf095.png",
+     "panels": [
+      "f48r"
+     ]
+    },
+    {
+     "pdf_page": 96,
+     "png": "./data/pages/pdf096.png",
+     "panels": [
+      "f48v"
+     ]
+    },
+    {
+     "pdf_page": 97,
+     "png": "./data/pages/pdf097.png",
+     "panels": [
+      "f49r"
+     ]
+    },
+    {
+     "pdf_page": 98,
+     "png": "./data/pages/pdf098.png",
+     "panels": [
+      "f49v"
+     ]
+    },
+    {
+     "pdf_page": 99,
+     "png": "./data/pages/pdf099.png",
+     "panels": [
+      "f50r"
+     ]
+    },
+    {
+     "pdf_page": 100,
+     "png": "./data/pages/pdf100.png",
+     "panels": [
+      "f50v"
+     ]
+    },
+    {
+     "pdf_page": 101,
+     "png": "./data/pages/pdf101.png",
+     "panels": [
+      "f51r"
+     ]
+    },
+    {
+     "pdf_page": 102,
+     "png": "./data/pages/pdf102.png",
+     "panels": [
+      "f51v"
+     ]
+    },
+    {
+     "pdf_page": 103,
+     "png": "./data/pages/pdf103.png",
+     "panels": [
+      "f52r"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "jobs": [
+    {
+     "pdf_page": 104,
+     "png": "./data/pages/pdf104.png",
+     "panels": [
+      "f52v"
+     ]
+    },
+    {
+     "pdf_page": 105,
+     "png": "./data/pages/pdf105.png",
+     "panels": [
+      "f53r"
+     ]
+    },
+    {
+     "pdf_page": 106,
+     "png": "./data/pages/pdf106.png",
+     "panels": [
+      "f53v"
+     ]
+    },
+    {
+     "pdf_page": 107,
+     "png": "./data/pages/pdf107.png",
+     "panels": [
+      "f54r"
+     ]
+    },
+    {
+     "pdf_page": 108,
+     "png": "./data/pages/pdf108.png",
+     "panels": [
+      "f54v"
+     ]
+    },
+    {
+     "pdf_page": 109,
+     "png": "./data/pages/pdf109.png",
+     "panels": [
+      "f55r"
+     ]
+    },
+    {
+     "pdf_page": 110,
+     "png": "./data/pages/pdf110.png",
+     "panels": [
+      "f55v"
+     ]
+    },
+    {
+     "pdf_page": 111,
+     "png": "./data/pages/pdf111.png",
+     "panels": [
+      "f56r"
+     ]
+    },
+    {
+     "pdf_page": 112,
+     "png": "./data/pages/pdf112.png",
+     "panels": [
+      "f56v"
+     ]
+    },
+    {
+     "pdf_page": 113,
+     "png": "./data/pages/pdf113.png",
+     "panels": [
+      "f57r"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "jobs": [
+    {
+     "pdf_page": 114,
+     "png": "./data/pages/pdf114.png",
+     "panels": [
+      "f57v"
+     ]
+    },
+    {
+     "pdf_page": 115,
+     "png": "./data/pages/pdf115.png",
+     "panels": [
+      "f58r"
+     ]
+    },
+    {
+     "pdf_page": 116,
+     "png": "./data/pages/pdf116.png",
+     "panels": [
+      "f58v"
+     ]
+    },
+    {
+     "pdf_page": 117,
+     "png": "./data/pages/pdf117.png",
+     "panels": [
+      "f65r"
+     ]
+    },
+    {
+     "pdf_page": 118,
+     "png": "./data/pages/pdf118.png",
+     "panels": [
+      "f65v"
+     ]
+    },
+    {
+     "pdf_page": 119,
+     "png": "./data/pages/pdf119.png",
+     "panels": [
+      "f66r"
+     ]
+    },
+    {
+     "pdf_page": 120,
+     "png": "./data/pages/pdf120.png",
+     "panels": [
+      "f66v"
+     ]
+    },
+    {
+     "pdf_page": 121,
+     "png": "./data/pages/pdf121.png",
+     "panels": [
+      "f67r1",
+      "f67r2"
+     ]
+    },
+    {
+     "pdf_page": 122,
+     "png": "./data/pages/pdf122.png",
+     "panels": [
+      "f67v2",
+      "f67v1"
+     ]
+    },
+    {
+     "pdf_page": 123,
+     "png": "./data/pages/pdf123.png",
+     "panels": [
+      "f68r1",
+      "f68r2",
+      "f68r3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "jobs": [
+    {
+     "pdf_page": 124,
+     "png": "./data/pages/pdf124.png",
+     "panels": [
+      "f68v3",
+      "f68v2",
+      "f68v1"
+     ]
+    },
+    {
+     "pdf_page": 125,
+     "png": "./data/pages/pdf125.png",
+     "panels": [
+      "f69r"
+     ]
+    },
+    {
+     "pdf_page": 126,
+     "png": "./data/pages/pdf126.png",
+     "panels": [
+      "f69v",
+      "f70r1",
+      "f70r2"
+     ]
+    },
+    {
+     "pdf_page": 127,
+     "png": "./data/pages/pdf127.png",
+     "panels": [
+      "f70v2"
+     ]
+    },
+    {
+     "pdf_page": 129,
+     "png": "./data/pages/pdf129.png",
+     "panels": [
+      "f71r"
+     ]
+    },
+    {
+     "pdf_page": 130,
+     "png": "./data/pages/pdf130.png",
+     "panels": [
+      "f71v",
+      "f72r1",
+      "f72r2",
+      "f72r3"
+     ]
+    },
+    {
+     "pdf_page": 131,
+     "png": "./data/pages/pdf131.png",
+     "panels": [
+      "f72v3",
+      "f72v2"
+     ]
+    },
+    {
+     "pdf_page": 132,
+     "png": "./data/pages/pdf132.png",
+     "panels": [
+      "f72v1"
+     ]
+    },
+    {
+     "pdf_page": 133,
+     "png": "./data/pages/pdf133.png",
+     "panels": [
+      "f73r"
+     ]
+    },
+    {
+     "pdf_page": 134,
+     "png": "./data/pages/pdf134.png",
+     "panels": [
+      "f73v"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "jobs": [
+    {
+     "pdf_page": 135,
+     "png": "./data/pages/pdf135.png",
+     "panels": [
+      "f75r"
+     ]
+    },
+    {
+     "pdf_page": 136,
+     "png": "./data/pages/pdf136.png",
+     "panels": [
+      "f75v"
+     ]
+    },
+    {
+     "pdf_page": 137,
+     "png": "./data/pages/pdf137.png",
+     "panels": [
+      "f76r"
+     ]
+    },
+    {
+     "pdf_page": 138,
+     "png": "./data/pages/pdf138.png",
+     "panels": [
+      "f76v"
+     ]
+    },
+    {
+     "pdf_page": 139,
+     "png": "./data/pages/pdf139.png",
+     "panels": [
+      "f77r"
+     ]
+    },
+    {
+     "pdf_page": 141,
+     "png": "./data/pages/pdf141.png",
+     "panels": [
+      "f78r"
+     ]
+    },
+    {
+     "pdf_page": 142,
+     "png": "./data/pages/pdf142.png",
+     "panels": [
+      "f78v"
+     ]
+    },
+    {
+     "pdf_page": 143,
+     "png": "./data/pages/pdf143.png",
+     "panels": [
+      "f79r"
+     ]
+    },
+    {
+     "pdf_page": 144,
+     "png": "./data/pages/pdf144.png",
+     "panels": [
+      "f79v"
+     ]
+    },
+    {
+     "pdf_page": 145,
+     "png": "./data/pages/pdf145.png",
+     "panels": [
+      "f80r"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "jobs": [
+    {
+     "pdf_page": 146,
+     "png": "./data/pages/pdf146.png",
+     "panels": [
+      "f80v"
+     ]
+    },
+    {
+     "pdf_page": 147,
+     "png": "./data/pages/pdf147.png",
+     "panels": [
+      "f81r"
+     ]
+    },
+    {
+     "pdf_page": 148,
+     "png": "./data/pages/pdf148.png",
+     "panels": [
+      "f81v"
+     ]
+    },
+    {
+     "pdf_page": 149,
+     "png": "./data/pages/pdf149.png",
+     "panels": [
+      "f82r"
+     ]
+    },
+    {
+     "pdf_page": 150,
+     "png": "./data/pages/pdf150.png",
+     "panels": [
+      "f82v"
+     ]
+    },
+    {
+     "pdf_page": 151,
+     "png": "./data/pages/pdf151.png",
+     "panels": [
+      "f83r"
+     ]
+    },
+    {
+     "pdf_page": 152,
+     "png": "./data/pages/pdf152.png",
+     "panels": [
+      "f83v"
+     ]
+    },
+    {
+     "pdf_page": 153,
+     "png": "./data/pages/pdf153.png",
+     "panels": [
+      "f84r"
+     ]
+    },
+    {
+     "pdf_page": 154,
+     "png": "./data/pages/pdf154.png",
+     "panels": [
+      "f84v"
+     ]
+    },
+    {
+     "pdf_page": 155,
+     "png": "./data/pages/pdf155.png",
+     "panels": [
+      "f85r1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "jobs": [
+    {
+     "pdf_page": 156,
+     "png": "./data/pages/pdf156.png",
+     "panels": [
+      "f85r2",
+      "f86v4",
+      "f86v6"
+     ]
+    },
+    {
+     "pdf_page": 157,
+     "png": "./data/pages/pdf157.png",
+     "panels": [
+      "f86v5",
+      "f86v3"
+     ]
+    },
+    {
+     "pdf_page": 159,
+     "png": "./data/pages/pdf159.png",
+     "panels": [
+      "f87r"
+     ]
+    },
+    {
+     "pdf_page": 160,
+     "png": "./data/pages/pdf160.png",
+     "panels": [
+      "f87v"
+     ]
+    },
+    {
+     "pdf_page": 161,
+     "png": "./data/pages/pdf161.png",
+     "panels": [
+      "f88r"
+     ]
+    },
+    {
+     "pdf_page": 163,
+     "png": "./data/pages/pdf163.png",
+     "panels": [
+      "f89v2"
+     ]
+    },
+    {
+     "pdf_page": 164,
+     "png": "./data/pages/pdf164.png",
+     "panels": [
+      "f89v1",
+      "f90r1",
+      "f90r2"
+     ]
+    },
+    {
+     "pdf_page": 165,
+     "png": "./data/pages/pdf165.png",
+     "panels": [
+      "f90r1",
+      "f90r2"
+     ]
+    },
+    {
+     "pdf_page": 166,
+     "png": "./data/pages/pdf166.png",
+     "panels": [
+      "f90v2"
+     ]
+    },
+    {
+     "pdf_page": 167,
+     "png": "./data/pages/pdf167.png",
+     "panels": [
+      "f93r"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "jobs": [
+    {
+     "pdf_page": 168,
+     "png": "./data/pages/pdf168.png",
+     "panels": [
+      "f93v"
+     ]
+    },
+    {
+     "pdf_page": 169,
+     "png": "./data/pages/pdf169.png",
+     "panels": [
+      "f94r"
+     ]
+    },
+    {
+     "pdf_page": 170,
+     "png": "./data/pages/pdf170.png",
+     "panels": [
+      "f94v",
+      "f95r1",
+      "f95r2"
+     ]
+    },
+    {
+     "pdf_page": 171,
+     "png": "./data/pages/pdf171.png",
+     "panels": [
+      "f95v2"
+     ]
+    },
+    {
+     "pdf_page": 172,
+     "png": "./data/pages/pdf172.png",
+     "panels": [
+      "f95v1"
+     ]
+    },
+    {
+     "pdf_page": 173,
+     "png": "./data/pages/pdf173.png",
+     "panels": [
+      "f96r"
+     ]
+    },
+    {
+     "pdf_page": 174,
+     "png": "./data/pages/pdf174.png",
+     "panels": [
+      "f96v"
+     ]
+    },
+    {
+     "pdf_page": 175,
+     "png": "./data/pages/pdf175.png",
+     "panels": [
+      "f99r"
+     ]
+    },
+    {
+     "pdf_page": 176,
+     "png": "./data/pages/pdf176.png",
+     "panels": [
+      "f99v"
+     ]
+    },
+    {
+     "pdf_page": 177,
+     "png": "./data/pages/pdf177.png",
+     "panels": [
+      "f100r"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "jobs": [
+    {
+     "pdf_page": 178,
+     "png": "./data/pages/pdf178.png",
+     "panels": [
+      "f100v",
+      "f101r"
+     ]
+    },
+    {
+     "pdf_page": 179,
+     "png": "./data/pages/pdf179.png",
+     "panels": [
+      "f101v"
+     ]
+    },
+    {
+     "pdf_page": 180,
+     "png": "./data/pages/pdf180.png",
+     "panels": [
+      "f101v",
+      "f102r1",
+      "f102r2"
+     ]
+    },
+    {
+     "pdf_page": 181,
+     "png": "./data/pages/pdf181.png",
+     "panels": [
+      "f102v2"
+     ]
+    },
+    {
+     "pdf_page": 182,
+     "png": "./data/pages/pdf182.png",
+     "panels": [
+      "f102v1"
+     ]
+    },
+    {
+     "pdf_page": 183,
+     "png": "./data/pages/pdf183.png",
+     "panels": [
+      "f103r"
+     ]
+    },
+    {
+     "pdf_page": 184,
+     "png": "./data/pages/pdf184.png",
+     "panels": [
+      "f103v"
+     ]
+    },
+    {
+     "pdf_page": 185,
+     "png": "./data/pages/pdf185.png",
+     "panels": [
+      "f104r"
+     ]
+    },
+    {
+     "pdf_page": 186,
+     "png": "./data/pages/pdf186.png",
+     "panels": [
+      "f104v"
+     ]
+    },
+    {
+     "pdf_page": 187,
+     "png": "./data/pages/pdf187.png",
+     "panels": [
+      "f105r"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b19",
+   "jobs": [
+    {
+     "pdf_page": 188,
+     "png": "./data/pages/pdf188.png",
+     "panels": [
+      "f105v"
+     ]
+    },
+    {
+     "pdf_page": 189,
+     "png": "./data/pages/pdf189.png",
+     "panels": [
+      "f106r"
+     ]
+    },
+    {
+     "pdf_page": 190,
+     "png": "./data/pages/pdf190.png",
+     "panels": [
+      "f106v"
+     ]
+    },
+    {
+     "pdf_page": 191,
+     "png": "./data/pages/pdf191.png",
+     "panels": [
+      "f107r"
+     ]
+    },
+    {
+     "pdf_page": 192,
+     "png": "./data/pages/pdf192.png",
+     "panels": [
+      "f107v"
+     ]
+    },
+    {
+     "pdf_page": 193,
+     "png": "./data/pages/pdf193.png",
+     "panels": [
+      "f108r"
+     ]
+    },
+    {
+     "pdf_page": 194,
+     "png": "./data/pages/pdf194.png",
+     "panels": [
+      "f108v"
+     ]
+    },
+    {
+     "pdf_page": 195,
+     "png": "./data/pages/pdf195.png",
+     "panels": [
+      "f111r"
+     ]
+    },
+    {
+     "pdf_page": 196,
+     "png": "./data/pages/pdf196.png",
+     "panels": [
+      "f111v"
+     ]
+    },
+    {
+     "pdf_page": 197,
+     "png": "./data/pages/pdf197.png",
+     "panels": [
+      "f112r"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b20",
+   "jobs": [
+    {
+     "pdf_page": 198,
+     "png": "./data/pages/pdf198.png",
+     "panels": [
+      "f112v"
+     ]
+    },
+    {
+     "pdf_page": 199,
+     "png": "./data/pages/pdf199.png",
+     "panels": [
+      "f113r"
+     ]
+    },
+    {
+     "pdf_page": 200,
+     "png": "./data/pages/pdf200.png",
+     "panels": [
+      "f113v"
+     ]
+    },
+    {
+     "pdf_page": 201,
+     "png": "./data/pages/pdf201.png",
+     "panels": [
+      "f114r"
+     ]
+    },
+    {
+     "pdf_page": 202,
+     "png": "./data/pages/pdf202.png",
+     "panels": [
+      "f114v"
+     ]
+    },
+    {
+     "pdf_page": 203,
+     "png": "./data/pages/pdf203.png",
+     "panels": [
+      "f115r"
+     ]
+    },
+    {
+     "pdf_page": 204,
+     "png": "./data/pages/pdf204.png",
+     "panels": [
+      "f115v"
+     ]
+    },
+    {
+     "pdf_page": 205,
+     "png": "./data/pages/pdf205.png",
+     "panels": [
+      "f116r"
+     ]
+    },
+    {
+     "pdf_page": 206,
+     "png": "./data/pages/pdf206.png",
+     "panels": [
+      "f116v"
+     ]
+    }
+   ]
+  }
+ ]
+}

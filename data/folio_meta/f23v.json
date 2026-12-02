@@ -1,0 +1,40 @@
+{
+ "folio": "f23v",
+ "observations": [
+  {
+   "pdf_page": 46,
+   "folio": "f23v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant with a thick branching red-brown root base, a pale stem, and many rounded, scalloped leaves in teal, green and olive. Small blue star-shaped flowers sit at the upper left and upper right.",
+    "plant": {
+     "n_plants": 1,
+     "root": "branching_roots",
+     "leaf": "mixed",
+     "flower": "multiple_blooms",
+     "colours": [
+      "green",
+      "blue",
+      "red",
+      "brown"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 11,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "Faint pale-green wash shapes to the left of the plant, possibly offset from the facing page",
+    "Paragraph text in the top band with a short block at the right"
+   ],
+   "confidence": "high",
+   "repairs": []
+  }
+ ]
+}

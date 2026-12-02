@@ -1,0 +1,61 @@
+{
+ "folio": "f102v1",
+ "observations": [
+  {
+   "pdf_page": 182,
+   "folio": "f102v1",
+   "section": "herbal",
+   "illustration": {
+    "summary": "Top: about 9 plants with blue spiky leaves, green lobed leaves and brown roots. Tall column of jars (white, blue and red) along the left edge. Paragraph text in the middle and lower part; a few small plants at the bottom left.",
+    "plant": {
+     "n_plants": 9,
+     "root": "branching_roots",
+     "leaf": "mixed",
+     "flower": "other",
+     "colours": [
+      "green",
+      "blue",
+      "brown",
+      "red"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 13,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [
+    {
+     "x": 0.35,
+     "y": 0.1,
+     "near": "label beside top left plant"
+    },
+    {
+     "x": 0.52,
+     "y": 0.21,
+     "near": "label beside top centre plant"
+    },
+    {
+     "x": 0.7,
+     "y": 0.13,
+     "near": "label beside top right plant"
+    },
+    {
+     "x": 0.27,
+     "y": 0.52,
+     "near": "label beside lower left plant"
+    }
+   ],
+   "notable": [
+    "Blue spiky leaves in top centre",
+    "Page number 102 at top right"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

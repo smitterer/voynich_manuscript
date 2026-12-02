@@ -1,0 +1,40 @@
+{
+ "folio": "f26r",
+ "observations": [
+  {
+   "pdf_page": 51,
+   "folio": "f26r",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant with a pale stem and many rounded, scalloped-edged leaves in teal and olive, reddish-brown roots at the base, and sprays of blue-tipped flower buds at the top.",
+    "plant": {
+     "n_plants": 1,
+     "root": "branching_roots",
+     "leaf": "mixed",
+     "flower": "cluster_umbel",
+     "colours": [
+      "green",
+      "blue",
+      "red",
+      "brown"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 10,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "Handwritten page number 26 at top right",
+    "Faint green wash shapes at the left of the page"
+   ],
+   "confidence": "high",
+   "repairs": []
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "folio": "f45v",
+ "observations": [
+  {
+   "pdf_page": 90,
+   "folio": "f45v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "Single plant with pale green pinnate leaves, blue flower clusters at the top of the stems, and a horizontal reddish rhizome with round red-ringed nodes along the bottom. Paragraph text at the top.",
+    "plant": {
+     "n_plants": 1,
+     "root": "rhizome_horizontal",
+     "leaf": "compound_pinnate",
+     "flower": "cluster_umbel",
+     "colours": [
+      "green",
+      "blue",
+      "white",
+      "red",
+      "brown"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 12,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "rhizome has round nodes with red rings",
+    "blue flower clusters with dark tips",
+    "no page number visible"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

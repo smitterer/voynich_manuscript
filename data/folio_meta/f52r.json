@@ -1,0 +1,40 @@
+{
+ "folio": "f52r",
+ "observations": [
+  {
+   "pdf_page": 103,
+   "folio": "f52r",
+   "section": "herbal",
+   "illustration": {
+    "summary": "A main plant with a red-brown bulb-shaped root, a horizontal red-brown base line and several broad spiky-tipped green leaves rising from the root. A second, smaller plant stands at the left, drawn faintly in grey-green. A small blue flower sits at the top of the main stem.",
+    "plant": {
+     "n_plants": 2,
+     "root": "bulbous_tuber",
+     "leaf": "needle_or_spiky",
+     "flower": "single_bloom",
+     "colours": [
+      "green",
+      "red",
+      "blue",
+      "brown"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 9,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "Page number 52 in the top right corner",
+    "Second plant at the left is faint grey-green, partly ghosted"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

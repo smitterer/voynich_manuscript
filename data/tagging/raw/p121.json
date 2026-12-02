@@ -1,0 +1,36 @@
+{
+  "pdf_page": 121,
+  "image_notes": "Foldout opening spread, two panels side by side. Page number 67 top left. Red text in the right panel. Red-ink stroke marks along the outer ring of the right panel.",
+  "panels": [
+    {
+      "folio": "f67r1",
+      "section": "astronomical",
+      "illustration": {
+        "summary": "Circular diagram with a sun-like star with a face at the centre, ringed by alternating blue and red points and by many small stars in segments. Outer rings of text.",
+        "plant": null,
+        "astro": {"n_circles": 3, "zodiac_sign": "none", "centre_image": "sun-like star with a face", "n_human_figures": null, "n_stars": 40, "sun_or_moon_face": true},
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 8, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": ["Blue and red rays of the central star", "Page number 67 top left", "Text running in outer rings"],
+      "confidence": "medium"
+    },
+    {
+      "folio": "f67r2",
+      "section": "astronomical",
+      "illustration": {
+        "summary": "Circular diagram divided into sixteen-ish sectors, with a compass-rose figure at the centre, small circles with red and blue accents inside the sectors, and red-ink text in an outer ring.",
+        "plant": null,
+        "astro": {"n_circles": 3, "zodiac_sign": "none", "centre_image": "compass rose", "n_human_figures": null, "n_stars": 0, "sun_or_moon_face": false},
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 6, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": ["Red-ink text in outer ring", "Small circles with faces or accents in the sectors", "Two lines of text along the bottom edge"],
+      "confidence": "medium"
+    }
+  ]
+}

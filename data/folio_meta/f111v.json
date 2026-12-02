@@ -1,0 +1,29 @@
+{
+ "folio": "f111v",
+ "observations": [
+  {
+   "pdf_page": 196,
+   "folio": "f111v",
+   "section": "text_with_marginal_stars",
+   "illustration": {
+    "summary": "No drawing. Dense paragraph text in brown ink in one column, with red-brown star-shaped marks in a column along the left margin.",
+    "plant": null,
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "much",
+    "approx_lines": 40,
+    "paragraph_text_position": "full_page"
+   },
+   "labels": [],
+   "notable": [
+    "Red-brown star-shaped marks in the left margin",
+    "Small round blot in the left part of the text block"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

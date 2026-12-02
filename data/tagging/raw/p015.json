@@ -1,0 +1,21 @@
+{
+  "pdf_page": 15,
+  "image_notes": "Full-page scan with a translucent tape band on the right side; slight page curl at the right edge.",
+  "panels": [
+    {
+      "folio": "f7r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant seen from above as an eight-pointed star of pointed green petals with white inner petals and a red-tinged centre, on a stem with a split brown base.",
+        "plant": {"n_plants": 1, "root": "other", "leaf": "narrow_linear", "flower": "other", "colours": ["green", "white", "brown", "other"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 14, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": ["Eight-pointed radial arrangement of green and white petal-like shapes", "Base of the stem splits into two curved brown arms", "Page number 7 in the top right"],
+      "confidence": "medium"
+    }
+  ]
+}

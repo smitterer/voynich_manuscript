@@ -1,0 +1,21 @@
+{
+  "pdf_page": 120,
+  "image_notes": "Full page with text paragraphs at the top. Pale green wash behind the plant and a tape strip along the left edge.",
+  "panels": [
+    {
+      "folio": "f66v",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with a single upright green stem, rounded fan-like green leaves in clusters, two small blue flowers, and red branched roots at the base.",
+        "plant": {"n_plants": 1, "root": "branching_roots", "leaf": "round", "flower": "other", "colours": ["green", "red", "blue"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 9, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["Two small blue flowers beside the leaves", "Red branched roots", "Faint sketch lines at the bottom left"],
+      "confidence": "medium"
+    }
+  ]
+}

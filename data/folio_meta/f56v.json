@@ -1,0 +1,40 @@
+{
+ "folio": "f56v",
+ "observations": [
+  {
+   "pdf_page": 112,
+   "folio": "f56v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant: a central stem with large dark-green feathery pinnate leaves, serrated edges, and a red-brown curved base; a small blue-tipped pale structure with a curl sits at the top-right corner.",
+    "plant": {
+     "n_plants": 1,
+     "root": "other",
+     "leaf": "compound_pinnate",
+     "flower": "other",
+     "colours": [
+      "green",
+      "red",
+      "blue",
+      "other"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 12,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [],
+   "notable": [
+    "no page number visible",
+    "red-brown spot in the left margin"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

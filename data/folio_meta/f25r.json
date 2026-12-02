@@ -1,0 +1,39 @@
+{
+ "folio": "f25r",
+ "observations": [
+  {
+   "pdf_page": 49,
+   "folio": "f25r",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant with a central stem carrying green leaflets in opposite pairs with pointed tips, small reddish buds at the nodes, and a red-brown root cluster at the base.",
+    "plant": {
+     "n_plants": 1,
+     "root": "single_taproot",
+     "leaf": "compound_pinnate",
+     "flower": "none",
+     "colours": [
+      "green",
+      "red",
+      "brown"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "little",
+    "approx_lines": 7,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "Handwritten page number 25 at top right",
+    "Faint green wash shapes at the left of the page"
+   ],
+   "confidence": "high",
+   "repairs": []
+  }
+ ]
+}

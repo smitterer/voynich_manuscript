@@ -1,0 +1,21 @@
+{
+  "pdf_page": 33,
+  "image_notes": "Single page; grey tape strip on the right edge; faint pale ghost drawings at the left and top margin.",
+  "panels": [
+    {
+      "folio": "f17r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with three dark navy-blue flower heads with pale tips at the top of the stems. Long narrow green pinnate leaves line the middle stem. A pale root system with red markings at the base.",
+        "plant": {"n_plants": 1, "root": "branching_roots", "leaf": "narrow_linear", "flower": "multiple_blooms", "colours": ["green", "blue", "red", "beige", "white"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 14, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["Handwritten page number 17 at top right (non-Voynich numeral)", "Faint line of text in the top margin above the paragraph"],
+      "confidence": "medium"
+    }
+  ]
+}

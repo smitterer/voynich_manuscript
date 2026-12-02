@@ -1,0 +1,36 @@
+{
+  "pdf_page": 166,
+  "image_notes": "Spread of three panels: left jars with roots, centre plant with large blue flower heads, right a plant with teal round clusters. Only the two leftmost panels are described, since the job lists two ids. The right panel is extra and not described.",
+  "panels": [
+    {
+      "folio": "f90v2",
+      "section": "pharmaceutical",
+      "illustration": {
+        "summary": "Three jars in a column at the left with roots and green leaf fragments beside them. Text lines sit around the jars and roots.",
+        "plant": null,
+        "astro": null,
+        "balneo": null,
+        "pharma": {"n_containers": 3, "n_plant_fragments": 10}
+      },
+      "text_amount": {"level": "medium", "approx_lines": 14, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": ["Blue and green jars"],
+      "confidence": "medium"
+    },
+    {
+      "folio": "f90v1",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant: two large blue globular flower heads with white bases on long stalks, spiky green lobed leaves at the centre, and a tan branching root below.",
+        "plant": {"n_plants": 1, "root": "branching_roots", "leaf": "lobed", "flower": "multiple_blooms", "colours": ["blue", "green", "other"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 18, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": ["Two large blue flower heads with white bases"],
+      "confidence": "medium"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "pdf_page": 176,
+  "image_notes": "Single page with paragraph text in several blocks. Translucent grey scan strip at left. Right margin shows neighbouring-page text edges.",
+  "panels": [
+    {
+      "folio": "f99v",
+      "section": "pharmaceutical",
+      "illustration": {
+        "summary": "Four red jars with pale bands stand in a column at the left-centre. Beside them are rows of root-like and leaf-like plant parts in tan, red, brown and green, and at the lower right a green bowl-shaped object with a blue-grey root spread along the bottom.",
+        "plant": null,
+        "astro": null,
+        "balneo": null,
+        "pharma": {"n_containers": 4, "n_plant_fragments": 16}
+      },
+      "text_amount": {"level": "much", "approx_lines": 16, "paragraph_text_position": "around_drawing"},
+      "labels": [
+        {"x": 0.33, "y": 0.13, "near": "text on the top jar"},
+        {"x": 0.33, "y": 0.32, "near": "text on the second jar"},
+        {"x": 0.33, "y": 0.5, "near": "text on the third jar"},
+        {"x": 0.33, "y": 0.7, "near": "text on the bottom jar"}
+      ],
+      "notable": ["Four jars, each with writing on the body", "Blue-grey root structure at the bottom centre"],
+      "confidence": "medium"
+    }
+  ]
+}

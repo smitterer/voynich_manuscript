@@ -1,0 +1,54 @@
+{
+ "folio": "f88v",
+ "observations": [
+  {
+   "pdf_page": 162,
+   "folio": "f88v",
+   "section": "pharmaceutical",
+   "illustration": {
+    "summary": "Left sub-panel: a column of three banded jars on the left edge, and a row of plant parts including roots, leaves and a few stems, drawn in green, brown and red. Text lines run beneath the plant rows.",
+    "plant": null,
+    "astro": null,
+    "balneo": null,
+    "pharma": {
+     "n_containers": 3,
+     "n_plant_fragments": 10
+    }
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 12,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [
+    {
+     "x": 0.35,
+     "y": 0.11,
+     "near": "word above top-left jar"
+    },
+    {
+     "x": 0.79,
+     "y": 0.11,
+     "near": "word right of top plant"
+    },
+    {
+     "x": 0.38,
+     "y": 0.34,
+     "near": "word beside second jar"
+    },
+    {
+     "x": 0.67,
+     "y": 0.76,
+     "near": "word below bottom-middle plant"
+    }
+   ],
+   "notable": [
+    "Translucent strip along the left edge of the whole spread",
+    "Jars banded in red and white",
+    "Container and fragment counts are estimates"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

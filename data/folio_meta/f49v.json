@@ -1,0 +1,40 @@
+{
+ "folio": "f49v",
+ "observations": [
+  {
+   "pdf_page": 98,
+   "folio": "f49v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant with a round, multi-lobed green head around a white centre with blue marks, on a long pale green stem that runs down to a bulb-like root at the bottom right. A small blue flower sits in the top right corner.",
+    "plant": {
+     "n_plants": 1,
+     "root": "other",
+     "leaf": "round",
+     "flower": "other",
+     "colours": [
+      "green",
+      "white",
+      "blue",
+      "brown"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "much",
+    "approx_lines": 26,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [],
+   "notable": [
+    "Paragraph text runs in one long column on the left, with numerals 1 to 5 in the left margin",
+    "Root shape unclear, low confidence"
+   ],
+   "confidence": "low",
+   "repairs": []
+  }
+ ]
+}

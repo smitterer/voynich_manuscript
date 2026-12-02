@@ -31,8 +31,10 @@ MANUAL = {
     157: (["f86v5", "f86v3"], "medium", "text panel + corner-figure panel"),
     163: (["f89v2"], "medium", "label '89v (part)'"),
     164: (["f89v1", "f90r1", "f90r2"], "medium", "label '89v (part) and 90r'"),
-    165: (["f90r1", "f90r2"], "low", "label '90r': second shot, panel not resolved"),
-    166: (["f90v2", "f90v1"], "low", "label '90v (part)': only one canvas for both panels"),
+    165: (["f90r1", "f90r2"], "low", "label '90r': single page (folio no. 90) whose plant matches neither "
+          "panel of p164; panel unresolved, tagger output not merged"),
+    166: (["f90v2"], "medium", "label '90v (part)': single page; fern-like leaves (tagger, blind) match the "
+          "ZL comment on f90v2 'Leaves of Osmunda regalis'; f90v1 has no separate image"),
     171: (["f95v2"], "medium", "label '95v (part)'"),
     172: (["f95v1"], "medium", "label '95v'"),
     179: (["f101v"], "medium", "label '101v (part)'"),

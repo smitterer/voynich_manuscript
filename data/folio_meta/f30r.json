@@ -1,0 +1,39 @@
+{
+ "folio": "f30r",
+ "observations": [
+  {
+   "pdf_page": 59,
+   "folio": "f30r",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant with elongated green leaves in a basal rosette, a branching stalk with blue oval forms at the top right, and fine branching roots at the base.",
+    "plant": {
+     "n_plants": 1,
+     "root": "branching_roots",
+     "leaf": "narrow_linear",
+     "flower": "other",
+     "colours": [
+      "green",
+      "blue",
+      "brown"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 10,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [],
+   "notable": [
+    "page number 30 at top right",
+    "blue oval forms on branch tips"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

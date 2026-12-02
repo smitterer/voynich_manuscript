@@ -1,0 +1,39 @@
+{
+ "folio": "f95v1",
+ "observations": [
+  {
+   "pdf_page": 172,
+   "folio": "f95v1",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant with two or three arching stems ending in dark blue round flower heads with pale rims, pale and dark green lobed leaves along the stems, and a horizontal reddish-brown rhizome-like root spanning the base.",
+    "plant": {
+     "n_plants": 1,
+     "root": "rhizome_horizontal",
+     "leaf": "lobed",
+     "flower": "multiple_blooms",
+     "colours": [
+      "green",
+      "blue",
+      "brown"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 10,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "Dark blue flower heads with pale rims",
+    "Partial vertical handwriting in the left margin"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

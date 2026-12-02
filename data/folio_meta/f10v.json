@@ -1,0 +1,40 @@
+{
+ "folio": "f10v",
+ "observations": [
+  {
+   "pdf_page": 22,
+   "folio": "f10v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant with two arching stems, each ending in a dark blue bell-shaped flower; long wavy green leaves run up both stems, and the thick tan root spreads sideways at the base.",
+    "plant": {
+     "n_plants": 1,
+     "root": "rhizome_horizontal",
+     "leaf": "other",
+     "flower": "multiple_blooms",
+     "colours": [
+      "green",
+      "blue",
+      "brown"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 8,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "Two dark blue bell-shaped flowers on arching stems",
+    "Leaves are wavy and twisted",
+    "Faint grey-green ghost of a plant in the left margin"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

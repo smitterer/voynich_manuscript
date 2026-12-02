@@ -1,0 +1,82 @@
+# Phase 2 – Bilddaten (Haiku-Subagenten)
+
+Stand 2026-12-02. Detailtabellen: `results/phase2_tagging_eval.md`,
+`results/phase2_translit_spotcheck.md`.
+
+## Was gelaufen ist
+
+| Lauf | Agenten | Bilder / Zeilen | Tokens (Haiku, Summe) |
+|---|---:|---:|---:|
+| Folio-Tagger (Pilot + 20 Batches) | 21 | 204 Bilder | ≈ 2,1 Mio. |
+| b16-Wiederholung (siehe unten) | 1 | 10 Bilder | ≈ 0,1 Mio. |
+| Transliterations-Stichprobe | 3 | 15 Folios, 60 Zeilen, 120 Ausschnitte | ≈ 0,6 Mio. |
+
+Zum API-Preis von Haiku 5.5 ($0.10 / $0.50 pro Mio. Tokens) sind das zusammen deutlich unter 1 US-$,
+weil der Großteil aus dem Cache kommt. Die Schätzung vorab lag bei unter 2 US-$.
+
+Agenten-Definitionen: `.claude/agents/folio-tagger.md` und `translit-checker.md`, beide `model: haiku`.
+In dieser Sitzung liefen sie als Haiku-Agenten mit wörtlich derselben Anweisung, weil
+Agenten-Dateien erst beim Sitzungsstart geladen werden. Validiert wird gegen
+`data/folio_meta.schema.json` mit `src/validate_tagging.py`.
+
+## Ergebnis: `data/folio_meta/<folio>.json`
+
+226 Folio-Dateien und 228 Beobachtungen; f101v wurde zweimal fotografiert. Pro Panel enthalten:
+- Sektion
+- Illustration: Pflanze (Wurzel-, Blatt-, Blütentyp, Farben), Astro (Kreise, Zeichen, Figuren,
+  Sterne), Balneo (Figuren, Becken, Röhren), Pharma (Gefäße, Pflanzenteile)
+- Textmenge, Labelpositionen, Auffälligkeiten
+
+Fehlende Panels:
+- **f90v1:** hat kein eigenes Bild.
+- **f90r1/f90r2:** Die Beschreibung von p165 ist nicht übernommen. Die Seite trägt die Nummer
+  90, aber ihre Pflanze kommt in keinem Panel von p164 vor. Welches Panel sie zeigt, ist offen.
+
+## Wie zuverlässig ist der Tagger?
+
+| Prüfung | Ergebnis |
+|---|---|
+| Sektion (blind) gegen ZL `$I` | **93,9 %** (214/228). Hauptfehler: 8 von 17 Pharma-Panels als „herbal“, das sind die Pharma-Foldouts mit ganzen Pflanzen |
+| Tierkreiszeichen gegen ZL-Kommentar | 3/12 richtig, 7 „unclear“, 2 „none“ (Zwillinge und Jungfrau, Menschenfiguren statt Tier), **0 falsche Zeichen** |
+| Stichproben-Audit durch Opus, 16 Zufallsseiten, Bild gegen Beschreibung | 16/16 inhaltlich passend |
+| Gedruckte Folionummer im Bild gegen erwartetes Blatt | 96 Seiten mit notierter Nummer. Abweichungen nur auf Versos, wo keine Folionummer steht, und in b16 |
+| Labels | Nur 45 Panels mit ≥1 Label, insgesamt 163. Auf der Gesamtansicht übersieht Haiku die meisten Labels (Zodiak-Seite: 2 statt ~30) |
+
+**Zwischenfall b16:** Der erste b16-Agent hat ab p160 Beschreibungen um ein Bild verschoben
+abgelegt. Beispiel: „p163“ beschrieb das Dreifach-Foldout p164. Entdeckt wurde das durch den Abgleich
+mit den Seitenverhältnissen und der Folionummer. Der Lauf wurde verworfen (`data/tagging/raw_rejected/`)
+und mit strikt abwechselndem Lesen und Schreiben wiederholt. Der Audit zeigt bei den
+übrigen Batches keine Verschiebung.
+
+**Folgerung für Phase 4:** Für den Abgleich Label ↔ Illustration sind die **ZL-Locus-Typen**
+die belastbare Grundlage, nicht die Haiku-Labels. ZL ordnet jedes Label einem Bildelement zu.
+Labels nach Locus-Typ, in Loci:
+- Lz Zodiak-Element: 299
+- L0 ohne klaren Bezug: 297
+- Lf Pflanzenfragment, Pharma: 194
+- Ls Stern: 76
+- Ln Nymphe: 63
+- Lt Röhre/Becken: 47
+- Lc Gefäß: 40
+- La Astro-Element: 7
+- Lp Pflanze: 3
+- Lx Fremdschrift: 3
+
+Haiku-Felder wie Wurzel-, Blatt- und Blütentyp sind als grobe Bildmerkmale nutzbar. Ihre
+Zuverlässigkeit ist aber nur indirekt belegt, über Sektion und Audit, nicht feldweise.
+
+## Transliterations-Stichprobe: negatives Ergebnis
+
+Prüfung von 45 echten Zeilen und 15 Köderzeilen, bei denen ein Wort ersetzt war, gegen
+IIIF-Ausschnitte in voller Auflösung:
+
+| | n | Abweichung gemeldet | „passt“ | nicht beurteilbar |
+|---|---:|---:|---:|---:|
+| Köder | 15 | 0 | 2 | 13 |
+| echt | 45 | 0 | 2 | 43 |
+
+**Trefferquote 0 %.** Haiku kann Zeilen nicht verorten und Wortformen nicht vergleichen.
+Zwei Köder hat es sogar als „passt“ durchgewunken. Ohne Positivkontrolle hätte „keine
+Abweichung gefunden“ wie eine Bestätigung der Transliteration ausgesehen.
+Die Transliterationsunsicherheit ist deshalb weiter nur über die Konkordanz der sieben
+Fassungen aus Phase 1 belegt: Zeichenfehlerrate 1,5–3,8 %, je Zeichen ausgewiesen.

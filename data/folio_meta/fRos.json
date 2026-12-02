@@ -1,0 +1,59 @@
+{
+ "folio": "fRos",
+ "observations": [
+  {
+   "pdf_page": 158,
+   "folio": "fRos",
+   "section": "cosmological",
+   "illustration": {
+    "summary": "Several round diagrams arranged in rows. Each has concentric rings of small scale-like beads, and most centres have a blue and ochre radiating star or rosette. Narrow pipe-like channels link the circles. The right-hand circles carry dense dotted star fields. Words sit along the rims and in short isolated groups.",
+    "plant": null,
+    "astro": {
+     "n_circles": 9,
+     "zodiac_sign": "none",
+     "centre_image": "blue and ochre radiating star or rosette in the centre of most circles",
+     "n_human_figures": null,
+     "n_stars": null,
+     "sun_or_moon_face": false
+    },
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": null,
+    "paragraph_text_position": "in_rings"
+   },
+   "labels": [
+    {
+     "x": 0.09,
+     "y": 0.24,
+     "near": "vertical word column at left edge"
+    },
+    {
+     "x": 0.22,
+     "y": 0.35,
+     "near": "word between the two left-hand circles"
+    },
+    {
+     "x": 0.87,
+     "y": 0.4,
+     "near": "word beside right-hand pipe structure"
+    },
+    {
+     "x": 0.86,
+     "y": 0.82,
+     "near": "word below bottom-right circle"
+    }
+   ],
+   "notable": [
+    "Foldout with visible fold creases across the middle",
+    "Blue wash on the rosettes, ochre on some petals",
+    "Small ring-shaped mark with a symbol near the lower left corner",
+    "Circle count is approximate because of the fold lines"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

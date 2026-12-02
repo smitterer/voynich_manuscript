@@ -1,0 +1,21 @@
+{
+  "pdf_page": 110,
+  "image_notes": "Single page photo; tape strip and stacked page edges at the left. Only panel f55v described.",
+  "panels": [
+    {
+      "folio": "f55v",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant: a central reddish stem topped by a dense spike of blue and white dotted florets, surrounded by a large heart-shaped teal-green leaf cluster; tan branching roots at the base.",
+        "plant": {"n_plants": 1, "root": "branching_roots", "leaf": "broad_simple", "flower": "cone_or_spike", "colours": ["green", "blue", "white", "brown"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 22, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": ["dense blue-and-white dotted flower head"],
+      "confidence": "medium"
+    }
+  ]
+}

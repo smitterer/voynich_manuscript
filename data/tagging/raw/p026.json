@@ -1,0 +1,21 @@
+{
+  "pdf_page": 26,
+  "image_notes": "Single page; grey tape strip down the left side, bottom edge partly in shadow.",
+  "panels": [
+    {
+      "folio": "f13v",
+      "section": "herbal",
+      "illustration": {
+        "summary": "Two upright stems rising from one tan tuber with thin roots. The left stem ends in three blue-tipped bud or flower shapes above a green and olive layered head; the right stem carries a tall layered green and brown head with rounded leaves at the top.",
+        "plant": {"n_plants": 2, "root": "bulbous_tuber", "leaf": "round", "flower": "multiple_blooms", "colours": ["green", "brown", "blue", "yellow", "white"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 14, "paragraph_text_position": "top_and_bottom"},
+      "labels": [],
+      "notable": ["Text blocks above and below the plants in three separate paragraphs"],
+      "confidence": "medium"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+ "folio": "f73v",
+ "observations": [
+  {
+   "pdf_page": 134,
+   "folio": "f73v",
+   "section": "zodiac",
+   "illustration": {
+    "summary": "Circle with a central archer in a blue tunic and hat holding a bow, with a word beside him; rings of figures in tubs or nude with stars and ring text.",
+    "plant": null,
+    "astro": {
+     "n_circles": 3,
+     "zodiac_sign": "sagittarius",
+     "centre_image": "archer in blue tunic with a bow",
+     "n_human_figures": 18,
+     "n_stars": 8,
+     "sun_or_moon_face": false
+    },
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "little",
+    "approx_lines": 0,
+    "paragraph_text_position": "in_rings"
+   },
+   "labels": [
+    {
+     "x": 0.6,
+     "y": 0.45,
+     "near": "word below the archer"
+    }
+   ],
+   "notable": [
+    "blue tunic and hat on the archer",
+    "green stain at lower left of the circle"
+   ],
+   "confidence": "high",
+   "repairs": []
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "pdf_page": 28,
+  "image_notes": "Single page; grey tape strip down the left edge; faint ink bleed-through visible at left.",
+  "panels": [
+    {
+      "folio": "f14v",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with two large dark-green, spiky fan-shaped leaves on either side of a central stem. Small pale clusters with blue dots sit on curled stalks. The base is a reddish-brown root with knobby branching ends.",
+        "plant": {"n_plants": 1, "root": "branching_roots", "leaf": "needle_or_spiky", "flower": "multiple_blooms", "colours": ["green", "red", "brown", "white", "blue"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "little", "approx_lines": 10, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["Ghost image of another plant visible at left (bleed-through)"],
+      "confidence": "medium"
+    }
+  ]
+}

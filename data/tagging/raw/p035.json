@@ -1,0 +1,21 @@
+{
+  "pdf_page": 35,
+  "image_notes": "Full-page scan of one manuscript page; faded printed folio number at upper right; transparent tape strip along the right edge of the scan.",
+  "panels": [
+    {
+      "folio": "f18r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One upright plant with a single flower head at the top of the stem: blue petals around a red centre, with small buds with red tips beside the stem. Broad green oval leaves alternate along the stem; a fibrous branching root with pale tan roots at the base.",
+        "plant": {"n_plants": 1, "root": "branching_roots", "leaf": "broad_simple", "flower": "single_bloom", "colours": ["green", "blue", "red", "brown", "white"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 12, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["Short text fragments also stand to the right of the flower head", "Faint grey-blue wash shapes in the background"],
+      "confidence": "medium"
+    }
+  ]
+}

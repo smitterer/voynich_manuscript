@@ -1,0 +1,21 @@
+{
+  "pdf_page": 66,
+  "image_notes": "Gutter at right edge; grey tape strip at left; faint blue-grey wash shapes at left and lower left (bleed-through).",
+  "panels": [
+    {
+      "folio": "f33v",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with two elongated oval cream-and-blue scalloped pods at the top, six spiky star-shaped green leaf clusters on the stems, and three round brown tuber-like bodies with radiating pins at the base, joined by thin roots.",
+        "plant": {"n_plants": 1, "root": "bulbous_tuber", "leaf": "needle_or_spiky", "flower": "other", "colours": ["green", "blue", "yellow", "brown"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 15, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": ["Three round brown bodies with radiating pins at the bottom of the page", "Text in several columns and blocks around the upper pods"],
+      "confidence": "medium"
+    }
+  ]
+}

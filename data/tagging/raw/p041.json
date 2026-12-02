@@ -1,0 +1,21 @@
+{
+  "pdf_page": 41,
+  "image_notes": "Full-page scan of one manuscript page; printed folio number at upper right; transparent tape strip along the right edge; faint grey-blue wash shapes in the background.",
+  "panels": [
+    {
+      "folio": "f21r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One bushy plant fanning out from a short base: many thin branches carrying small rounded green leaves and tan spike-like clusters. The root base at the bottom is faint and pale.",
+        "plant": {"n_plants": 1, "root": "other", "leaf": "round", "flower": "cone_or_spike", "colours": ["green", "brown", "white"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 12, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["Crescent-shaped blue-grey wash marks at left", "Plant branches radiate outward like a sprig"],
+      "confidence": "medium"
+    }
+  ]
+}

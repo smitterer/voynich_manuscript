@@ -1,0 +1,21 @@
+{
+  "pdf_page": 61,
+  "image_notes": "Single page; page number 31 at top right; paragraph text across the top; translucent tape strip on the left.",
+  "panels": [
+    {
+      "folio": "f31r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with broad green toothed leaves on a branching stem, clusters of pale white composite flower heads at the top, and a thick red-brown horizontal rhizome with many fine roots at the base.",
+        "plant": {"n_plants": 1, "root": "rhizome_horizontal", "leaf": "broad_simple", "flower": "cluster_umbel", "colours": ["green", "red", "white", "brown"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 12, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["page number 31 at top right", "red-brown rhizome"],
+      "confidence": "high"
+    }
+  ]
+}

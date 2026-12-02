@@ -1,0 +1,21 @@
+{
+  "pdf_page": 80,
+  "image_notes": "Full page. Masking-tape strip along the left edge; binding visible at the right edge; no neighbouring panel visible.",
+  "panels": [
+    {
+      "folio": "f40v",
+      "section": "herbal",
+      "illustration": {
+        "summary": "A plant with a tall stem supporting a red-brown cone-shaped flower head with white streaks, topped by a ring of blue, green and white elements; broad lobed green leaves on both sides and reddish bulb-like roots at the base.",
+        "plant": {"n_plants": 1, "root": "bulbous_tuber", "leaf": "mixed", "flower": "cone_or_spike", "colours": ["green", "blue", "red", "brown", "white"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 21, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": ["Text in two columns above and beside the flower head", "Small numeral at bottom right, not clearly legible", "Red cone with white streaks"],
+      "confidence": "high"
+    }
+  ]
+}

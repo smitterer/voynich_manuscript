@@ -1,0 +1,56 @@
+{
+  "pdf_page": 123,
+  "image_notes": "Foldout with three panels side by side. Panels are separated by fold lines. Page number 6 at top of the right panel.",
+  "panels": [
+    {
+      "folio": "f68r1",
+      "section": "astronomical",
+      "illustration": {
+        "summary": "Scattered small stars with labels, a sun-like face in a circle at the top, and a moon-like face in a circle at the bottom.",
+        "plant": null,
+        "astro": {"n_circles": 2, "zodiac_sign": "none", "centre_image": "moon-like face at bottom", "n_human_figures": null, "n_stars": 30, "sun_or_moon_face": true},
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "little", "approx_lines": 3, "paragraph_text_position": "top"},
+      "labels": [
+        {"x": 0.25, "y": 0.52, "near": "star in the middle of the panel"},
+        {"x": 0.47, "y": 0.68, "near": "star beside the lower face"}
+      ],
+      "notable": ["Two face drawings in circles", "Star labels in rows", "Page number not visible"],
+      "confidence": "medium"
+    },
+    {
+      "folio": "f68r2",
+      "section": "astronomical",
+      "illustration": {
+        "summary": "Scattered star field with labels, a moon-like face at the top and another face in a circle at the bottom.",
+        "plant": null,
+        "astro": {"n_circles": 2, "zodiac_sign": "none", "centre_image": "moon-like face at top", "n_human_figures": null, "n_stars": 50, "sun_or_moon_face": true},
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "little", "approx_lines": 4, "paragraph_text_position": "top"},
+      "labels": [
+        {"x": 0.5, "y": 0.4, "near": "larger star in the centre of the field"}
+      ],
+      "notable": ["Stars in a loose field, each with a label", "Lower circle with a face and blue accents"],
+      "confidence": "medium"
+    },
+    {
+      "folio": "f68r3",
+      "section": "astronomical",
+      "illustration": {
+        "summary": "Large circle with a sun face at its centre and rays, and about fifty small stars in sectors. Text runs in a ring around the outside of the circle.",
+        "plant": null,
+        "astro": {"n_circles": 2, "zodiac_sign": "none", "centre_image": "sun face", "n_human_figures": null, "n_stars": 50, "sun_or_moon_face": true},
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "labels_only", "approx_lines": null, "paragraph_text_position": "in_rings"},
+      "labels": [],
+      "notable": ["Sectors divide the circle", "Ring text outside the circle", "Sun face in centre"],
+      "confidence": "medium"
+    }
+  ]
+}

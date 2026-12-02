@@ -1394,6 +1394,7 @@ dependencies = [
     { name = "regex" },
     { name = "scikit-learn" },
     { name = "scipy" },
+    { name = "tabulate" },
 ]
 
 [package.metadata]
@@ -1408,4 +1409,5 @@ requires-dist = [
     { name = "regex", specifier = ">=2026.11.30" },
     { name = "scikit-learn", specifier = ">=1.9.1" },
     { name = "scipy", specifier = ">=1.18.1" },
+    { name = "tabulate", specifier = ">=0.10.0" },
 ]

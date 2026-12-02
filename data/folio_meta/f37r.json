@@ -1,0 +1,39 @@
+{
+ "folio": "f37r",
+ "observations": [
+  {
+   "pdf_page": 73,
+   "folio": "f37r",
+   "section": "herbal",
+   "illustration": {
+    "summary": "A plant with pale elongated pointed green leaves on a central stem, and many small rounded red-dotted clusters of flowers or buds at the top; pale fibrous roots spread at the bottom.",
+    "plant": {
+     "n_plants": 1,
+     "root": "branching_roots",
+     "leaf": "broad_simple",
+     "flower": "cluster_umbel",
+     "colours": [
+      "green",
+      "red"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 14,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "Page number 37 written at top right, with a handwritten 39 beside it",
+    "Text in two blocks above and beside the upper plant",
+    "Red-dotted clusters are the most distinctive element"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

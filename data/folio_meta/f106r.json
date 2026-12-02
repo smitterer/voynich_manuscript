@@ -1,0 +1,29 @@
+{
+ "folio": "f106r",
+ "observations": [
+  {
+   "pdf_page": 189,
+   "folio": "f106r",
+   "section": "text_with_marginal_stars",
+   "illustration": {
+    "summary": "No drawing. Dense paragraph text in brown ink in one column, with red-brown star-shaped marks in a column along the left margin.",
+    "plant": null,
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "much",
+    "approx_lines": 32,
+    "paragraph_text_position": "full_page"
+   },
+   "labels": [],
+   "notable": [
+    "Red-brown star-shaped marks in the left margin",
+    "Page number 106 in the top right corner"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

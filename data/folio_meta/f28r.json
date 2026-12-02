@@ -1,0 +1,40 @@
+{
+ "folio": "f28r",
+ "observations": [
+  {
+   "pdf_page": 55,
+   "folio": "f28r",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant with large rounded lobed teal leaves on a central stalk, a white cylindrical spike with a red tip at the top, and a red claw-like root at the base. A faded second plant sits at the left.",
+    "plant": {
+     "n_plants": 1,
+     "root": "other",
+     "leaf": "lobed",
+     "flower": "cone_or_spike",
+     "colours": [
+      "green",
+      "red",
+      "white"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 15,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "page number 28 top right",
+    "faded second plant at left",
+    "red claw-like root"
+   ],
+   "confidence": "high",
+   "repairs": []
+  }
+ ]
+}

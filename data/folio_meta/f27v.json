@@ -1,0 +1,40 @@
+{
+ "folio": "f27v",
+ "observations": [
+  {
+   "pdf_page": 54,
+   "folio": "f27v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant with a lobed brown bulbous root at the base, a central stem with pinnate green leaves, and several starburst flowers with red centres on thin stalks. Small blue leaf accents near the top.",
+    "plant": {
+     "n_plants": 1,
+     "root": "bulbous_tuber",
+     "leaf": "compound_pinnate",
+     "flower": "multiple_blooms",
+     "colours": [
+      "green",
+      "brown",
+      "red",
+      "blue"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 7,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "blue accent leaves near top",
+    "translucent tape strip on left edge"
+   ],
+   "confidence": "high",
+   "repairs": []
+  }
+ ]
+}

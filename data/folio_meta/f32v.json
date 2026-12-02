@@ -1,0 +1,40 @@
+{
+ "folio": "f32v",
+ "observations": [
+  {
+   "pdf_page": 64,
+   "folio": "f32v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One tall plant with three dark-blue bell-shaped flowers on upper stems, a small cluster of pale buds, star-shaped green leaves along the stem, and a thick brown-beige root with fine rootlets.",
+    "plant": {
+     "n_plants": 1,
+     "root": "single_taproot",
+     "leaf": "other",
+     "flower": "multiple_blooms",
+     "colours": [
+      "green",
+      "blue",
+      "brown",
+      "white"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "much",
+    "approx_lines": 10,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [],
+   "notable": [
+    "Handwritten page number at bottom right appears to read 29, which does not match the folio id given",
+    "Two text blocks sit above and beside the flowers and stem"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

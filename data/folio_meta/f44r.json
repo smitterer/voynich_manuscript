@@ -1,0 +1,41 @@
+{
+ "folio": "f44r",
+ "observations": [
+  {
+   "pdf_page": 87,
+   "folio": "f44r",
+   "section": "herbal",
+   "illustration": {
+    "summary": "Single plant with a cream-white bloom at the top, a fan of long blue-and-green leaves, and a pale red-brown spiky root running diagonally to the lower left. Paragraph text top-left and mid-left.",
+    "plant": {
+     "n_plants": 1,
+     "root": "branching_roots",
+     "leaf": "narrow_linear",
+     "flower": "single_bloom",
+     "colours": [
+      "blue",
+      "green",
+      "white",
+      "red"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 10,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [],
+   "notable": [
+    "page number 44 at top right",
+    "root has many spiky side appendages",
+    "faint blue-grey wash in the background at left"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

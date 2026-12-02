@@ -1,0 +1,59 @@
+{
+ "folio": "f89r2",
+ "observations": [
+  {
+   "pdf_page": 162,
+   "folio": "f89r2",
+   "section": "pharmaceutical",
+   "illustration": {
+    "summary": "Right sub-panel: four jars in two columns, with a mix of leafy and root-like plant parts in green, ochre and brown. Text lines run in bands between the drawing rows.",
+    "plant": null,
+    "astro": null,
+    "balneo": null,
+    "pharma": {
+     "n_containers": 4,
+     "n_plant_fragments": 16
+    }
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 12,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [
+    {
+     "x": 0.15,
+     "y": 0.12,
+     "near": "word above left jar"
+    },
+    {
+     "x": 0.48,
+     "y": 0.12,
+     "near": "word above right plant"
+    },
+    {
+     "x": 0.78,
+     "y": 0.29,
+     "near": "word beside right plant"
+    },
+    {
+     "x": 0.18,
+     "y": 0.39,
+     "near": "word below first jar"
+    },
+    {
+     "x": 0.15,
+     "y": 0.92,
+     "near": "word below bottom-left plant"
+    }
+   ],
+   "notable": [
+    "Right sub-panel has several plants drawn with larger, ochre-coloured roots",
+    "Jars with red and green banding",
+    "Container and fragment counts are estimates"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

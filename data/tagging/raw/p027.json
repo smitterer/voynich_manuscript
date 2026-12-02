@@ -1,0 +1,21 @@
+{
+  "pdf_page": 27,
+  "image_notes": "Single page; faint ink bleed-through of other drawings visible on the left half and at the right edge.",
+  "panels": [
+    {
+      "folio": "f14r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with many long narrow green leaves fanned out from a red-tinted stem. A single dark blue bud with a red flower on top. Its base is a pale tube-like stalk with a loop of beige and white segments below.",
+        "plant": {"n_plants": 1, "root": "other", "leaf": "narrow_linear", "flower": "single_bloom", "colours": ["green", "red", "blue", "beige", "white"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 14, "paragraph_text_position": "top_and_bottom"},
+      "labels": [],
+      "notable": ["Handwritten page numbers 14 and 16 in the top right (non-Voynich numerals)", "Ghost image of a different plant visible on the left side (bleed-through)", "Segmented beige loop at the base has no obvious root form"],
+      "confidence": "medium"
+    }
+  ]
+}

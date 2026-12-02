@@ -1,0 +1,27 @@
+{
+  "pdf_page": 160,
+  "image_notes": "Single page with a translucent grey strip (scan or paper artefact) running down the left side, partly covering the margin. Vertical text strip at the far left edge belongs to the gutter or neighbouring page and is ignored. Greenish wash behind the left plant.",
+  "panels": [
+    {
+      "folio": "f87v",
+      "section": "herbal",
+      "illustration": {
+        "summary": "Two whole plants. The left plant has broad paddle-shaped leaves on a thin stem with a small round flower head at the top and a brown root. The right plant has deeply lobed, fern-like pinnate leaves, several tall stems with clusters of red-tipped flower heads, and a brown root with several branches.",
+        "plant": {
+          "n_plants": 2,
+          "root": "branching_roots",
+          "leaf": "mixed",
+          "flower": "cluster_umbel",
+          "colours": ["green", "brown", "red"]
+        },
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 18, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": ["two plants of different leaf form on one page", "red-tipped flower clusters", "translucent grey strip across the left margin", "greenish wash behind the left plant"],
+      "confidence": "high"
+    }
+  ]
+}

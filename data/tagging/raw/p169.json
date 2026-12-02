@@ -1,0 +1,21 @@
+{
+  "pdf_page": 169,
+  "image_notes": "Single page with printed page number at top right. Left edge shows a blue-berried sprig from the neighbouring page. Page is otherwise clean.",
+  "panels": [
+    {
+      "folio": "f94r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with several upright stems carrying large lobed, serrated paddle-shaped green leaves, a cluster of dark blue round fruits with white rims at the top, and branching brown roots at the base.",
+        "plant": {"n_plants": 1, "root": "branching_roots", "leaf": "lobed", "flower": "berries_or_fruit", "colours": ["green", "blue", "brown"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 9, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["Printed page number 94 at top right", "Left-edge sprig with blue fruits and red dots belongs to the neighbouring page"],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+ "folio": "f10r",
+ "observations": [
+  {
+   "pdf_page": 21,
+   "folio": "f10r",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant with broad, serrated leaves banded in green and olive-yellow, a thin pale stem, two red bulb-like fruits at the base and a blue spiky flower head at the upper right.",
+    "plant": {
+     "n_plants": 1,
+     "root": "single_taproot",
+     "leaf": "broad_simple",
+     "flower": "other",
+     "colours": [
+      "green",
+      "yellow",
+      "brown",
+      "blue",
+      "other"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 13,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "Two red bulb-like fruits at ground level",
+    "Blue spiky flower head at the upper right",
+    "Leaves banded in green and olive-yellow",
+    "Page number 10 and folio mark 6 in the top right"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

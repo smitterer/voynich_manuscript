@@ -1,0 +1,21 @@
+{
+  "pdf_page": 20,
+  "image_notes": "Full-page scan with a translucent tape band on the left edge; faint grey-green ghost of a plant on the left.",
+  "panels": [
+    {
+      "folio": "f9v",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with feathery, deeply cut green leaves on a thin stem, a single taproot, and several five-petalled blue flowers with pale yellowish petals at the top.",
+        "plant": {"n_plants": 1, "root": "single_taproot", "leaf": "compound_pinnate", "flower": "multiple_blooms", "colours": ["green", "blue", "yellow", "brown"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 12, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["Five-petalled blue flowers with pale yellow petals at the base", "Faint grey-green ghost of another plant on the left"],
+      "confidence": "medium"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+ "folio": "f2v",
+ "observations": [
+  {
+   "pdf_page": 6,
+   "folio": "f2v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One large, nearly round green leaf with a notch at its base fills the centre of the page on a thin stalk. A small flower bud with green sepals sits at the top, and the stalk ends in a scalloped ground band at the bottom.",
+    "plant": {
+     "n_plants": 1,
+     "root": "other",
+     "leaf": "round",
+     "flower": "single_bloom",
+     "colours": [
+      "green",
+      "white"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 10,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [],
+   "notable": [
+    "single broad leaf dominates the panel",
+    "scalloped band along the bottom edge reads as ground or root mass",
+    "faint green wash shapes around the leaf"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

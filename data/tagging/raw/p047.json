@@ -1,0 +1,21 @@
+{
+  "pdf_page": 47,
+  "image_notes": "Full manuscript page photo with a tape strip along the right edge; page is evenly lit, no panel boundaries.",
+  "panels": [
+    {
+      "folio": "f24r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with two tall pale-green stems rising from a shared base, each stem carrying a white daisy-like flower head with a yellow centre, plus many small lobed green leaves and pale fibrous roots at the bottom.",
+        "plant": {"n_plants": 1, "root": "branching_roots", "leaf": "lobed", "flower": "multiple_blooms", "colours": ["green", "white", "brown", "yellow"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 22, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": ["Handwritten page number 24 at top right", "Faint green wash shapes at the lower left of the page"],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "pdf_page": 156,
+  "image_notes": "Two-page spread plus right text page. Three panels shown, matching the three ids given. No legible printed page numbers. Edges show dark background only.",
+  "panels": [
+    {
+      "folio": "f85r2",
+      "section": "cosmological",
+      "illustration": {
+        "summary": "Circular diagram: blue central disc with spiral pattern, four radial rays, small figures at four points around the disc, and text rings around the outside.",
+        "plant": null,
+        "astro": {"n_circles": 3, "zodiac_sign": "none", "centre_image": "blue disc with spiral pattern", "n_human_figures": 4, "n_stars": null, "sun_or_moon_face": false},
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": null, "paragraph_text_position": "in_rings"},
+      "labels": [],
+      "notable": ["Blue wash in the centre disc", "Text runs in curved rows around the diagram"],
+      "confidence": "medium"
+    },
+    {
+      "folio": "f86v4",
+      "section": "cosmological",
+      "illustration": {
+        "summary": "Concentric rosette of scalloped rings with blue dots in the outer ring and a crescent moon shape at the centre, surrounded by curved text rings.",
+        "plant": null,
+        "astro": {"n_circles": 6, "zodiac_sign": "none", "centre_image": "crescent moon", "n_human_figures": null, "n_stars": null, "sun_or_moon_face": false},
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": null, "paragraph_text_position": "in_rings"},
+      "labels": [],
+      "notable": ["Crescent in the centre", "Blue dots in the outer ring"],
+      "confidence": "medium"
+    },
+    {
+      "folio": "f86v6",
+      "section": "text_only",
+      "illustration": {
+        "summary": "No drawing on this panel. Dense paragraph text in lines across the full page.",
+        "plant": null,
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 38, "paragraph_text_position": "full_page"},
+      "labels": [],
+      "notable": [],
+      "confidence": "high"
+    }
+  ]
+}

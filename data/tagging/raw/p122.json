@@ -1,0 +1,39 @@
+{
+  "pdf_page": 122,
+  "image_notes": "Foldout opening spread, two panels side by side. Page number 67 at top left of the left panel. Left panel shows a cross-shaped diagram with small figures; right panel shows a sun with rays and a ring of stars.",
+  "panels": [
+    {
+      "folio": "f67v2",
+      "section": "cosmological",
+      "illustration": {
+        "summary": "Cross-shaped diagram with a central rosette and four arms, with small human figures and small blue accents at the ends of the arms. Small figures in the outer corners and a half-circle with red and green fills at the bottom left.",
+        "plant": null,
+        "astro": {"n_circles": 1, "zodiac_sign": "none", "centre_image": "rosette in a cross", "n_human_figures": 6, "n_stars": 0, "sun_or_moon_face": false},
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "labels_only", "approx_lines": null, "paragraph_text_position": "around_drawing"},
+      "labels": [
+        {"x": 0.45, "y": 0.45, "near": "centre rosette"},
+        {"x": 0.52, "y": 0.9, "near": "short text under the bottom figure"}
+      ],
+      "notable": ["Blue accents at the arm ends", "Half-circle with red and green fill at the bottom left", "Faint lines of text around the outer edge"],
+      "confidence": "low"
+    },
+    {
+      "folio": "f67v1",
+      "section": "astronomical",
+      "illustration": {
+        "summary": "Large circle with a sun face at the centre, radiating rays, and a ring of small stars in segments. Text along the outer ring and among the rays.",
+        "plant": null,
+        "astro": {"n_circles": 2, "zodiac_sign": "none", "centre_image": "sun face with rays", "n_human_figures": null, "n_stars": 40, "sun_or_moon_face": true},
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "labels_only", "approx_lines": null, "paragraph_text_position": "in_rings"},
+      "labels": [],
+      "notable": ["Text labels along the rays", "Outer ring of text", "Blue accent on the sun face"],
+      "confidence": "medium"
+    }
+  ]
+}

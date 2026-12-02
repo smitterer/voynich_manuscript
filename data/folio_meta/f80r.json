@@ -1,0 +1,72 @@
+{
+ "folio": "f80r",
+ "observations": [
+  {
+   "pdf_page": 145,
+   "folio": "f80r",
+   "section": "balneological",
+   "illustration": {
+    "summary": "A top row of about eight standing and seated nude women, one in a tub, with short words above them. A blue pool in the middle holds two figures beside a spout. A figure stands beside a tall cup-shaped basin at lower right, and another sits at lower left.",
+    "plant": null,
+    "astro": null,
+    "balneo": {
+     "n_human_figures": 14,
+     "n_pools": 2,
+     "tubes_or_pipes": true,
+     "water_colour": "blue"
+    },
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "much",
+    "approx_lines": 38,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [
+    {
+     "x": 0.14,
+     "y": 0.04,
+     "near": "word above first standing woman, top row"
+    },
+    {
+     "x": 0.21,
+     "y": 0.04,
+     "near": "word above second standing woman, top row"
+    },
+    {
+     "x": 0.3,
+     "y": 0.04,
+     "near": "word above third standing woman, top row"
+    },
+    {
+     "x": 0.4,
+     "y": 0.04,
+     "near": "word above fourth standing woman, top row"
+    },
+    {
+     "x": 0.45,
+     "y": 0.04,
+     "near": "word above woman in tub, top row"
+    },
+    {
+     "x": 0.62,
+     "y": 0.04,
+     "near": "word above woman at right of top row"
+    },
+    {
+     "x": 0.68,
+     "y": 0.05,
+     "near": "word at right end of top row"
+    }
+   ],
+   "notable": [
+    "Page number 80 written in the top right corner",
+    "Words written above each figure in the top row",
+    "Blue water in the middle pool and a blue stream from the right",
+    "Figure count is approximate"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

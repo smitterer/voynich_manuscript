@@ -1,0 +1,37 @@
+{
+  "pdf_page": 140,
+  "image_notes": "Foldout-style page with a translucent paper strip over the left third. Neighbouring leaves are visible at the left edge. Only one folio is listed for this image, so the description covers the whole visible drawing.",
+  "panels": [
+    {
+      "folio": "f77v",
+      "section": "balneological",
+      "illustration": {
+        "summary": "Several nude female figures in tubs, pools and pipe-like channels. Three women stand at the top, including one with a balance-like scale above. Further figures appear mid-left and lower-left, and at right with tubes. Water is shown in blue and green, and a paragraph block of text runs down the page between the figures.",
+        "plant": null,
+        "astro": null,
+        "balneo": {
+          "n_human_figures": 7,
+          "n_pools": 6,
+          "tubes_or_pipes": true,
+          "water_colour": "blue"
+        },
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 25, "paragraph_text_position": "around_drawing"},
+      "labels": [
+        {"x": 0.40, "y": 0.05, "near": "header words above the scales at top"},
+        {"x": 0.43, "y": 0.12, "near": "word beside left scale pan"},
+        {"x": 0.73, "y": 0.10, "near": "word beside right scale"},
+        {"x": 0.31, "y": 0.46, "near": "word beside mid-left pool"},
+        {"x": 0.97, "y": 0.37, "near": "word beside right-hand tubes"}
+      ],
+      "notable": [
+        "Translucent grey strip over the left third, likely a paper overlay or scan artefact",
+        "Blue water in the top and lower pools, green water in the lower-right pool",
+        "Paragraph text in three blocks of differing length, the top block set under the scale drawing",
+        "Figure and pool counts are estimates"
+      ],
+      "confidence": "medium"
+    }
+  ]
+}

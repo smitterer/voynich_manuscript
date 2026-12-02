@@ -1,0 +1,41 @@
+{
+ "folio": "f45r",
+ "observations": [
+  {
+   "pdf_page": 89,
+   "folio": "f45r",
+   "section": "herbal",
+   "illustration": {
+    "summary": "Single plant with several stems carrying green and olive leaves and blue cluster tips, rising from a thick reddish-brown tuber-like base with long fine root tails. Paragraph text at the top.",
+    "plant": {
+     "n_plants": 1,
+     "root": "bulbous_tuber",
+     "leaf": "mixed",
+     "flower": "cluster_umbel",
+     "colours": [
+      "green",
+      "yellow",
+      "blue",
+      "brown"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 10,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "page number 45 at top right",
+    "red and blue ornaments in the right margin",
+    "faint blue-grey smudges on the left side of the page"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

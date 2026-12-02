@@ -1,0 +1,41 @@
+{
+ "folio": "f38v",
+ "observations": [
+  {
+   "pdf_page": 76,
+   "folio": "f38v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One tall plant with many broad, angular leaves on a central stem, some green and some olive-brown, a dark-blue star-shaped bloom at the top, and a brown root mass at the base; a grey-blue wash lies behind the leaves.",
+    "plant": {
+     "n_plants": 1,
+     "root": "branching_roots",
+     "leaf": "broad_simple",
+     "flower": "single_bloom",
+     "colours": [
+      "green",
+      "blue",
+      "brown",
+      "red"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 16,
+    "paragraph_text_position": "bottom"
+   },
+   "labels": [],
+   "notable": [
+    "Some leaves are olive-brown rather than green",
+    "Dark damage mark in the lower centre of the leaf mass",
+    "Two paragraph blocks below the plant, one on each side of the stem"
+   ],
+   "confidence": "high",
+   "repairs": []
+  }
+ ]
+}

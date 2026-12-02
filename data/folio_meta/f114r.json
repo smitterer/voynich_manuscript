@@ -1,0 +1,30 @@
+{
+ "folio": "f114r",
+ "observations": [
+  {
+   "pdf_page": 201,
+   "folio": "f114r",
+   "section": "text_with_marginal_stars",
+   "illustration": {
+    "summary": "No drawings. Dense paragraph text in Voynich-style script over the whole leaf, with small star/flower marks in the left margin.",
+    "plant": null,
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "much",
+    "approx_lines": 40,
+    "paragraph_text_position": "full_page"
+   },
+   "labels": [],
+   "notable": [
+    "Small star or flower marks in the left margin, roughly one per paragraph block",
+    "Folio number 114 in the top right corner",
+    "Lower right corner of the text block is open, the leaf is creased there"
+   ],
+   "confidence": "high",
+   "repairs": []
+  }
+ ]
+}

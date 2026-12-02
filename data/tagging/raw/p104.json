@@ -1,0 +1,21 @@
+{
+  "pdf_page": 104,
+  "image_notes": "Single page photo with a tape strip on the left side and pale stacked page edges at the left margin. Only panel f52v described.",
+  "panels": [
+    {
+      "folio": "f52v",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant: a tall central stem carries about eight round, spiky green forms (bracts or buds) and ends at the base in a tan bulbous root with fibrous branches.",
+        "plant": {"n_plants": 1, "root": "bulbous_tuber", "leaf": "round", "flower": "other", "colours": ["green", "other"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 12, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["faint pale blue-grey shape of a second plant in the lower left"],
+      "confidence": "high"
+    }
+  ]
+}

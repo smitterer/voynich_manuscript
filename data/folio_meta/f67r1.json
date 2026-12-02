@@ -1,0 +1,37 @@
+{
+ "folio": "f67r1",
+ "observations": [
+  {
+   "pdf_page": 121,
+   "folio": "f67r1",
+   "section": "astronomical",
+   "illustration": {
+    "summary": "Circular diagram with a sun-like star with a face at the centre, ringed by alternating blue and red points and by many small stars in segments. Outer rings of text.",
+    "plant": null,
+    "astro": {
+     "n_circles": 3,
+     "zodiac_sign": "none",
+     "centre_image": "sun-like star with a face",
+     "n_human_figures": null,
+     "n_stars": 40,
+     "sun_or_moon_face": true
+    },
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 8,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [],
+   "notable": [
+    "Blue and red rays of the central star",
+    "Page number 67 top left",
+    "Text running in outer rings"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

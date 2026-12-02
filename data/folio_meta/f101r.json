@@ -1,0 +1,56 @@
+{
+ "folio": "f101r",
+ "observations": [
+  {
+   "pdf_page": 178,
+   "folio": "f101r",
+   "section": "herbal",
+   "illustration": {
+    "summary": "About 11 whole plants on the centre page: tall green plants at top and bottom, brown-rooted plants in the middle band. Column of jars (red, blue, white) along the left edge of the page. Two blocks of paragraph text separated by plants.",
+    "plant": {
+     "n_plants": 11,
+     "root": "branching_roots",
+     "leaf": "mixed",
+     "flower": "other",
+     "colours": [
+      "green",
+      "blue",
+      "brown",
+      "red"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "much",
+    "approx_lines": 12,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [
+    {
+     "x": 0.48,
+     "y": 0.12,
+     "near": "label above tall plant at top"
+    },
+    {
+     "x": 0.68,
+     "y": 0.06,
+     "near": "label above plant at top centre"
+    },
+    {
+     "x": 0.9,
+     "y": 0.1,
+     "near": "label above plant at top right"
+    }
+   ],
+   "notable": [
+    "Column of jars along left edge of the page",
+    "Blue and yellow-green star-like flowers at top right"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

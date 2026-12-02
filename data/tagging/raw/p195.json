@@ -1,0 +1,25 @@
+{
+  "pdf_page": 195,
+  "image_notes": "Single page; neighbouring page edges visible at the left. Page number 111 in the top right corner.",
+  "panels": [
+    {
+      "folio": "f111r",
+      "section": "text_with_marginal_stars",
+      "illustration": {
+        "summary": "No drawing. Dense paragraph text in brown ink in one column, with red-brown star-shaped marks in a column along the left margin.",
+        "plant": null,
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 42, "paragraph_text_position": "full_page"},
+      "labels": [],
+      "notable": [
+        "Red-brown star-shaped marks in the left margin",
+        "Page number 111 in the top right corner",
+        "Small round blot in the right half of the text block"
+      ],
+      "confidence": "medium"
+    }
+  ]
+}

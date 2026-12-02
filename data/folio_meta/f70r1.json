@@ -1,0 +1,29 @@
+{
+ "folio": "f70r1",
+ "observations": [
+  {
+   "pdf_page": 126,
+   "folio": "f70r1",
+   "section": "cosmological",
+   "illustration": {
+    "summary": "Circle with a field of blue dotted and scalloped shading around a central wheel with spokes; concentric rings of text outside.",
+    "plant": null,
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "little",
+    "approx_lines": 0,
+    "paragraph_text_position": "in_rings"
+   },
+   "labels": [],
+   "notable": [
+    "dotted blue shading",
+    "pale brown spokes from the central wheel"
+   ],
+   "confidence": "low",
+   "repairs": []
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "folio": "f116v",
+ "observations": [
+  {
+   "pdf_page": 206,
+   "folio": "f116v",
+   "section": "other",
+   "illustration": {
+    "summary": "Almost blank leaf. Three short lines of non-Voynich handwriting (Latin-like abbreviations) at the top, and faint small sketches of an animal and a human figure at the top-left edge.",
+    "plant": null,
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "little",
+    "approx_lines": 3,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "Non-Voynich handwriting at the top, not transcribed",
+    "Faint sketches of an animal and a human figure at the top-left edge, very small",
+    "Lower two thirds of the leaf are blank apart from staining and creases"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

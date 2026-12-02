@@ -1,0 +1,31 @@
+{
+  "pdf_page": 141,
+  "image_notes": "Full-page photo, dark background at edges, slight perspective. Right-hand edge and spine visible at right; left edge shows a sliver of the neighbouring page.",
+  "panels": [
+    {
+      "folio": "f78r",
+      "section": "balneological",
+      "illustration": {
+        "summary": "Two round green-and-white pools filled with nude women, joined by a chain of stations with pipes and funnels at the top and a blue stream running down between them. Small ornate ledges and a blue bowl sit at the top edge.",
+        "plant": null,
+        "astro": null,
+        "balneo": {"n_human_figures": 18, "n_pools": 2, "tubes_or_pipes": true, "water_colour": "green"},
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 50, "paragraph_text_position": "around_drawing"},
+      "labels": [
+        {"x": 0.21, "y": 0.06, "near": "word above the pipe chain at top left"},
+        {"x": 0.64, "y": 0.10, "near": "word at the top right above the funnel"},
+        {"x": 0.84, "y": 0.23, "near": "word right of the third pipe station"},
+        {"x": 0.82, "y": 0.30, "near": "word right of the lower pipe station"},
+        {"x": 0.73, "y": 0.64, "near": "word right of the lower pool"}
+      ],
+      "notable": [
+        "Page number 78 written in the top right corner",
+        "Blue stream and pipes link the top stations to the pools",
+        "Figure count is approximate"
+      ],
+      "confidence": "medium"
+    }
+  ]
+}

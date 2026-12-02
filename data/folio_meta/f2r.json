@@ -1,0 +1,47 @@
+{
+ "folio": "f2r",
+ "observations": [
+  {
+   "pdf_page": 5,
+   "folio": "f2r",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant with lobed, spiky-tipped green leaves on red-brown stems, four thistle-like seed heads with cream-brown bristles at the top, and a curled red-brown root at the base.",
+    "plant": {
+     "n_plants": 1,
+     "root": "other",
+     "leaf": "lobed",
+     "flower": "cone_or_spike",
+     "colours": [
+      "green",
+      "brown",
+      "red",
+      "white"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "much",
+    "approx_lines": 24,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [
+    {
+     "x": 0.87,
+     "y": 0.38,
+     "near": "short word beside the upper-right leaf"
+    }
+   ],
+   "notable": [
+    "red-spotted green bases under the four seed heads",
+    "faint blue-green wash behind the plant",
+    "page number at the top right"
+   ],
+   "confidence": "high",
+   "repairs": []
+  }
+ ]
+}

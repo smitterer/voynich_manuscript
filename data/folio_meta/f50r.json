@@ -1,0 +1,40 @@
+{
+ "folio": "f50r",
+ "observations": [
+  {
+   "pdf_page": 99,
+   "folio": "f50r",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant with a large round flower head in blue, white and grey with an eye-like centre, on a pale green stem. Four fringed green leaves with blue teardrop shapes sit below the flower, and tan branching roots lie at the base.",
+    "plant": {
+     "n_plants": 1,
+     "root": "branching_roots",
+     "leaf": "lobed",
+     "flower": "single_bloom",
+     "colours": [
+      "green",
+      "blue",
+      "white",
+      "brown"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 10,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "Page number 50 in the top right corner",
+    "Paragraph text fills the top of the page"
+   ],
+   "confidence": "high",
+   "repairs": []
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "folio": "f72r3",
+ "observations": [
+  {
+   "pdf_page": 130,
+   "folio": "f72r3",
+   "section": "zodiac",
+   "illustration": {
+    "summary": "Far-right partial circle with figures and stars in the outer rings; the centre is cut off by the fold and cannot be read.",
+    "plant": null,
+    "astro": {
+     "n_circles": 2,
+     "zodiac_sign": "unclear",
+     "centre_image": "not visible (fold)",
+     "n_human_figures": null,
+     "n_stars": null,
+     "sun_or_moon_face": false
+    },
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "little",
+    "approx_lines": 0,
+    "paragraph_text_position": "in_rings"
+   },
+   "labels": [],
+   "notable": [
+    "partly folded and cut off at the right edge"
+   ],
+   "confidence": "low",
+   "repairs": []
+  }
+ ]
+}

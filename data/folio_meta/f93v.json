@@ -1,0 +1,40 @@
+{
+ "folio": "f93v",
+ "observations": [
+  {
+   "pdf_page": 168,
+   "folio": "f93v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One tall plant with long spiky green leaves in whorls along the stem, a cluster of red berry-like fruits on the upper branches, and a large brown bulbous root with four or five swollen tubers at the base.",
+    "plant": {
+     "n_plants": 1,
+     "root": "bulbous_tuber",
+     "leaf": "narrow_linear",
+     "flower": "berries_or_fruit",
+     "colours": [
+      "green",
+      "yellow",
+      "red",
+      "brown"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 9,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "Faint blue-green bleed-through from facing page left of the plant",
+    "Short vertical handwritten lines in the left margin"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "folio": "f67r2",
+ "observations": [
+  {
+   "pdf_page": 121,
+   "folio": "f67r2",
+   "section": "astronomical",
+   "illustration": {
+    "summary": "Circular diagram divided into sixteen-ish sectors, with a compass-rose figure at the centre, small circles with red and blue accents inside the sectors, and red-ink text in an outer ring.",
+    "plant": null,
+    "astro": {
+     "n_circles": 3,
+     "zodiac_sign": "none",
+     "centre_image": "compass rose",
+     "n_human_figures": null,
+     "n_stars": 0,
+     "sun_or_moon_face": false
+    },
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 6,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [],
+   "notable": [
+    "Red-ink text in outer ring",
+    "Small circles with faces or accents in the sectors",
+    "Two lines of text along the bottom edge"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "folio": "f5r",
+ "observations": [
+  {
+   "pdf_page": 11,
+   "folio": "f5r",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One very large lobed green leaf dominates the lower centre of the page on a pale stalk, with a blue-tipped bud at the top and a scalloped, root-like base at the bottom. Faint green leaf washes lie around it.",
+    "plant": {
+     "n_plants": 1,
+     "root": "other",
+     "leaf": "lobed",
+     "flower": "single_bloom",
+     "colours": [
+      "green",
+      "blue",
+      "white"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 9,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "leaf fills most of the panel",
+    "blue-tipped bud at the top",
+    "faint green leaf washes around the drawing"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

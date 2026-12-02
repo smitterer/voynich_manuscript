@@ -1,0 +1,21 @@
+{
+  "pdf_page": 56,
+  "image_notes": "Single page with heavy fading of the drawing; translucent tape strip on the left; text in three paragraph blocks across the top.",
+  "panels": [
+    {
+      "folio": "f28v",
+      "section": "herbal",
+      "illustration": {
+        "summary": "Faded plant: a central stalk with a few broad green leaves at the top, a ring of narrow radiating green leaves around the upper part, and a branching brown root system at the bottom.",
+        "plant": {"n_plants": 1, "root": "branching_roots", "leaf": "narrow_linear", "flower": "none", "colours": ["green", "brown"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 10, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["strong fading of drawing", "faint ghost marks at left edge"],
+      "confidence": "medium"
+    }
+  ]
+}

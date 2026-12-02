@@ -1,0 +1,21 @@
+{
+  "pdf_page": 163,
+  "image_notes": "Spread of three panels: left jars with roots and text, centre blue flower heads with green spiky leaves, right a plant with teal round clusters. Only the leftmost panel is described, since the job lists one id. The centre and right panels are extra and not described.",
+  "panels": [
+    {
+      "folio": "f89v2",
+      "section": "pharmaceutical",
+      "illustration": {
+        "summary": "A green-topped jar and a column of blue jars on the left side, with roots and leaf fragments beside them and text lines below.",
+        "plant": null,
+        "astro": null,
+        "balneo": null,
+        "pharma": {"n_containers": 4, "n_plant_fragments": 10}
+      },
+      "text_amount": {"level": "medium", "approx_lines": 18, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": ["Blue and green jars", "Container count is approximate"],
+      "confidence": "low"
+    }
+  ]
+}

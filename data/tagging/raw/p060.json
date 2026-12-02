@@ -1,0 +1,21 @@
+{
+  "pdf_page": 60,
+  "image_notes": "Single page; paragraph text across the top; faint ghost text at lower left; translucent tape strip on the left.",
+  "panels": [
+    {
+      "folio": "f30v",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with olive-yellow pinnate leaves on a tall stem, sprays of round pale yellow fruits at the top, and a brown wavy base or root at the bottom.",
+        "plant": {"n_plants": 1, "root": "other", "leaf": "compound_pinnate", "flower": "berries_or_fruit", "colours": ["yellow", "brown"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 9, "paragraph_text_position": "top"},
+      "labels": [],
+      "notable": ["leaves olive-yellow rather than green", "faint ghost text at lower left"],
+      "confidence": "medium"
+    }
+  ]
+}

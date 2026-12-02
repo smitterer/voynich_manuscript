@@ -1,0 +1,21 @@
+{
+  "pdf_page": 97,
+  "image_notes": "Grey archival tape strip along the right edge; page number 49 in the top right corner.",
+  "panels": [
+    {
+      "folio": "f49r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with two large rounded green leaf clusters on a stem, a blue-tipped flower at the top left and small red flower buds along the right-hand stems. A horizontal tan root mass with loops lies at the bottom.",
+        "plant": {"n_plants": 1, "root": "rhizome_horizontal", "leaf": "round", "flower": "multiple_blooms", "colours": ["green", "blue", "red", "brown"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 18, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": ["Page number 49 in the top right corner", "Paragraph text in three blocks on the left of the plant"],
+      "confidence": "medium"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+ "folio": "f85r2",
+ "observations": [
+  {
+   "pdf_page": 156,
+   "folio": "f85r2",
+   "section": "cosmological",
+   "illustration": {
+    "summary": "Circular diagram with a central blue spiral disc surrounded by small figures and a ring of radiating straight lines to the corners; fan or shell-like shapes drawn at the four outer corners; text written in concentric rings around the drawing.",
+    "plant": null,
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 20,
+    "paragraph_text_position": "in_rings"
+   },
+   "labels": [],
+   "notable": [
+    "blue central disc",
+    "text in concentric rings around the diagram",
+    "fan or shell-like shapes at the corners"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

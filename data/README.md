@@ -44,6 +44,16 @@ Teilaufnahmen von Foldouts ("70v (part)") wurden per Sichtprüfung einem Panel z
 Ergebnis: 195 high, 12 medium, 2 low (p165/p166, f90r/f90v-Panels nicht aufgelöst).
 Alle 227 ZL-Seiten sind abgedeckt.
 
+## Bilddaten (Phase 2)
+
+- `folio_meta.schema.json` – JSON-Schema der Bildbeschreibung
+- `tagging/batches.json`, `tagging/raw/p###.json` – Aufträge und Rohausgaben des Haiku-Taggers;
+  `tagging/raw_rejected/` – verworfener erster b16-Lauf (Verschiebung um ein Bild)
+- `folio_meta/<folio>.json` – validierte Beschreibungen je Folio (`src/validate_tagging.py`)
+- `tagging/translit_jobs.json`, `translit_key.json` (Lösung mit Ködern), `translit_raw/` –
+  Transliterations-Stichprobe; Ausschnitte unter `iiif_crops/` (nicht im Git, aus dem
+  Beinecke-IIIF-Dienst neu ladbar mit `src/translit_check_prep.py`)
+
 ## Vergleichskorpora (Phase 3)
 
 (werden hier mit Quelle, Edition, Lizenz und Prüfsumme eingetragen)

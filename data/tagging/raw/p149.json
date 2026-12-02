@@ -1,0 +1,30 @@
+{
+  "pdf_page": 149,
+  "image_notes": "Full page scan; folio number 82 in the upper right corner; translucent scan band across the left edge; neighbouring page edge at the far left.",
+  "panels": [
+    {
+      "folio": "f82r",
+      "section": "balneological",
+      "illustration": {
+        "summary": "Top: woman in a blue-rimmed cup at the top left, a woman with a serpent-like shape at top centre, a rainbow arc at top right and a standing woman in a tub at the far right. Middle: woman in a green ring at the left and a figure at the right. Bottom: green pool with several figures, arches and a spout at the right.",
+        "plant": null,
+        "astro": null,
+        "balneo": {"n_human_figures": 10, "n_pools": 3, "tubes_or_pipes": true, "water_colour": "green"},
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 30, "paragraph_text_position": "around_drawing"},
+      "labels": [
+        {"x": 0.41, "y": 0.07, "near": "word above top-left bath figure"},
+        {"x": 0.53, "y": 0.06, "near": "word above top-centre figure"},
+        {"x": 0.76, "y": 0.09, "near": "word beside rainbow arch"},
+        {"x": 0.47, "y": 0.71, "near": "word above bottom-left figures"},
+        {"x": 0.56, "y": 0.72, "near": "word above bottom arch"},
+        {"x": 0.68, "y": 0.71, "near": "word above second bottom arch"},
+        {"x": 0.76, "y": 0.74, "near": "word beside spout in bottom pool"},
+        {"x": 0.94, "y": 0.71, "near": "word beside right fountain"}
+      ],
+      "notable": ["Folio number 82 in the upper right corner", "Rainbow-like arc drawn at the top right", "Label positions are approximate"],
+      "confidence": "low"
+    }
+  ]
+}

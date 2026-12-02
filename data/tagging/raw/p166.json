@@ -1,0 +1,27 @@
+{
+  "pdf_page": 166,
+  "image_notes": "Job listed two panels (f90v2, f90v1), but this image shows one page only, a single plant. Only the first listed id (f90v2) is described; f90v1 is not visible on this image. A strip of the binding and the neighbouring page is visible at the left edge and is ignored, including a vertical text line there.",
+  "panels": [
+    {
+      "folio": "f90v2",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One whole plant: a central stem with paired pointed green leaflets arranged along branches in a feather-like pattern, three blue-and-white star-shaped flower heads at the top, and a thick tan root at the bottom that is drawn with forked, limb-like parts ending in claw-like tips.",
+        "plant": {
+          "n_plants": 1,
+          "root": "zoomorphic",
+          "leaf": "compound_pinnate",
+          "flower": "multiple_blooms",
+          "colours": ["green", "blue", "other"]
+        },
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 13, "paragraph_text_position": "top_and_bottom"},
+      "labels": [],
+      "notable": ["root drawn with limb-like forks and claw-like tips", "tan root colour counted as other", "three blue flower heads with white calyces", "only one page visible in this image"],
+      "confidence": "medium"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "pdf_page": 67,
+  "image_notes": "Left edge shows a partial drawing of the neighbouring page and the page stack; faint grey wash at right of the drawing; gutter at right edge.",
+  "panels": [
+    {
+      "folio": "f34r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "One plant with dark-green fan-shaped, sharply toothed leaves on upper and lower stems, several small upturned flower heads at the top (green with blue-and-cream centres), and reddish-brown fibrous roots that spread out below.",
+        "plant": {"n_plants": 1, "root": "branching_roots", "leaf": "lobed", "flower": "multiple_blooms", "colours": ["green", "blue", "brown", "white"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "much", "approx_lines": 18, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": ["Page number 34 written at top right", "Text blocks above the plant and at both lower sides of the stem"],
+      "confidence": "high"
+    }
+  ]
+}

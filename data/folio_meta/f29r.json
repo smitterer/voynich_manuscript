@@ -1,0 +1,41 @@
+{
+ "folio": "f29r",
+ "observations": [
+  {
+   "pdf_page": 57,
+   "folio": "f29r",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant with curled, broad leaves in green, blue and grey-brown arranged around the base of a stalk, a spike with red dots at the top, and a fan of thin branching roots at the bottom.",
+    "plant": {
+     "n_plants": 1,
+     "root": "branching_roots",
+     "leaf": "broad_simple",
+     "flower": "cone_or_spike",
+     "colours": [
+      "green",
+      "blue",
+      "brown",
+      "red"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 9,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "page numbers 29 and 30 at top right",
+    "faded green marks at upper left",
+    "fragment of neighbouring page at right edge"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

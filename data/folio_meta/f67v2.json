@@ -1,0 +1,48 @@
+{
+ "folio": "f67v2",
+ "observations": [
+  {
+   "pdf_page": 122,
+   "folio": "f67v2",
+   "section": "cosmological",
+   "illustration": {
+    "summary": "Cross-shaped diagram with a central rosette and four arms, with small human figures and small blue accents at the ends of the arms. Small figures in the outer corners and a half-circle with red and green fills at the bottom left.",
+    "plant": null,
+    "astro": {
+     "n_circles": 1,
+     "zodiac_sign": "none",
+     "centre_image": "rosette in a cross",
+     "n_human_figures": 6,
+     "n_stars": 0,
+     "sun_or_moon_face": false
+    },
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "labels_only",
+    "approx_lines": null,
+    "paragraph_text_position": "around_drawing"
+   },
+   "labels": [
+    {
+     "x": 0.45,
+     "y": 0.45,
+     "near": "centre rosette"
+    },
+    {
+     "x": 0.52,
+     "y": 0.9,
+     "near": "short text under the bottom figure"
+    }
+   ],
+   "notable": [
+    "Blue accents at the arm ends",
+    "Half-circle with red and green fill at the bottom left",
+    "Faint lines of text around the outer edge"
+   ],
+   "confidence": "low",
+   "repairs": []
+  }
+ ]
+}

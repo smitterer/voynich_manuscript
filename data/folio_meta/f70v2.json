@@ -1,0 +1,48 @@
+{
+ "folio": "f70v2",
+ "observations": [
+  {
+   "pdf_page": 127,
+   "folio": "f70v2",
+   "section": "zodiac",
+   "illustration": {
+    "summary": "Circle with a central pair of fish (Pisces) and a word beside them; rings of standing and seated human figures, several in tubs or barrels, with gold-brown stars between them and ring text.",
+    "plant": null,
+    "astro": {
+     "n_circles": 3,
+     "zodiac_sign": "pisces",
+     "centre_image": "pair of fish with a word beside them",
+     "n_human_figures": 22,
+     "n_stars": 10,
+     "sun_or_moon_face": false
+    },
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "little",
+    "approx_lines": 0,
+    "paragraph_text_position": "in_rings"
+   },
+   "labels": [
+    {
+     "x": 0.44,
+     "y": 0.37,
+     "near": "word above the central fish"
+    },
+    {
+     "x": 0.47,
+     "y": 0.45,
+     "near": "word beside the central fish"
+    }
+   ],
+   "notable": [
+    "human figures in tubs or barrels",
+    "gold-brown ink for stars and figures",
+    "page number 70 top right"
+   ],
+   "confidence": "high",
+   "repairs": []
+  }
+ ]
+}

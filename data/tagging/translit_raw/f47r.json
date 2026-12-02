@@ -1,0 +1,6 @@
+{"page": "f47r", "lines": [
+{"id": "f47r-L1", "verdict": "cannot_judge", "word_position": null, "detail": "Line located as the row between the 'dor chol chy chaiin...' row and the 'dain olshey' row in the upper block (r1c1/r2c1). The row looks like 5 words (4o-aco, cttcg, ctollaiu, ctol daiu, ctdar) vs 6 in the transliteration; the tile seam at the right edge makes the count unreliable, so no deviation is claimed."},
+{"id": "f47r-L2", "verdict": "matches", "word_position": null, "detail": "Located in the upper block (r1c1/r2c1). Visible row shows 8 words: dor, chol, chy/ctg, chaiin, ckhey/ctteg with tall gallows, chol, dain, okaiin. No obvious deviation."},
+{"id": "f47r-L3", "verdict": "matches", "word_position": null, "detail": "Located in the upper block, last row before the label figure (r2c1). Visible row shows 3 words (dain, olshey-like, final word ending in a 9-like y). Word count agrees; the third word's gallows is not clearly visible, but that is a glyph-level doubt, not an obvious deviation."},
+{"id": "f47r-L4", "verdict": "matches", "word_position": null, "detail": "Located as the last row of the second block below the label figure (r2c1, bottom). Visible row shows 4 words (dsho, cphy-like with gallows, daiin, daiiny). Matches the transliteration."}
+]}

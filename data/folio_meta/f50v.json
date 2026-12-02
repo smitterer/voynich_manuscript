@@ -1,0 +1,38 @@
+{
+ "folio": "f50v",
+ "observations": [
+  {
+   "pdf_page": 100,
+   "folio": "f50v",
+   "section": "herbal",
+   "illustration": {
+    "summary": "One plant with a dome-shaped head of dark blue, spiky petals at the top, a green stem and two broad green leaves. Tan branching roots lie at the base.",
+    "plant": {
+     "n_plants": 1,
+     "root": "branching_roots",
+     "leaf": "broad_simple",
+     "flower": "cluster_umbel",
+     "colours": [
+      "green",
+      "blue",
+      "brown"
+     ]
+    },
+    "astro": null,
+    "balneo": null,
+    "pharma": null
+   },
+   "text_amount": {
+    "level": "medium",
+    "approx_lines": 9,
+    "paragraph_text_position": "top"
+   },
+   "labels": [],
+   "notable": [
+    "Paragraph text fills the top of the page"
+   ],
+   "confidence": "medium",
+   "repairs": []
+  }
+ ]
+}

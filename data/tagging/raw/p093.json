@@ -1,0 +1,21 @@
+{
+  "pdf_page": 93,
+  "image_notes": "Single page scan, black background at edges, grey tape strip at the top edge, page number visible at top right, marginal ornaments on the right page edge.",
+  "panels": [
+    {
+      "folio": "f47r",
+      "section": "herbal",
+      "illustration": {
+        "summary": "Single plant with two large lobed green leaves on a thin stalk: one leaf at the top right and a larger one below, with a small reddish root tuft at the base. No flowers visible. Paragraph text at top-left and mid-left.",
+        "plant": {"n_plants": 1, "root": "single_taproot", "leaf": "lobed", "flower": "none", "colours": ["green", "red"]},
+        "astro": null,
+        "balneo": null,
+        "pharma": null
+      },
+      "text_amount": {"level": "medium", "approx_lines": 13, "paragraph_text_position": "around_drawing"},
+      "labels": [],
+      "notable": ["page number 47 at top right", "leaves are much broader than on the preceding pages", "red and blue marginal ornaments on the right page edge"],
+      "confidence": "medium"
+    }
+  ]
+}
