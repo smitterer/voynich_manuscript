@@ -66,6 +66,16 @@ def comparison_texts(rng, n_words):
         short = len(ws) < n_words
         t = synth.reflow([list(w) for w in ws[:n_words]], f"nat:{lang}", rng)
         out.append((t, "natural" + (" (short)" if short else ""), None))
+    # lat_abbr keeps its real manuscript lines: the only fair reference for line-position effects
+    if (ROOT / "data/corpora/lat_abbr.txt").exists():
+        mlines = []
+        for i, line in enumerate((ROOT / "data/corpora/lat_abbr.txt").read_text(encoding="utf-8").splitlines()):
+            ws = [tuple(x) for x in (synth.normalise_word(w) for w in line.split()) if x]
+            if ws:
+                mlines.append(ws)
+        t = M.truncate(M.Text("nat:lat_abbr[ms-lines]", mlines,
+                              [dict(page=f"p{i // 30}") for i in range(len(mlines))]), n_words)
+        out.append((t, "natural", None))
     for lang in PLAINTEXT_FOR_CIPHERS:
         ws = [list(w) for w in synth.load_words(lang)]
         gens = {
@@ -124,7 +134,19 @@ def main():
             if len(t.words) < N_SUB:
                 print("skip (too small)", name, len(t.words))
                 continue
-            r = row(M.truncate(t, N_SUB), rng, "subset", None, n_perm)
+            # random whole lines (seeded) up to N_SUB words: first-N truncation made overlapping
+            # subsets (Currier A / Herbal / Hand 1 all start on f1r) identical — fixed 2026-12-02
+            idx = list(range(len(t.lines)))
+            rng.shuffle(idx)
+            keep, k = [], 0
+            for i in idx:
+                if k >= N_SUB:
+                    break
+                keep.append(i)
+                k += len(t.lines[i])
+            keep.sort()
+            ts = M.Text(t.name, [t.lines[i] for i in keep], [t.meta[i] for i in keep])
+            r = row(M.truncate(ts, N_SUB), rng, "subset", None, n_perm)
             r.update(subset=name, scheme=scheme, full_tokens=len(t.words))
             srows.append(r)
         # locus types (labels are few: full size, flagged)

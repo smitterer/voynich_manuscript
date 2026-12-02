@@ -36,14 +36,30 @@ def short(name):
 
 
 def fig_entropy(df):
-    fig, ax = plt.subplots(figsize=(7.5, 5.2))
+    fig, ax = plt.subplots(figsize=(8, 5.6))
     for kind, (col, mk) in CAT.items():
         sub = df[df.kind.str.startswith(kind)]
         ax.scatter(sub.h1, sub.h2, s=46, c=col, marker=mk, edgecolors="white", linewidths=1.2,
                    label=kind, zorder=3)
-        for _, r in sub.iterrows():
-            ax.annotate(short(r.text), (r.h1, r.h2), xytext=(4, 3), textcoords="offset points",
-                        fontsize=7, color=INK)
+    # one label per cluster of (near-)coincident points, so labels never overprint
+    pts = df[["h1", "h2", "text"]].values.tolist()
+    used = [False] * len(pts)
+    placed = []
+    for i, (x, y, _) in enumerate(pts):
+        if used[i]:
+            continue
+        grp = [j for j, (x2, y2, _) in enumerate(pts) if not used[j] and abs(x2 - x) < 0.06 and abs(y2 - y) < 0.06]
+        for j in grp:
+            used[j] = True
+        names = " · ".join(short(pts[j][2]) for j in grp)
+        dy = -3
+        for (px, py, pdy) in placed:   # crude repel: stack labels that would collide
+            if abs(px - x) < 0.35 and abs(py - y) < 0.06:
+                dy = min(dy, pdy - 11)
+        placed.append((x, y, dy))
+        arrow = dict(arrowstyle="-", color=INK2, lw=0.6, shrinkA=0, shrinkB=3) if dy != -3 else None
+        ax.annotate(names, (x, y), xytext=(14 if arrow else 6, dy), textcoords="offset points", fontsize=7,
+                    color=INK, arrowprops=arrow)
     ax.set_xlabel("h1 – Einzelzeichen-Entropie (bit)")
     ax.set_ylabel("h2 – bedingte Entropie (bit)")
     ax.set_title("Entropie je Text (gleiche Wortzahl; Wortgrenze als Symbol)", color=INK, loc="left")
@@ -73,12 +89,17 @@ def fig_lengths_zipf(n):
         xs = np.arange(1, 16)
         ys = np.array([lens.get(x, 0) for x in xs]) / len(t.words)
         a1.plot(xs, ys, color=col, lw=lw, zorder=z)
-        a1.annotate(name, (xs[np.argmax(ys)], ys.max()), xytext=(3, 2), textcoords="offset points",
-                    fontsize=7, color=INK if is_v else INK2)
+        if is_v:
+            k = 5 if name == "VMS[eva]" else 3
+            a1.annotate(name, (xs[k - 1], ys[k - 1]), xytext=(6, 4), textcoords="offset points", fontsize=8, color=INK)
         f = np.array(sorted(Counter(t.words).values(), reverse=True), float)
         a2.loglog(np.arange(1, len(f) + 1), f / f.sum(), color=col, lw=lw, zorder=z)
-        a2.annotate(name, (len(f), f[-1] / f.sum()), xytext=(2, 0), textcoords="offset points",
-                    fontsize=7, color=INK if is_v else INK2)
+        if name == "VMS[eva]":
+            a2.annotate("VMS (EVA = Glyphen, gleiche Wortformen)", (1, f[0] / f.sum()), xytext=(6, -14),
+                        textcoords="offset points", fontsize=8, color=INK)
+    for a in (a1, a2):
+        a.plot([], [], color=CONTEXT, lw=1.2, label="natürliche Texte (8 Korpora)")
+        a.legend(frameon=False, loc="upper right", fontsize=8)
     a1.set_xlabel("Wortlänge (Einheiten; natürliche Texte: Buchstaben)")
     a1.set_ylabel("Anteil der Tokens")
     a1.set_title("Wortlängen", color=INK, loc="left")
