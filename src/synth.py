@@ -159,10 +159,12 @@ def _naibbe_tables():
 NAIBBE_ALPHABETS = ["alpha", "beta1", "beta2", "beta3", "gamma1", "gamma2"]
 
 
-def naibbe(words, rng, deck_size: int = 78, spacing: str = "Standard"):
+def naibbe(words, rng, deck_size: int = 78, spacing: str = "Standard", tables=None):
     """Words are joined (the cipher ignores plaintext word spaces), chunked into 1-2 letter
     n-grams, and each n-gram becomes one ciphertext word, as in Greshko's workbook."""
     uni, ps, deck, sp = _naibbe_tables()
+    if tables is not None:  # H-072: replace Greshko's lookup tables by random ones of the same shape
+        uni, ps = tables
     cdf = deck[deck_size]
     p1, p2 = sp[spacing]
     # Greshko's tables cover 23 letters: strip accents, j->i, k->c, w->v (documented choice)

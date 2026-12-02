@@ -1,6 +1,6 @@
 # Voynich-Manuskript (Beinecke MS 408) – Abschlussbericht des Analyse-Frameworks
 
-Stand 2026-12-02. Repository `~/dev/voynich`, nur lokal. Alle Zahlen sind reproduzierbar aus
+Stand 2026-12-02, nach Iteration 3. Repository `~/dev/voynich`, nur lokal. Alle Zahlen sind reproduzierbar aus
 `src/`. Die Hypothesen mit ihren Registrierungs-Commits und Ergebnissen stehen in `hypotheses.md`,
 die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `baseline_report.md`.
 
@@ -14,11 +14,13 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
 
   Tragend sind die niedrige bedingte Entropie (h2 2,1–2,5 bit gegenüber 3,0–3,8 in allen Sprachen) bzw.
   die schmale Wortlängenverteilung.
+- **Seit Iteration 3 zusätzlich ausgeschlossen**, ebenfalls bestätigt: **Naibbe-artige Chiffre, Codebuch/
+  Nomenklator und Anagramm**. Der Voynich-Text hat eine starke Abhängigkeit zwischen Wortende und
+  nächstem Wortanfang (0,14–0,20 bit). Familien mit unabhängig gezogenen Chiffrewörtern oder
+  umgestellten Buchstaben erzeugen sie nicht (Abstand 4–14σ, H-070).
 - **Nicht ausgeschlossen:**
-  - Abkürzungssystem
-  - Naibbe-artige Chiffre (Greshko 2025)
-  - Anagramm
-  - Codebuch/Nomenklator
+  - Abkürzungssystem. Es ist die einzige getestete Klartext-Transformation, die nicht fällt. Zwei
+    Hinweise dagegen waren nicht als Kriterium registriert.
   - Kunstsprache
   - zustandsbehaftete Chiffren
   - bedeutungslose Generatoren anderer Bauart als die getesteten
@@ -26,7 +28,8 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
   1. Labels folgen **nicht** der Wortgrammatik des Fließtexts. Ein anderes Vokabular oder
      Zusammenschreibung erklären das nicht.
   2. Die letzte Glyphe eines Worts bestimmt stark die erste des nächsten (0,19 bit Überschuss).
-     Diese Abhängigkeit **endet am Zeilenumbruch**.
+     Diese Abhängigkeit **endet am Zeilenumbruch**. In echten lateinischen Handschriftzeilen läuft sie
+     dagegen zu 75 % weiter (H-073). Die Zeilengebundenheit ist ein Voynich-Spezifikum.
   3. Wörter ähneln denen der Zeile direkt darüber, abklingend über etwa drei Zeilen.
   4. Die Wortform hängt auch in der Zeilenmitte von der Position ab (`sh`- links, `d`- rechts häufiger).
   5. Die erste Absatzzeile ist durchgehend `p`/`f`-reich und `k`/`t`-arm.
@@ -53,7 +56,8 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
   - Opus liest blind 19 % Zeichen falsch, gegenüber 1–2 % zwischen menschlichen Transkribenten.
 - **Vergleichskorpora:** acht mittelalterliche Prosatexte, Latein mit Kräuter- und Medizinbezug, dazu
   ein lateinisches Korpus mit echten Handschrift-Abkürzungen. Dazu 15 synthetische Texte.
-- **Hypothesen:** 26 registriert (H-001/002, H-010…017, H-040…044, H-050/051, H-061…067, R-1, R-2),
+- **Hypothesen:** 29 registriert (H-001/002, H-010…017, H-040…044, H-050/051, H-061…067, H-070,
+  H-072, H-073, R-1, R-2),
   jede vor ihrem Test committet. Ausschluss nur, wenn der Voynich-Wert in **allen 6
   Tokenisierungs- und Komma-Varianten** mehr als 3σ außerhalb der Familienhülle liegt, auf Exploration
   **und** Holdout.
@@ -66,6 +70,9 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
 | Einfache Substitution | h2 | identisch mit Klartext, 25σ | 12,9σ |
 | Homophone Substitution (Faktor 1,5–3) | h2 | Hülle 4,04–5,94: 75σ | 38σ |
 | Verbose Cipher (fest, 1–3 Glyphen/Buchstabe) | sd_len | Hülle 2,35–5,85 gegen Voynich 1,42–1,84: 37σ | 15,5σ |
+| Naibbe (Greshko-Tabellen, 6 Klartexte, 2 Decks) | Wortgrenzen-MI B | Hülle ≤ 0,011 gegen Voynich 0,14–0,18: 14,5σ | 5,6σ |
+| Codebuch (Voynich-Wörter nach Rang) | B | Hülle ≤ 0,029: 12,7σ | 5,5σ |
+| Anagramm (zufällig/sortiert) | B | Hülle ≤ 0,063: 8,7σ | 4,0σ |
 
 **Reichweite:**
 - Die Aussage gilt für die acht getesteten Sprachen und für Sprachen mit ähnlicher Buchstabenstatistik.
@@ -84,10 +91,7 @@ die Originalverfahren:
 
 | Familie | Stand | Warum offen |
 |---|---|---|
-| Naibbe-artige Chiffre | trifft h2, Starrheit und Wortlängen fast exakt | einzige Ausschlusskennzahl (Wortfolge) fällt unter R-2 weg. **Aber:** die Tabellen sind an Voynich-Wortformen angepasst (6 × 23 × 2 Einträge). Die Nähe ist zum Teil eingebaut |
-| Codebuch/Nomenklator | trifft h2 (mit Voynich-Wörtern als Codewörter) | Wortfolge fällt weg; Codewort-Inventar frei wählbar |
-| Anagramm (sortiert) | h2 2,56, knapp | Wortfolge fällt weg |
-| Abkürzungssystem | echte Handschriften h2 3,05–3,83 | h2 war nicht als entscheidend registriert → neu zu registrieren |
+| Abkürzungssystem | Wortgrenzen-MI in echten Handschriften bis 0,16, also innerhalb | Hinweise dagegen nicht registriert: h2 3,05–3,83 gegenüber 2,1–2,5; keine Zeilengebundenheit (H-073). Eine neue, blinde Prüfung bräuchte einen **zweiten, ungesehenen** Abkürzungskorpus |
 | Kunstsprache / syllabische Notation | nicht getestet | keine Generatorvorstellung mit wenigen Freiheitsgraden |
 | Zustandsbehaftete Chiffre | nicht getestet | – |
 | Bedeutungsloser Text anderer Bauart | nicht ausgeschlossen | getestete Generatoren zu einfach |
@@ -100,17 +104,19 @@ die Originalverfahren:
 
 ## 4. Was das Framework als Nächstes testen würde
 
-1. **H-012 neu:** Abkürzungssystem mit h2 als entscheidender Kennzahl, vorab registriert. Nach heutigem
-   Stand würde es wahrscheinlich ausgeschlossen.
-2. **Kalibrierung der Naibbe-Nähe:** Naibbe mit **zufällig** gewählten Tabellen gleicher Größe gegen
-   Greshkos Tabellen. Das beantwortet Kriterium (c): Wie viel der Übereinstimmung erzeugen die
-   Freiheitsgrade allein?
-3. **Glyphen-Kontakt an Wortgrenzen (H-062/063) gegen alle Familien:** Erzeugt eine Familie die
-   Abhängigkeit letzte→erste Glyphe *innerhalb* der Zeile, die am Zeilenumbruch endet? Klartext-
-   Transformationen mit wortweise unabhängigen Ziehungen (Naibbe, Codebuch) dürften das nicht. Das ist
-   derzeit der aussichtsreichste Ausschlusshebel.
-4. **Zeile als Einheit:** H-063/H-064/H-065 deuten darauf hin, dass die Zeile die Organisationseinheit
-   ist und nicht das Wort. Die Gegenprobe bilden echte Handschriftzeilen (CREMMA) mit denselben Tests.
+1. **Abkürzungssystem blind prüfen:** Ein **zweiter, bisher ungesehener** Korpus mit erhaltenen
+   Abkürzungen, etwa eine andere HTR-Ground-Truth-Sammlung oder eine andere Sprache, mit h2 und
+   Zeilengebundenheit als vorab registrierten Kriterien. Das ist der einzige verbliebene Klartext-Kandidat.
+2. *(erledigt, H-072)* Naibbe gegen Zufallstabellen: Greshkos Tabellen passen besser als alle 100
+   Zufallstabellen. Die Nähe ist Entwurf, nicht Mechanismus.
+3. *(erledigt, H-070)* Wortgrenzen-Signatur gegen alle Familien: schließt Naibbe, Codebuch und
+   Anagramm aus.
+4. **Zeile als Einheit:** Welche Erzeugungsweise produziert eine Wortgrenzen-Abhängigkeit, die *nur
+   innerhalb* der Zeile gilt? Kandidaten sind Generatoren, die Zeile für Zeile arbeiten (Tabelle oder
+   Gitter je Zeile), Chiffren mit Zustand, der am Zeilenanfang zurückgesetzt wird, und
+   Notationssysteme, bei denen die Wortgrenze innerhalb der Zeile keine Sprachgrenze ist. Ein solcher
+   Test muss die Zeilenrücksetzung **und** h2, Starrheit sowie sd_len zugleich treffen.
+   *(Gegenprobe H-073 erledigt: Echte Handschriftzeilen zeigen keine Zeilengebundenheit.)*
 5. **F-05 und F-06** (Fable): Wortfolge-Asymmetrie gegen Vergleichskorpora und Zeilenumbruch ohne
    Wortumbruch-Logik, kalibriert an echten Handschriftzeilen.
 6. **Slot-erhaltendes Kopieren** (Nachfolger von H-050/H-051).
@@ -182,6 +188,7 @@ mit großen Abständen (h2, Längenstreuung) und Strukturbefunde mit z > 5 auf d
 | Köder-Nachtest | Sonnet 5.5 | 0,15 Mio. | 0,2–0,4 US-$ |
 | Köder-Nachtest und Blindtranskription | Opus 5.5 | 0,72 Mio. | 3–4 US-$ |
 | Hypothesengenerator | Fable 5.2 | 0,16 Mio. | 2–4 US-$ |
+| Iteration 3 (H-070, H-072, H-073) | lokal | – | – |
 | Korpusbeschaffung, Recherche | Opus 5.5 (Subagenten) | 0,5 Mio. | 2–3 US-$ |
 
 Rechenläufe (Permutationen, Bootstraps) liefen lokal.

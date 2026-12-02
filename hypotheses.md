@@ -585,3 +585,15 @@ echten lateinischen Handschriften läuft die Abhängigkeit über den Umbruch wei
 - Nicht ausgeschlossen: **H-012 Abkürzungssystem**. Hinweise dagegen, die nicht als
   Kriterium registriert waren: h2 (3,05–3,83 gegenüber 2,1–2,5) und die fehlende Zeilengebundenheit
   in echten Abkürzungs-Handschriften (H-073).
+
+### H-072 (`src/test_naibbe_random.py`, `results/h072.json`)
+100 Zufallstabellen gleicher Bauart aus Voynich-Wortbausteinen, je Klartext:
+- **ita:** Greshko max |z| **7,4** gegen Zufall: Minimum 18,5, 5-%-Quantil 21,1, Median 30,0.
+- **lat:** Greshko max |z| **10,8** gegen Zufall: Minimum 17,3, 5-%-Quantil 20,2, Median 30,7.
+- Keine Zufallstabelle passt besser.
+
+**H-072 nicht falsifiziert:** Greshkos Tabellen passen deutlich besser als Zufallstabellen derselben
+Bauart. Die Nähe von Naibbe zu den Zeichenkennzahlen stammt also wesentlich aus dem gezielten
+Tabellen-Entwurf, nicht aus dem Mechanismus. Auch Greshkos Tabellen bleiben 7–11σ von Voynich entfernt
+(Starrheit, sd_len, Ø Länge, MSTTR). Für das Urteil über die Familie ist das ohne Folgen, sie ist über
+H-070 bereits ausgeschlossen.
