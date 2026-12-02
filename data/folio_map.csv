@@ -1,0 +1,210 @@
+pdf_page,png,iiif_canvas,iiif_label,iiif_canvas_id,zl_pages,confidence,note,aspect
+1,data/pages/pdf001.png,1,[Front cover],https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006074,,high,binding / non-text,0.721
+2,data/pages/pdf002.png,2,[Inside front cover],https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006075,,high,binding / non-text,0.743
+3,data/pages/pdf003.png,3,1r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006076,f1r,high,,0.727
+4,data/pages/pdf004.png,4,1v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006077,f1v,high,,0.71
+5,data/pages/pdf005.png,5,2r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006078,f2r,high,,0.712
+6,data/pages/pdf006.png,6,2v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006079,f2v,high,,0.712
+7,data/pages/pdf007.png,7,3r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006080,f3r,high,,0.712
+8,data/pages/pdf008.png,8,3v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006081,f3v,high,,0.707
+9,data/pages/pdf009.png,9,4r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006082,f4r,high,,0.725
+10,data/pages/pdf010.png,10,4v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006083,f4v,high,,0.712
+11,data/pages/pdf011.png,11,5r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006084,f5r,high,,0.711
+12,data/pages/pdf012.png,12,5v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006085,f5v,high,,0.717
+13,data/pages/pdf013.png,13,6r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006086,f6r,high,,0.711
+14,data/pages/pdf014.png,14,6v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006087,f6v,high,,0.715
+15,data/pages/pdf015.png,15,7r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006088,f7r,high,,0.712
+16,data/pages/pdf016.png,16,7v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006089,f7v,high,,0.716
+17,data/pages/pdf017.png,17,8r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006090,f8r,high,,0.717
+18,data/pages/pdf018.png,18,8v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006091,f8v,high,,0.723
+19,data/pages/pdf019.png,19,9r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006092,f9r,high,,0.712
+20,data/pages/pdf020.png,20,9v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006093,f9v,high,,0.732
+21,data/pages/pdf021.png,21,10r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006094,f10r,high,,0.721
+22,data/pages/pdf022.png,22,10v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006095,f10v,high,,0.736
+23,data/pages/pdf023.png,23,11r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006096,f11r,high,,0.714
+24,data/pages/pdf024.png,24,11v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006097,f11v,high,,0.738
+25,data/pages/pdf025.png,25,13r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006098,f13r,high,,0.697
+26,data/pages/pdf026.png,26,13v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006099,f13v,high,,0.739
+27,data/pages/pdf027.png,27,14r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006100,f14r,high,,0.721
+28,data/pages/pdf028.png,28,14v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006101,f14v,high,,0.743
+29,data/pages/pdf029.png,29,15r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006102,f15r,high,,0.725
+30,data/pages/pdf030.png,30,15v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006103,f15v,high,,0.743
+31,data/pages/pdf031.png,31,16r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006104,f16r,high,,0.73
+32,data/pages/pdf032.png,32,16v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006105,f16v,high,,0.744
+33,data/pages/pdf033.png,33,17r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006106,f17r,high,,0.733
+34,data/pages/pdf034.png,34,17v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006107,f17v,high,,0.738
+35,data/pages/pdf035.png,35,18r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006108,f18r,high,,0.735
+36,data/pages/pdf036.png,36,18v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006109,f18v,high,,0.749
+37,data/pages/pdf037.png,37,19r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006110,f19r,high,,0.737
+38,data/pages/pdf038.png,38,19v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006111,f19v,high,,0.751
+39,data/pages/pdf039.png,39,20r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006112,f20r,high,,0.781
+40,data/pages/pdf040.png,40,20v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006113,f20v,high,,0.745
+41,data/pages/pdf041.png,41,21r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006114,f21r,high,,0.725
+42,data/pages/pdf042.png,42,21v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006115,f21v,high,,0.741
+43,data/pages/pdf043.png,43,22r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006116,f22r,high,,0.725
+44,data/pages/pdf044.png,44,22v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006117,f22v,high,,0.744
+45,data/pages/pdf045.png,45,23r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006118,f23r,high,,0.735
+46,data/pages/pdf046.png,46,23v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006119,f23v,high,,0.745
+47,data/pages/pdf047.png,47,24r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006120,f24r,high,,0.745
+48,data/pages/pdf048.png,48,24v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006121,f24v,high,,0.743
+49,data/pages/pdf049.png,49,25r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006122,f25r,high,,0.739
+50,data/pages/pdf050.png,50,25v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006123,f25v,high,,0.758
+51,data/pages/pdf051.png,51,26r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006124,f26r,high,,0.743
+52,data/pages/pdf052.png,52,26v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006125,f26v,high,,0.758
+53,data/pages/pdf053.png,53,27r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006126,f27r,high,,0.741
+54,data/pages/pdf054.png,54,27v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006127,f27v,high,,0.752
+55,data/pages/pdf055.png,55,28r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006128,f28r,high,,0.736
+56,data/pages/pdf056.png,56,28v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006129,f28v,high,,0.759
+57,data/pages/pdf057.png,57,29r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006130,f29r,high,,0.736
+58,data/pages/pdf058.png,58,29v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006131,f29v,high,,0.757
+59,data/pages/pdf059.png,59,30r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006132,f30r,high,,0.732
+60,data/pages/pdf060.png,60,30v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006133,f30v,high,,0.753
+61,data/pages/pdf061.png,61,31r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006134,f31r,high,,0.767
+62,data/pages/pdf062.png,62,31v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006135,f31v,high,,0.758
+63,data/pages/pdf063.png,63,32r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006136,f32r,high,,0.777
+64,data/pages/pdf064.png,64,32v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006137,f32v,high,,0.766
+65,data/pages/pdf065.png,65,33r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006138,f33r,high,,0.775
+66,data/pages/pdf066.png,66,33v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006139,f33v,high,,0.77
+67,data/pages/pdf067.png,67,34r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006140,f34r,high,,0.77
+68,data/pages/pdf068.png,68,34v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006141,f34v,high,,0.764
+69,data/pages/pdf069.png,69,35r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006142,f35r,high,,0.777
+70,data/pages/pdf070.png,70,35v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006143,f35v,high,,0.771
+71,data/pages/pdf071.png,71,36r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006144,f36r,high,,0.771
+72,data/pages/pdf072.png,72,36v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006145,f36v,high,,0.764
+73,data/pages/pdf073.png,73,37r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006146,f37r,high,,0.772
+74,data/pages/pdf074.png,74,37v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006147,f37v,high,,0.764
+75,data/pages/pdf075.png,75,38r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006148,f38r,high,,0.775
+76,data/pages/pdf076.png,76,38v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006149,f38v,high,,0.779
+77,data/pages/pdf077.png,77,39r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006150,f39r,high,,0.775
+78,data/pages/pdf078.png,78,39v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006151,f39v,high,,0.765
+79,data/pages/pdf079.png,79,40r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006152,f40r,high,,0.779
+80,data/pages/pdf080.png,80,40v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006153,f40v,high,,0.768
+81,data/pages/pdf081.png,81,41r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006154,f41r,high,,0.774
+82,data/pages/pdf082.png,82,41v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006155,f41v,high,,0.77
+83,data/pages/pdf083.png,83,42r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006156,f42r,high,,0.771
+84,data/pages/pdf084.png,84,42v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006157,f42v,high,,0.756
+85,data/pages/pdf085.png,85,43r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006158,f43r,high,,0.767
+86,data/pages/pdf086.png,86,43v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006159,f43v,high,,0.759
+87,data/pages/pdf087.png,87,44r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006160,f44r,high,,0.773
+88,data/pages/pdf088.png,88,44v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006161,f44v,high,,0.764
+89,data/pages/pdf089.png,89,45r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006162,f45r,high,,0.773
+90,data/pages/pdf090.png,90,45v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006163,f45v,high,,0.772
+91,data/pages/pdf091.png,91,46r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006164,f46r,high,,0.781
+92,data/pages/pdf092.png,92,46v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006165,f46v,high,,0.769
+93,data/pages/pdf093.png,93,47r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006166,f47r,high,,0.779
+94,data/pages/pdf094.png,94,47v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006167,f47v,high,,0.775
+95,data/pages/pdf095.png,95,48r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006168,f48r,high,,0.782
+96,data/pages/pdf096.png,96,48v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006169,f48v,high,,0.781
+97,data/pages/pdf097.png,97,49r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006170,f49r,high,,0.773
+98,data/pages/pdf098.png,98,49v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006171,f49v,high,,0.784
+99,data/pages/pdf099.png,99,50r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006172,f50r,high,,0.771
+100,data/pages/pdf100.png,100,50v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006173,f50v,high,,0.785
+101,data/pages/pdf101.png,101,51r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006174,f51r,high,,0.768
+102,data/pages/pdf102.png,102,51v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006175,f51v,high,,0.777
+103,data/pages/pdf103.png,103,52r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006176,f52r,high,,0.765
+104,data/pages/pdf104.png,104,52v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006177,f52v,high,,0.782
+105,data/pages/pdf105.png,105,53r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006178,f53r,high,,0.762
+106,data/pages/pdf106.png,106,53v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006179,f53v,high,,0.785
+107,data/pages/pdf107.png,107,54r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006180,f54r,high,,0.766
+108,data/pages/pdf108.png,108,54v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006181,f54v,high,,0.786
+109,data/pages/pdf109.png,109,55r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006182,f55r,high,,0.762
+110,data/pages/pdf110.png,110,55v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006183,f55v,high,,0.791
+111,data/pages/pdf111.png,111,56r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006184,f56r,high,,0.766
+112,data/pages/pdf112.png,112,56v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006185,f56v,high,,0.792
+113,data/pages/pdf113.png,113,57r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006186,f57r,high,,0.762
+114,data/pages/pdf114.png,114,57v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006187,f57v,high,,0.783
+115,data/pages/pdf115.png,115,58r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006188,f58r,high,,0.763
+116,data/pages/pdf116.png,116,58v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006189,f58v,high,,0.764
+117,data/pages/pdf117.png,117,65r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006190,f65r,high,,0.758
+118,data/pages/pdf118.png,118,65v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006191,f65v,high,,0.775
+119,data/pages/pdf119.png,119,66r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006192,f66r,high,,0.762
+120,data/pages/pdf120.png,120,66v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006193,f66v,high,,0.772
+121,data/pages/pdf121.png,121,67r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006194,f67r1 f67r2,high,,1.262
+122,data/pages/pdf122.png,122,67v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006195,f67v2 f67v1,high,,1.286
+123,data/pages/pdf123.png,123,68r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006196,f68r1 f68r2 f68r3,high,,2.048
+124,data/pages/pdf124.png,124,68v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006197,f68v3 f68v2 f68v1,high,,2.101
+125,data/pages/pdf125.png,125,69r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006198,f69r,high,,0.75
+126,data/pages/pdf126.png,126,69v and 70r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006199,f69v f70r1 f70r2,high,,2.148
+127,data/pages/pdf127.png,127,70v (part),https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006200,f70v2,high,Pisces centre (two fish),1.018
+128,data/pages/pdf128.png,128,70v (part),https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006201,f70v1,high,"Aries centre (ram, dark)",0.779
+129,data/pages/pdf129.png,129,71r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006202,f71r,high,,0.754
+130,data/pages/pdf130.png,130,71v and 72r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006203,f71v f72r1 f72r2 f72r3,high,,2.16
+131,data/pages/pdf131.png,131,72v (part),https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006204,f72v3 f72v2,medium,"two panels: Leo, Virgo (blue robe)",1.499
+132,data/pages/pdf132.png,132,72v (part),https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006205,f72v1,medium,"single panel, Libra",0.768
+133,data/pages/pdf133.png,133,73r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006206,f73r,high,,0.755
+134,data/pages/pdf134.png,134,73v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006207,f73v,high,,0.807
+135,data/pages/pdf135.png,135,75r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006208,f75r,high,,0.757
+136,data/pages/pdf136.png,136,75v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006209,f75v,high,,0.791
+137,data/pages/pdf137.png,137,76r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006210,f76r,high,,0.751
+138,data/pages/pdf138.png,138,76v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006211,f76v,high,,0.795
+139,data/pages/pdf139.png,139,77r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006212,f77r,high,,0.753
+140,data/pages/pdf140.png,140,77v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006213,f77v,high,,0.789
+141,data/pages/pdf141.png,141,78r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006214,f78r,high,,0.75
+142,data/pages/pdf142.png,142,78v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006215,f78v,high,,0.795
+143,data/pages/pdf143.png,143,79r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006216,f79r,high,,0.75
+144,data/pages/pdf144.png,144,79v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006217,f79v,high,,0.79
+145,data/pages/pdf145.png,145,80r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006218,f80r,high,,0.753
+146,data/pages/pdf146.png,146,80v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006219,f80v,high,,0.803
+147,data/pages/pdf147.png,147,81r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006220,f81r,high,,0.749
+148,data/pages/pdf148.png,148,81v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006221,f81v,high,,0.796
+149,data/pages/pdf149.png,149,82r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006222,f82r,high,,0.754
+150,data/pages/pdf150.png,150,82v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006223,f82v,high,,0.797
+151,data/pages/pdf151.png,151,83r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006224,f83r,high,,0.759
+152,data/pages/pdf152.png,152,83v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006225,f83v,high,,0.796
+153,data/pages/pdf153.png,153,84r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006226,f84r,high,,0.744
+154,data/pages/pdf154.png,154,84v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006227,f84v,high,,0.799
+155,data/pages/pdf155.png,155,85r (part) (part of 85-86 foldout),https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006228,f85r1,high,"folio number 85, text only",0.743
+156,data/pages/pdf156.png,156,85r (part) 86v (part) (part of 85-86 foldout),https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006229,f85r2 f86v4 f86v6,medium,"three panels: circle w/ 4 figures, ring, text",1.932
+157,data/pages/pdf157.png,157,86v (part) (part of 85-86 foldout),https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006230,f86v5 f86v3,medium,text panel + corner-figure panel,1.299
+158,data/pages/pdf158.png,158,85v and 86r (foldout),https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006231,fRos,high,Rosettes foldout,1.028
+159,data/pages/pdf159.png,159,87r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006232,f87r,high,,0.743
+160,data/pages/pdf160.png,160,87v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1043429,f87v,high,,0.747
+161,data/pages/pdf161.png,161,88r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1037112,f88r,high,,0.742
+162,data/pages/pdf162.png,162,88v and 89r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006233,f88v f89r1 f89r2,high,,2.378
+163,data/pages/pdf163.png,163,89v (part),https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006234,f89v2,medium,label '89v (part)',1.115
+164,data/pages/pdf164.png,164,89v (part) and 90r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006235,f89v1 f90r1 f90r2,medium,label '89v (part) and 90r',2.003
+165,data/pages/pdf165.png,165,90r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006236,f90r1 f90r2,low,"label '90r': second shot, panel not resolved",0.731
+166,data/pages/pdf166.png,166,90v (part),https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006237,f90v2 f90v1,low,label '90v (part)': only one canvas for both panels,0.811
+167,data/pages/pdf167.png,167,93r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006238,f93r,high,,0.723
+168,data/pages/pdf168.png,168,93v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006239,f93v,high,,0.817
+169,data/pages/pdf169.png,169,94r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006240,f94r,high,,0.715
+170,data/pages/pdf170.png,170,94v and 95r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006241,f94v f95r1 f95r2,high,,1.962
+171,data/pages/pdf171.png,171,95v (part),https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006242,f95v2,medium,label '95v (part)',0.72
+172,data/pages/pdf172.png,172,95v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006243,f95v1,medium,label '95v',0.811
+173,data/pages/pdf173.png,173,96r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006244,f96r,high,,0.719
+174,data/pages/pdf174.png,174,96v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006245,f96v,high,,0.83
+175,data/pages/pdf175.png,175,99r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006246,f99r,high,,0.719
+176,data/pages/pdf176.png,176,99v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006247,f99v,high,,0.832
+177,data/pages/pdf177.png,177,100r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006248,f100r,high,,0.721
+178,data/pages/pdf178.png,178,100v and 101r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006249,f100v f101r,high,,1.864
+179,data/pages/pdf179.png,179,101v (part),https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006250,f101v,medium,label '101v (part)',0.714
+180,data/pages/pdf180.png,180,101v (part) and 102r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006251,f101v f102r1 f102r2,medium,label '101v (part) and 102r',2.07
+181,data/pages/pdf181.png,181,102v (part),https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006252,f102v2,medium,label '102v (part)',0.798
+182,data/pages/pdf182.png,182,102v (part),https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006253,f102v1,medium,label '102v (part)',0.808
+183,data/pages/pdf183.png,183,103r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006254,f103r,high,,0.714
+184,data/pages/pdf184.png,184,103v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006255,f103v,high,,0.824
+185,data/pages/pdf185.png,185,104r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006256,f104r,high,,0.781
+186,data/pages/pdf186.png,186,104v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006257,f104v,high,,0.842
+187,data/pages/pdf187.png,187,105r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006258,f105r,high,,0.705
+188,data/pages/pdf188.png,188,105v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006259,f105v,high,,0.831
+189,data/pages/pdf189.png,189,106r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006260,f106r,high,,0.712
+190,data/pages/pdf190.png,190,106v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006261,f106v,high,,0.82
+191,data/pages/pdf191.png,191,107r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006262,f107r,high,,0.704
+192,data/pages/pdf192.png,192,107v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006263,f107v,high,,0.826
+193,data/pages/pdf193.png,193,108r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006264,f108r,high,,0.696
+194,data/pages/pdf194.png,194,108v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006265,f108v,high,,0.83
+195,data/pages/pdf195.png,195,111r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006266,f111r,high,,0.704
+196,data/pages/pdf196.png,196,111v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006267,f111v,high,,0.743
+197,data/pages/pdf197.png,197,112r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006268,f112r,high,,0.707
+198,data/pages/pdf198.png,198,112v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006269,f112v,high,,0.748
+199,data/pages/pdf199.png,199,113r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006270,f113r,high,,0.702
+200,data/pages/pdf200.png,200,113v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006271,f113v,high,,0.748
+201,data/pages/pdf201.png,201,114r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006272,f114r,high,,0.703
+202,data/pages/pdf202.png,202,114v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006273,f114v,high,,0.734
+203,data/pages/pdf203.png,203,115r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006274,f115r,high,,0.702
+204,data/pages/pdf204.png,204,115v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006275,f115v,high,,0.74
+205,data/pages/pdf205.png,205,116r,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006276,f116r,high,,0.697
+206,data/pages/pdf206.png,206,116v,https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006277,f116v,high,,0.751
+207,data/pages/pdf207.png,207,[Back flyleaf recto],https://collections.library.yale.edu/manifests/oid/2002046/canvas/1037113,,high,binding / non-text,0.756
+208,data/pages/pdf208.png,208,[Back flyleaf verso-inside back cover],https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006278,,high,binding / non-text,1.438
+209,data/pages/pdf209.png,213,[Back cover],https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006279,,high,binding / non-text,0.741
