@@ -1088,3 +1088,51 @@ Korpus `san_verse`: Mahābhārata, Bhīṣmaparvan (Buch 6, mit Bhagavadgītā),
 - Übrig bleibt eine **Reihenfolge-Regel innerhalb des Worts**, die strenger ist als jede getestete
   Phonotaktik. Sie passt zur bekannten Slot-Grammatik (Zattera). Eine Schrift oder ein Verfahren
   müsste Glyphen in **feste Reihenfolge-Klassen** schreiben, ohne den Zeichenvorrat zu verkleinern.
+
+---
+
+# Iteration 8 (registriert 2026-12-02, vor jeder Berechnung)
+
+**Anlass:** Iteration 7 zeigt, dass Voynichs niedriges h2 aus der Reihenfolge im Wort stammt
+(Reihenfolge-Gewinn 1,52 bit), nicht aus einem kleinen Zeichenvorrat. Geprüft wird deshalb Weg 3 in
+**geordneter** Form: eine Silbenschrift, die Anlaut, Kern und Auslaut in fester Slot-Ordnung schreibt.
+H-091 hatte beliebige Gruppen verkettet, H-092 ganze Silben beliebigen Wörtern zugeordnet. Hier
+bleiben die Wortränder lautgetreu, weil Anlaut und Auslaut eigene Zeichen tragen.
+
+## H-120: Silbenschrift in Slot-Ordnung (Anlaut · Kern · Auslaut)
+- **Voynich-Inventare:**
+  - Wörter des Explorationsteils (EVA, Komma als Wortgrenze), die Zatteras Slot-Modell erfüllen
+    (82,5 % der Tokens), werden im Slot-Alphabet in drei Zonen zerlegt:
+    - Zone P: Slots 1–5, `[qsd]?[oy]?[lr]?[kptf]?[SC]?`
+    - Zone K: Slots 6–9, `[KPTF]?[eEB]?[sd]?[oa]?`
+    - Zone S: Slots 10–12, `[iJU]?[dlrmn]?y?`
+  - Die Zerlegung folgt dem gierigen Regex in dieser Reihenfolge.
+  - Je Zone entsteht ein Inventar der vorkommenden Zeichenfolgen, auch der leeren, nach Häufigkeit
+    geordnet. In Zone K wird die leere Folge gestrichen, damit kein leeres Wort entsteht.
+- **Klartext:**
+  - Silbenzerlegung wie H-091. Die Vokalmenge wird um ā ī ū ṛ ṝ ḷ ē ō für Sanskrit erweitert.
+  - Jede Silbe wird in Anlaut (Konsonanten vor dem Kern), Kern (Vokalfolge) und Auslaut zerlegt.
+    Silben ohne Vokal haben den ganzen Inhalt als Anlaut und einen eigenen Kern-Typ „leer“.
+  - **Jede Silbe wird ein Chiffrewort** P(Anlaut) + K(Kern) + S(Auslaut), zurückgeschrieben in EVA.
+    Die Klartext-Wortgrenzen entfallen wie in H-092.
+- **T1 (Rang):** je Zone häufigster Typ → häufigste Zeichenfolge. Gibt es mehr Typen als
+  Inventareinträge, wird zyklisch zugeordnet.
+- **T2 (Zufall):** je Zone zufällige injektive Zuordnung, gewichtet nach Inventarhäufigkeit,
+  100 Seeds je Klartext.
+- **Kontrolle:** H-092 (ganze Silbe → beliebiges Voynich-Wort; B_in dort 0,01–0,04).
+- **Klartexte:** die 11 Texte mit Vokalschrift (lat, ita, pro, gmh, ces_old, lat_verse, haw,
+  lat_ger_mac, ita_north, bar_early, san_verse). Länge: die ersten 28.566 Chiffrewörter.
+  Pseudo-Zeilen wie H-091.
+- **Kennzahlen und σ:** wie H-091 (h2, Starrheit, sd_len, Ø Länge, B_in; EVA; Explorationsteil).
+- **Vorhersage P1:** Mindestens eine T1-Instanz liegt auf allen 5 Kennzahlen innerhalb von 3σ.
+- **Vorhersage P2 (Ränder):** Mindestens eine T1-Instanz hat B_in ≥ 0,144.
+- **Falsifikation:** keine solche Instanz, für P1 und P2 getrennt.
+- **Wenn eine Vorhersage hält:**
+  - Prüfung gegen den Voynich-Holdout (Punkt und σ wie in H-110 festgelegt, neuer Umbruch-Seed);
+  - T1 muss besser sein als 95 % der T2-Zuordnungen, sonst zählt die Zuordnung nicht.
+- **Freiheitsgrade:**
+  - Die Zoneneinteilung ist eine feste Wahl.
+  - Die Zonen-Inventare stammen aus Voynich. h2, Starrheit und Wortlängen sind dadurch teilweise
+    eingebaut. Unabhängig prüfen vor allem **B_in** und der Vergleich von T1 mit T2.
+- **Berichtet wird zusätzlich:** der Reihenfolge-Gewinn (h2 nach Mischen im Wort − h2) der besten
+  Instanz je Klartext.
