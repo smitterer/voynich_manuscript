@@ -1,6 +1,6 @@
 # Voynich-Manuskript (Beinecke MS 408) – Abschlussbericht des Analyse-Frameworks
 
-Stand 2026-12-02, nach Iteration 8. Repository `~/dev/voynich`, nur lokal. Alle Zahlen sind reproduzierbar aus
+Stand 2026-12-02, nach Iteration 9. Repository `~/dev/voynich`, nur lokal. Alle Zahlen sind reproduzierbar aus
 `src/`. Die Hypothesen mit ihren Registrierungs-Commits und Ergebnissen stehen in `hypotheses.md`,
 die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `baseline_report.md`.
 
@@ -58,6 +58,15 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
     Wortlängen sind zu schmal.
   - h2, Starrheit und Längen sind über die Voynich-Inventare teilweise eingebaut, und die
     Rangzuordnung ist nicht besser als Zufall. Der Befund betrifft den Bauplan, keine Lesung.
+- **Iteration 9 (nicht eingebaute Befunde, H-130/H-131):**
+  - Verse in Slot-Silbenschrift zeigen die Zeilengebundenheit (R 0,01–0,02; Voynich 0,06).
+  - Sanskrit-Epik zeigt auch die Ähnlichkeit zur Zeile darüber, im Klartext so stark wie Voynich
+    (Effekt −0,024 gegen −0,022) und in der Silbenschrift abgeschwächt (−0,011, z = −14). Lateinische
+    Lehrverse zeigen sie nicht; der Effekt hängt an der Textsorte.
+  - Die Wortgrenzen-Abhängigkeit verfehlt die Schwelle knapp (0,142 gegen 0,144).
+  - **Stand:** Formelhafter Verstext in einer Silbenschrift mit fester Zeichenreihenfolge ist mit vier
+    Voynich-Befunden zugleich verträglich. Wortlängen, Starrheit und Label-Grammatik passen nicht
+    oder sind ungeprüft. Eine Zuordnung Laut → Zeichen gibt es nicht.
 - **Nicht ausgeschlossen:**
   - eine **unbekannte Sprache mit kleinem Lautinventar, in Vers- oder Eintragsform**, buchstaben- oder
     lautweise notiert. Kein getesteter Text trifft aber alle Kennzahlen zugleich; die Positionsstarrheit
@@ -100,8 +109,8 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
   - Opus liest blind 19 % Zeichen falsch, gegenüber 1–2 % zwischen menschlichen Transkribenten.
 - **Vergleichskorpora:** acht mittelalterliche Prosatexte, Latein mit Kräuter- und Medizinbezug, dazu
   ein lateinisches Korpus mit echten Handschrift-Abkürzungen. Dazu 15 synthetische Texte.
-- **Hypothesen:** 41 registriert (H-001/002, H-010…017, H-040…044, H-050/051, H-061…067, H-070,
-  H-072, H-073, H-080…083, H-090…092, H-100…102, H-110, H-120, R-1, R-2),
+- **Hypothesen:** 43 registriert (H-001/002, H-010…017, H-040…044, H-050/051, H-061…067, H-070,
+  H-072, H-073, H-080…083, H-090…092, H-100…102, H-110, H-120, H-130, H-131, R-1, R-2),
   jede vor ihrem Test committet. Ausschluss nur, wenn der Voynich-Wert in **allen 6
   Tokenisierungs- und Komma-Varianten** mehr als 3σ außerhalb der Familienhülle liegt, auf Exploration
   **und** Holdout.
@@ -187,6 +196,12 @@ die Originalverfahren:
    Dazu dieselbe Konstruktion mit einem Slot-Inventar aus dem **Explorationsteil** gegen Kennzahlen,
    die nicht eingebaut sind: Zeilengebundenheit R mit Versen, Label-Grammatik, Ähnlichkeit zur Zeile
    darüber. Außerdem Wortlängen über mehrsilbige Wörter (nicht jede Silbe ein Wort).
+   *(Iteration 9, H-130/H-131)* Zeilengebundenheit und Ähnlichkeit zur Zeile darüber sind mit
+   formelhaftem Verstext verträglich. **Nächste Schritte:**
+   - Label-Grammatik (H-040) am selben Bauplan prüfen;
+   - einen europäischen formelhaften Text des 15. Jh. beschaffen (Litanei, Segen, Rezeptformeln),
+     statt Sanskrit;
+   - eine Wortlängen-Regel nur testen, wenn sie ohne freie Stellgröße auskommt.
 6. **F-05 und F-06** (Fable): Wortfolge-Asymmetrie gegen Vergleichskorpora und Zeilenumbruch ohne
    Wortumbruch-Logik, kalibriert an echten Handschriftzeilen.
 7. **Slot-erhaltendes Kopieren** (Nachfolger von H-050/H-051).
@@ -275,5 +290,6 @@ mit großen Abständen (h2, Längenstreuung) und Strukturbefunde mit z > 5 auf d
 | Iteration 6 (Sanskrit-Download, H-100…102) | lokal | – | – |
 | Iteration 7 (H-110) | lokal | – | – |
 | Iteration 8 (H-120) | lokal | – | – |
+| Iteration 9 (H-130, H-131) | lokal | – | – |
 
 Rechenläufe (Permutationen, Bootstraps) liefen lokal.

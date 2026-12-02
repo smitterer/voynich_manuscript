@@ -1213,3 +1213,51 @@ wäre Anpassung an sd_len, kein Test.
 - **Lesart vorab:** Hält H-130, aber H-131 nicht, dann erklärt „Verse in Slot-Silbenschrift“ die
   Zeilengrenze, aber nicht die Ähnlichkeit benachbarter Zeilen. Dafür bräuchte es einen Klartext mit
   Wiederholung von Zeile zu Zeile (Liste, Formel, Litanei) oder einen Schreibprozess.
+
+## Ergebnisse Iteration 9 (2026-12-02; `src/test_slot_lines.py`, `results/h130.json`)
+
+### H-130 P1 – hält; P2 – knapp falsifiziert
+| Text | Fassung | B_in | B_lb | R |
+|---|---|---:|---:|---:|
+| lat_verse | Klartext (Buchstaben) | 0,143 | 0,006 | 0,044 |
+| lat_verse | Slot-Silbenschrift T1 | 0,124 | 0,003 | 0,024 |
+| san_verse | Klartext (Buchstaben) | 0,702 | 0,000 | 0,000 |
+| san_verse | Slot-Silbenschrift T1 | 0,142 | 0,002 | 0,012 |
+| Voynich (EVA) | | 0,173 | 0,011 | 0,063 |
+
+- **P1 hält** für beide Texte (R ≤ 0,30 bei B_in ≥ 0,02). Alle 40 T2-Tabellen erfüllen P1 ebenfalls
+  (R 0,00–0,09). Die Zeilengebundenheit ist also eine Eigenschaft von Verstext und Bauplan, nicht der
+  Zuordnung.
+- **P2 ist falsifiziert, knapp:** san_verse erreicht B_in 0,1422 gegen die Schwelle 0,144. Die
+  T2-Tabellen streuen um diese Schwelle (san_verse 0,10–0,19, Median 0,15; lat_verse 0,08–0,20,
+  Median 0,14). Das Ergebnis ist ein Grenzfall, kein klarer Fehlschlag, bleibt aber nach der
+  registrierten Regel falsifiziert.
+- Die Silbenschrift senkt die Sandhi-Abhängigkeit des Sanskrit von 0,70 auf Voynich-Niveau.
+
+### H-131 – hält (Sanskrit), nicht für Latein
+| Text | Fassung | Effekt D = 1 | z |
+|---|---|---:|---:|
+| lat_verse | Klartext | −0,002 | −1,5 |
+| lat_verse | Slot-Silbenschrift T1 | −0,001 | −1,4 |
+| san_verse | Klartext | −0,024 | −15,4 |
+| san_verse | Slot-Silbenschrift T1 | −0,011 | −14,2 |
+| Voynich (Holdout) | | −0,022 | −4,8 |
+
+- Sanskrit-Epik zeigt die Ähnlichkeit zur Zeile darüber schon im Klartext, in der Stärke des
+  Voynich-Effekts. Die Silbenschrift erhält sie abgeschwächt. Ursache sind vermutlich die
+  Formelsprache und die Parallelismen der Epik (nicht geprüft).
+- Lateinische Lehrverse zeigen sie nicht. Der Effekt hängt also an der **Textsorte**, nicht am
+  Bauplan.
+- Die z-Werte sind nicht direkt vergleichbar: 3.000 Zeilen gegen den kleinen Voynich-Holdout.
+
+### Lesart
+- Ein formelhafter Verstext in Slot-Silbenschrift reproduziert jetzt vier Voynich-Befunde zugleich,
+  von denen zwei nicht eingebaut sind: h2 und Reihenfolge-Gewinn (eingebaut), dazu die
+  Zeilengebundenheit und die Ähnlichkeit zur Zeile darüber (nicht eingebaut). B_in liegt an der
+  Schwelle.
+- Offen bleiben die Wortlängen (zu schmal), die Starrheit (meist zu hoch) und die Label-Grammatik
+  (H-040, nicht geprüft).
+- Vorbehalte wie bei H-120: Inventare aus Voynich, Zuordnung nicht besser als Zufall, Sanskrit nur
+  als Vergleich des Mechanismus. Der Befund lautet: **Die Voynich-Signaturen sind mit formelhaftem
+  Verstext in einer Silbenschrift mit fester Zeichenreihenfolge verträglich.** Ein Beleg dafür, dass
+  es so ist, ist das nicht.
