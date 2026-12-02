@@ -75,6 +75,7 @@ Prüfsummen, Bereinigungsschritte, Vorbehalte) enthält `corpora/SOURCES.json`. 
 | yid_old | Altjiddisch, hebr. Schrift: *Chad Gadya* (15. Jh.) + Purimspiel (1697), nach Frakes 2004 (yi.wikisource) | überwiegend 1697 | 10.027 | Texte gemeinfrei; Edition urheberrechtlich, nur Forschung |
 | ita_north | *Libro per cuoco*, altvenezianisch (Frati 1899, Gloning) | spätes 14./15. Jh. | 13.215 | Text gemeinfrei; Digitalfassung nur nicht-kommerziell |
 | bar_early | Hans Schiltberger, *Reisebuch* (Langmantel 1885, de.wikisource) | um 1427–30 | 37.297 | Text gemeinfrei; Transkription CC BY-SA |
+| san_verse | *Mahābhārata*, Bhīṣmaparvan (mit Bhagavadgītā), Pune-Edition, GRETIL IAST, Halbvers je Zeile | 3. Jh. v.–4. Jh. n. Chr. | 62.876 | E-Text © BORI 1999, nur Forschung |
 
 **Vorbehalte:**
 - Italienisch und Okzitanisch sind Übersetzungen aus dem Französischen.
@@ -82,6 +83,8 @@ Prüfsummen, Bereinigungsschritte, Vorbehalte) enthält `corpora/SOURCES.json`. 
 - Ces_old und lat_ger_mac enthalten OCR-Fehler.
 - Die Korpora aus Iteration 5 (lat_ger_mac, yid_old, ita_north, bar_early) weichen von der
   Registrierung in H-090 ab: Spiel statt Rezepttext, und das Altjiddische stammt überwiegend aus 1697.
+- san_verse (Iteration 6) dient nur dem Vergleich des Mechanismus (geschriebenes Sandhi). Die
+  Wortabstände sind editorisch, Handschriften schreiben durchgehend.
 - lat_abbr besteht aus Seitenproben, nicht aus fortlaufendem Text. Am Zeilenende getrennte Wörter
   sind nicht zusammengefügt.
 - Die Wortnormalisierung (`synth.normalise_word`) behält Buchstaben, Kombinationszeichen,

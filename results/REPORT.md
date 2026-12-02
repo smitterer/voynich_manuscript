@@ -1,6 +1,6 @@
 # Voynich-Manuskript (Beinecke MS 408) – Abschlussbericht des Analyse-Frameworks
 
-Stand 2026-12-02, nach Iteration 5. Repository `~/dev/voynich`, nur lokal. Alle Zahlen sind reproduzierbar aus
+Stand 2026-12-02, nach Iteration 6. Repository `~/dev/voynich`, nur lokal. Alle Zahlen sind reproduzierbar aus
 `src/`. Die Hypothesen mit ihren Registrierungs-Commits und Ergebnissen stehen in `hypotheses.md`,
 die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `baseline_report.md`.
 
@@ -32,6 +32,17 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
   - Selbst wenn h2, Starrheit und Wortlängen über den Voynich-Wortschatz eingebaut sind, fehlt die
     Wortgrenzen-Abhängigkeit vollständig (B_in 0,01–0,04 gegen 0,17, −15σ).
   - Willkürliche Codes erzeugen sie auf keiner Ebene: Buchstabe, Silbe, Wort.
+- **Iteration 6 (lautgetreue Wortränder, Sandhi):**
+  - **Die Wortgrenzen-Abhängigkeit ist kein Argument gegen Sprache.** Sanskrit mit geschriebenem
+    Sandhi zeigt sie viermal stärker als Voynich (B_in 0,70) und reißt am Halbvers-Umbruch vollständig
+    ab (R = 0,0003; Voynich 0,06–0,08; H-101/H-102, auch gegen den Holdout).
+  - Altvenezianisch erreicht Voynichs Stärke annähernd, auch ohne Sandhi-Schrift (Median 0,157 über
+    10 Umbrüche).
+  - Eine Notation mit lautgetreuen Rändern erhält die Abhängigkeit, Zuordnungen je Wort zerstören sie
+    (H-100, Kontrolle K). Alle fünf Kennzahlen zugleich trifft sie trotzdem nicht: h2 und Starrheit
+    bleiben weit weg.
+  - **Härtester offener Befund:** Kein Text und keine Notation erreicht zugleich h2 ≈ 2,1 und
+    Positionsstarrheit ≈ 0,19.
 - **Nicht ausgeschlossen:**
   - eine **unbekannte Sprache mit kleinem Lautinventar, in Vers- oder Eintragsform**, buchstaben- oder
     lautweise notiert. Kein getesteter Text trifft aber alle Kennzahlen zugleich; die Positionsstarrheit
@@ -46,7 +57,8 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
      Zusammenschreibung erklären das nicht.
   2. Die letzte Glyphe eines Worts bestimmt stark die erste des nächsten (0,19 bit Überschuss).
      Diese Abhängigkeit **endet am Zeilenumbruch**. In echten lateinischen Handschriftzeilen läuft sie
-     dagegen zu 75 % weiter (H-073). Die Zeilengebundenheit ist ein Voynich-Spezifikum.
+     dagegen zu 75 % weiter (H-073). Gegenüber lateinischer Prosa ist das spezifisch; Sanskrit-Verse
+     mit Sandhi zeigen dasselbe Muster noch ausgeprägter (H-102).
   3. Wörter ähneln denen der Zeile direkt darüber, abklingend über etwa drei Zeilen.
   4. Die Wortform hängt auch in der Zeilenmitte von der Position ab (`sh`- links, `d`- rechts häufiger).
   5. Die erste Absatzzeile ist durchgehend `p`/`f`-reich und `k`/`t`-arm.
@@ -73,8 +85,8 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
   - Opus liest blind 19 % Zeichen falsch, gegenüber 1–2 % zwischen menschlichen Transkribenten.
 - **Vergleichskorpora:** acht mittelalterliche Prosatexte, Latein mit Kräuter- und Medizinbezug, dazu
   ein lateinisches Korpus mit echten Handschrift-Abkürzungen. Dazu 15 synthetische Texte.
-- **Hypothesen:** 36 registriert (H-001/002, H-010…017, H-040…044, H-050/051, H-061…067, H-070,
-  H-072, H-073, H-080…083, H-090…092, R-1, R-2),
+- **Hypothesen:** 39 registriert (H-001/002, H-010…017, H-040…044, H-050/051, H-061…067, H-070,
+  H-072, H-073, H-080…083, H-090…092, H-100…102, R-1, R-2),
   jede vor ihrem Test committet. Ausschluss nur, wenn der Voynich-Wert in **allen 6
   Tokenisierungs- und Komma-Varianten** mehr als 3σ außerhalb der Familienhülle liegt, auf Exploration
   **und** Holdout.
@@ -93,6 +105,7 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
 | Regionale/Misch-Sprachen 15. Jh., buchstabenweise (4 Texte, H-090) | h2 | 2,98–3,24: 16,6–31,7σ | 10,7–18,2σ |
 | Silbennotation, Glyphengruppe je Silbe (10 Klartexte, H-091) | 5 Kennzahlen zugleich | bestes 56σ | – (Vorhersage schon auf Exploration falsch) |
 | Silbe = Voynich-Wort (10 Klartexte, H-092) | 5 Kennzahlen zugleich, tragend B_in | bestes 11,6σ | – |
+| Lautgetreue Ränder + Voynich-Inneres (14 Klartexte, H-100) | 5 Kennzahlen zugleich, tragend h2 | bestes 11,7σ | – |
 
 **Reichweite:**
 - Die Aussage gilt für die acht getesteten Sprachen und für Sprachen mit ähnlicher Buchstabenstatistik.
@@ -115,7 +128,7 @@ die Originalverfahren:
 |---|---|---|
 | Abkürzungssystem | Wortgrenzen-MI in echten Handschriften bis 0,16, also innerhalb | Hinweise dagegen nicht registriert: h2 3,05–3,83 gegenüber 2,1–2,5; keine Zeilengebundenheit (H-073). Eine neue, blinde Prüfung bräuchte einen **zweiten, ungesehenen** Abkürzungskorpus |
 | Kunstsprache | nicht getestet | keine Generatorvorstellung mit wenigen Freiheitsgraden |
-| Syllabische Notation | zwei einfache Varianten falsifiziert (H-091/092) | Varianten mit lautgetreuen Wortenden sind nicht getestet |
+| Syllabische Notation | drei einfache Varianten falsifiziert (H-091/092/100) | erhält die Ränder (H-100), verfehlt h2 und Starrheit; keine Variante mit regelhaftem Wortinneren getestet |
 | Zustandsbehaftete Chiffre | nicht getestet | – |
 | Bedeutungsloser Text anderer Bauart | nicht ausgeschlossen | getestete Generatoren zu einfach |
 | Mischform (Labels anders notiert) | **gestützt** durch H-040 | Mechanismus unbekannt |
@@ -144,12 +157,14 @@ die Originalverfahren:
    Notationssysteme, bei denen die Wortgrenze innerhalb der Zeile keine Sprachgrenze ist. Ein solcher
    Test muss die Zeilenrücksetzung **und** h2, Starrheit sowie sd_len zugleich treffen.
    *(Gegenprobe H-073 erledigt: Echte Handschriftzeilen zeigen keine Zeilengebundenheit.)*
-5. **Lautnahe Wortränder** *(neu, aus Iteration 5, noch nicht registriert)*:
-   - Alle Codes mit beliebiger Zuordnungstabelle verlieren die Wortgrenzen-Abhängigkeit.
-   - Unter den natürlichen Texten hat das Altvenezianische mit seinen vokalischen Auslauten das
-     höchste B_in (0,14).
-   - Prüfen ließe sich das mit Zuordnungen, die Wortanfang und Wortende lautgetreu lassen und nur das
-     Innere verschlüsseln. Dazu B_in, h2 und die Starrheit, gegen Zufallszuordnungen kalibriert.
+5. *(erledigt, H-100–H-102)* **Lautnahe Wortränder:** bestätigt als Quelle der Wortgrenzen-
+   Abhängigkeit, Sandhi-Verse reproduzieren auch die Zeilengebundenheit.
+   **Nächster Schritt:** h2 ≈ 2,1 zusammen mit Starrheit ≈ 0,19 erklären. Kandidaten:
+   - eine Schrift, die Silben oder Laute in **feste Positionsklassen** schreibt (Silbenschrift mit
+     Slot-Grammatik);
+   - eine stark flektierende Sprache mit wenigen Endungen;
+   - Sanskrit-artige Verse in einer Notation mit kleinem Inventar.
+   Jeweils mit lautgetreuen Rändern und gegen dieselben fünf Kennzahlen.
 6. **F-05 und F-06** (Fable): Wortfolge-Asymmetrie gegen Vergleichskorpora und Zeilenumbruch ohne
    Wortumbruch-Logik, kalibriert an echten Handschriftzeilen.
 7. **Slot-erhaltendes Kopieren** (Nachfolger von H-050/H-051).
@@ -174,6 +189,8 @@ die Originalverfahren:
 | Holdout-Design v1 | – | hätte einzigartige Schichten (Rosetten) komplett entzogen; vor jeder Kennzahl korrigiert |
 | H-010 (Reichweite) | „natürliche Sprache ausgeschlossen“ über h2 | gilt nicht für Sprachen mit kleinem Lautinventar (Hawaiianisch h2 2,59, H-082) |
 | Iteration 3/4 | Zeilengebundenheit als Argument gegen Sprache | Verse zeigen sie ebenso (H-081) |
+| H-090/Iteration 6 | „Natürliche Texte erreichen in Buchstaben höchstens B_in 0,14“ (Vorab-Angabe der Registrierung) | Einzelwerte aus je einem Zeilenumbruch. Über 10 Umbrüche liegt Altvenezianisch bei 0,139–0,170 (Median 0,157) und damit nahe Voynich |
+| Iteration 3–5 | Wortgrenzen-Abhängigkeit als Voynich-Spezifikum, das gegen Sprache spricht | Sandhi-Verse zeigen sie stärker und mit schärferem Zeilenabriss (H-101/H-102) |
 | H-092 | Silbe = Wort trifft h2, Starrheit, Wortlänge fast (T2-Median 2,1 / 0,18 / 5,3) | eingebaut über den übernommenen Voynich-Wortschatz; der eine unabhängige Prüfwert B_in liegt −15σ daneben |
 
 **Muster:** Jeder große Effekt, der nur gegen ein naives Permutations-Nullmodell stand, ist bei einem
@@ -233,5 +250,6 @@ mit großen Abständen (h2, Längenstreuung) und Strukturbefunde mit z > 5 auf d
 | Korpusbeschaffung, Recherche | Opus 5.5 (Subagenten) | 0,5 Mio. | 2–3 US-$ |
 | Korpusbeschaffung Iteration 5 (4 Texte) | Opus 5.5 (Subagent) | nicht genau erfasst, ca. 0,1–0,2 Mio. | ca. 1–2 US-$ |
 | Iteration 5 (H-090…092) | lokal | – | – |
+| Iteration 6 (Sanskrit-Download, H-100…102) | lokal | – | – |
 
 Rechenläufe (Permutationen, Bootstraps) liefen lokal.

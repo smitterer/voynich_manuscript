@@ -921,3 +921,66 @@ an der Wortgrenze festhält: Sanskrit mit geschriebenem Sandhi. Wie Hawaiianisch
   `test_linebreak.ratio`).
 - **Vorhersage:** B_in ≥ 0,144 (H-101) **und** R ≤ 0,5.
 - **Falsifikation:** eine der beiden Bedingungen verfehlt.
+
+## Ergebnisse Iteration 6 (2026-12-02; `src/test_edges.py`, `results/h100*.{csv,json}`, `results/h101.json`)
+
+Korpus `san_verse`: Mahābhārata, Bhīṣmaparvan (Buch 6, mit Bhagavadgītā), Pune-Edition, GRETIL IAST;
+62.876 Wörter, 11.199 Halbvers-Zeilen, 117 Kapitel. Nur für Forschung (BORI ©).
+
+### H-101 – Vorhersage hält, auch gegen den Holdout
+- B_in(san_verse), Buchstaben auf echten Halbvers-Zeilen: **0,702** (Kapitel-Bootstrap σ 0,007).
+  Schwelle Exploration 0,144, Holdout 0,126. Voynich: 0,17 (Exploration), 0,19 (Holdout).
+- Mit IAST-Digraphen als Einheit 0,712; auf Pseudo-Zeilen 0,56 (10 Umbrüche: 0,558–0,569).
+- Geschriebenes Sandhi erzeugt also eine Wortgrenzen-Abhängigkeit, die **viermal stärker** ist als
+  Voynichs. Voynichs Wert ist für eine Schrift mit Sandhi eher klein.
+- Die anderen Kennzahlen sind weit von Voynich entfernt (Pseudo-Zeilen, erste 28.566 Wörter): h2 3,38,
+  Starrheit 0,06, sd_len 3,73, Ø Länge 7,2.
+
+### H-102 – Vorhersage hält
+- R = B_lb / B_in = **0,0003** (B_lb 0,0002 über 11.082 Halbvers-Übergänge).
+- Die Abhängigkeit endet am Halbvers-Umbruch **vollständig**, schärfer als bei Voynich (R 0,06–0,08).
+- Damit ist die Signatur aus H-062/H-063 – starke Wortgrenzen-Abhängigkeit innerhalb der Zeile, die am
+  Zeilenumbruch abreißt – erstmals in einem **natürlichen** Text reproduziert, und zwar durch einen
+  bekannten Mechanismus: Lautverschmelzung über die Wortgrenze, die die Schrift festhält, und keine
+  Verschmelzung am Versende.
+
+### H-100 – falsifiziert (keine T1-Instanz besteht)
+- T1 max|z| 47–80 über alle 14 Klartexte. T2 ist nicht besser: bestes Seed 11,7σ (Hawaiianisch),
+  kein Seed besteht.
+- **Was die Konstruktion erhält – wie beabsichtigt:**
+  - B_in(T1) ≈ B_in(Klartext), zum Beispiel ita_north 0,158 gegen 0,170, lat_verse 0,142 gegen
+    0,142, san_verse 0,543 gegen 0,558.
+  - Die Kontrolle K (Ränder je Worttyp, nicht je Buchstabe) fällt auf 0,000–0,035. T1 liegt bei
+    jedem Klartext über dem 95. Perzentil von K.
+  - **Damit ist belegt:** Die Wortgrenzen-Abhängigkeit kommt von den lautgetreuen Rändern und
+    verschwindet bei jeder Zuordnung je Wort.
+- **Woran sie scheitert:**
+  - h2 ist zu hoch (2,44–3,24 gegen 2,10; +24…+80σ), weil die Innentabelle je Typ Voynichs
+    Glyphenfolgen-Regeln über die Ränder hinweg bricht.
+  - Die Starrheit ist zu niedrig (0,09–0,17 gegen 0,19). Einzige Ausnahme ist Hawaiianisch mit 0,23.
+- B_in allein trifft bei ita_north (z −1,6) und knapp nicht bei lat_verse (−3,2).
+
+### Korrektur einer Vorab-Angabe (Regel 3: kein Einzelsample)
+- Die Registrierung nannte als bekannt „natürliche Texte in Buchstaben B_in 0,04–0,14“. Das waren
+  Einzelwerte aus je einem Pseudo-Zeilen-Umbruch.
+- Über 10 Umbrüche (post hoc, nur beschreibend):
+
+  | Text | B_in min | Median | max |
+  |---|---:|---:|---:|
+  | ita_north | 0,139 | 0,157 | 0,170 |
+  | lat_verse | 0,136 | 0,140 | 0,147 |
+  | pro | 0,092 | 0,097 | 0,101 |
+
+- Altvenezianisch erreicht Voynichs B_in also schon ohne Sandhi-Schrift annähernd (−1,6σ im Median).
+  Die Aussage „Voynichs Wortgrenzen-Abhängigkeit liegt über jeder natürlichen Buchstabenschrift“ wäre
+  falsch gewesen.
+
+### Gemeinsame Lesart (nicht registriert)
+- Die Wortgrenzen-Abhängigkeit aus Iteration 3 ist **kein** Argument gegen Sprache.
+  - Natürliche Sprache mit vokalischen Auslauten (Venezianisch) erreicht sie in der Stärke.
+  - Sandhi-Schrift mit Versen erreicht sie in Stärke **und** Zeilengebundenheit, sogar übertroffen.
+- Verschlüsselungen mit Tabelle je Wort (Naibbe, Codebuch, Silbe = Wort) bleiben ausgeschlossen, weil
+  sie sie zerstören.
+- Was keine getestete Sprache und keine Notation zugleich trifft: **h2 ≈ 2,1 zusammen mit Starrheit
+  ≈ 0,19**. Das ist jetzt der härteste offene Befund. Die Wortränder sehen nach Lauten aus, das
+  Wortinnere ist regelhafter, als es eine Sprache in Buchstaben je zeigt.

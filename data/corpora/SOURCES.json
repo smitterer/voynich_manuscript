@@ -1471,6 +1471,45 @@
       "char_count": 513362
     },
     {
+      "language": "Sanskrit (epic), IAST transliteration, sandhi applied (samhita text)",
+      "title": "Mahabharata, Bhismaparvan (book 6, chapters 1-117, incl. Bhagavadgita 23-40), verse half-lines only",
+      "author": "anonymous (epic tradition; attributed to Vyasa)",
+      "date_composed": "c. 3rd c. BCE - 4th c. CE (epic layers)",
+      "edition": "Critical edition, Bhandarkar Oriental Research Institute (Pune 1933-66); electronic text (C) BORI 1999, entered by M. Tokunaga et al., revised by J. Smith; GRETIL Unicode version mbh_06_u.htm",
+      "source_urls": [
+        "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_06_u.htm"
+      ],
+      "licence": "Electronic text (C) BORI 1999; GRETIL: 'for reference purposes only, copyright and terms of usage as for source file' -- research use only, not redistributed beyond this local repository",
+      "prose_or_verse": "verse (mostly sloka, some tristubh), epic narrative and didactic",
+      "line_unit": "one half-verse per output line (GRETIL suffixes a, c, e)",
+      "pages_file": "data/corpora/san_verse_pages.tsv",
+      "page_id_meaning": "chapter (adhyaya) of book 6, 'mbh06_<nnn>'",
+      "page_count": 117,
+      "line_count": 11199,
+      "cleaning_steps": [
+        "HTML tags removed, entities unescaped",
+        "kept only lines '06,ccc.vvv[a|c|e]<TAB>text' (half-verses); dropped speaker lines without suffix and star-passage insertions ('d@...')",
+        "dandas, punctuation and numbers replaced by spaces; avagraha (') kept in the text but dropped by synth.normalise_word",
+        "NFC, whitespace collapsed",
+        "page mapping written to data/corpora/san_verse_pages.tsv, verified identical in line sequence to data/corpora/san_verse.txt"
+      ],
+      "caveats": [
+        "word spacing is editorial: Devanagari manuscripts write continuously; the IAST edition separates words where sandhi does not fuse them",
+        "accents dropped by GRETIL; compounds written as one word",
+        "mechanism comparison only (written sandhi), no claim about the origin of MS 408",
+        "the BORI electronic text is copyrighted; research use only"
+      ],
+      "code": "san_verse",
+      "file": "data/corpora/san_verse.txt",
+      "retrieved": "2026-12-02",
+      "raw_files": {
+        "data/raw/corpora/san_verse/raw/mbh_06_u.htm": "b4c0df2b3187a0d638b0581df4378af13ca7d1ea7c89abe0aa2510bfbb82e6fd"
+      },
+      "clean_sha256": "1df11c78bd7bcb8ca23fd636f2b94ddfa50fc8e6ad5ee20031959bbb55668d3a",
+      "word_count": 62876,
+      "char_count": 520000
+    },
+    {
       "language": "Old/early Western Yiddish (Judeo-German) in Hebrew script, unvocalised",
       "title": "Chad Gadya (Yiddish version, 15th-c. manuscript) + Ayn sheyn purim shpil (Purim play, manuscript of 1697)",
       "author": "anonymous (both)",

@@ -507,3 +507,68 @@ def syllable_words(words, mode="rank", seed=0, n_out=None):
         code = {s: vt[pick[i % k]] for i, s in enumerate(types)}
     out = [list(code[s]) for s in sylls]
     return out[:n_out] if n_out else out
+
+
+# ---------------------------------------------------------------- Iteration 6 (H-100, 0d6b36e)
+
+@lru_cache(None)
+def _voynich_edges():
+    """Initial unit, interior (unit tuple, may be empty) and final unit of Voynich exploration
+    words with >= 2 units (EVA, ',' as word break), each ordered by frequency."""
+    import voy_text
+    t = voy_text.build("eva", comma_is_space=True)
+    a, i, e = Counter(), Counter(), Counter()
+    for w in t.words:
+        if len(w) < 2:
+            continue
+        a[w[0]] += 1
+        i[tuple(w[1:-1])] += 1
+        e[w[-1]] += 1
+
+    def inv(c):
+        items = c.most_common()
+        return tuple(x for x, _ in items), np.array([v for _, v in items], float)
+    return inv(a), inv(i), inv(e)
+
+
+def _table(keys, inv, freqs, how, r):
+    if how == "rank":
+        return {k: inv[j % len(inv)] for j, k in enumerate(keys)}
+    if how == "perm":                       # same rank positions, randomly permuted
+        pos = [j % len(inv) for j in range(len(keys))]
+        r.shuffle(pos)
+        return {k: inv[p] for k, p in zip(keys, pos)}
+    if how == "weighted":                   # injective draw weighted by inventory frequency
+        k = min(len(keys), len(inv))
+        pick = r.choice(len(inv), size=k, replace=False, p=freqs / freqs.sum())
+        return {key: inv[pick[j % k]] for j, key in enumerate(keys)}
+    raise ValueError(how)
+
+
+def edge_faithful(words, mode="rank", seed=0):
+    """H-100: word -> A(first letter) + I(interior type) + E(last letter); one-letter word x ->
+    A(x) + E(x). mode 'rank' (T1), 'random' (T2: A/E permuted ranks, I weighted draw) or
+    'control' (K: A/E fixed per plaintext word TYPE, weighted draw; I as T1)."""
+    (A, fa), (I, fi), (E, fe) = _voynich_edges()
+    r = np.random.default_rng(seed)
+    ranked = lambda c: [x for x, _ in c.most_common()]  # noqa: E731
+    inner = _table(ranked(Counter(tuple(w[1:-1]) for w in words if len(w) >= 2)), I, fi,
+                   "weighted" if mode == "random" else "rank", r)
+    if mode == "control":
+        types = ranked(Counter(tuple(w) for w in words))
+        pa, pe = fa / fa.sum(), fe / fe.sum()
+        ea = {t: A[j] for t, j in zip(types, r.choice(len(A), size=len(types), p=pa))}
+        ee = {t: E[j] for t, j in zip(types, r.choice(len(E), size=len(types), p=pe))}
+        first = lambda w: ea[tuple(w)]  # noqa: E731
+        last = lambda w: ee[tuple(w)]   # noqa: E731
+    else:
+        how = "perm" if mode == "random" else "rank"
+        ta = _table(ranked(Counter(w[0] for w in words)), A, fa, how, r)
+        te = _table(ranked(Counter(w[-1] for w in words)), E, fe, how, r)
+        first = lambda w: ta[w[0]]   # noqa: E731
+        last = lambda w: te[w[-1]]   # noqa: E731
+    out = []
+    for w in words:
+        mid = list(inner[tuple(w[1:-1])]) if len(w) >= 2 else []
+        out.append([first(w)] + mid + [last(w)])
+    return out
