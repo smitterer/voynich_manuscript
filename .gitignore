@@ -6,3 +6,4 @@ data/raw/Voynich_Manuscript.pdf
 data/pages/
 data/iiif_images/
 figures/contact/
+data/*.parquet

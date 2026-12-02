@@ -10,12 +10,14 @@ from __future__ import annotations
 
 import json
 import re
+import sys
 from pathlib import Path
 
 import pandas as pd
 
-from ivtff import parse
-from voytok import join, units
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from ivtff import parse  # noqa: E402
+from voytok import join, units  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 TRANSLIT = ROOT / "data/raw/translit"

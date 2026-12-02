@@ -1,0 +1,7 @@
+translit,alphabet,zl_loci,common_loci,coverage,low_similarity_loci,zl_chars,cer,cer_excl_unreadable,unmapped_chars,boundary_agree_certain,boundary_agree_uncertain,boundary_agree_drawing
+RF,Eva-,4392,4392,1.0,7,161647,0.0152,0.0144,29,0.9993,0.6108,1.0
+IT,EvaT,4392,4228,0.9627,11,158991,0.0203,0.0185,0,0.9918,0.6306,1.0
+VT,EvaT,4392,4222,0.9613,8,158985,0.0204,0.0191,0,0.9904,0.6311,1.0
+GC,v101,4392,4376,0.9964,9,161520,0.0198,0.0181,53,0.9957,0.8541,0.9983
+FG,FSG-,4392,3295,0.7502,27,140121,0.0377,0.0356,0,0.9734,0.5402,0.9927
+CD,Curr,4392,1763,0.4014,3,65036,0.0273,0.0254,0,0.9766,0.4736,0.9868

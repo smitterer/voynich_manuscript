@@ -14,7 +14,16 @@
 | `raw/IVTFF_format.pdf` | https://www.voynich.nu/software/ivtt/IVTFF_format.pdf | 2.0 (Feb. 2023) | Format-Spezifikation |
 | `raw/iiif/manifest_2002046.json` | https://collections.library.yale.edu/manifests/2002046 | abgerufen 2026-12-02 | offizielle Folio-Labels je Bild (213 Canvases) |
 
-Prüfsummen: `raw/translit/SHA256SUMS`.
+| `raw/bitrans/*.bit` | https://www.voynich.nu/software/bitrans/ | abgerufen 2026-12-02 | Alphabet-Umrechnungstabellen (Curr/FSG/v101/ext. Eva → Basis-EVA) |
+| (nicht im Repo) Davis, Keynote | https://ceur-ws.org/Vol-3313/keynote2.pdf | abgerufen 2026-12-02 | Beleg für die Schreiberzuordnung, siehe `results/hands_verification.md` |
+
+Prüfsummen: `raw/translit/SHA256SUMS`, `raw/bitrans/SHA256SUMS`.
+
+## Abgeleitete Daten (nicht im Git, mit `src/build_corpus.py` neu erzeugbar)
+
+- `corpus.parquet`: ZL, eine Zeile pro Wort, mit Metadaten und Holdout-Flag
+- `lines.parquet`: alle 7 Transliterationen, eine Zeile pro Locus (für die Konkordanz)
+- `holdout.json`: **im Git**, fixiert in Commit `cb024ac`
 
 ## Seitenbilder (`pages/`, nicht im Git)
 

@@ -3,7 +3,7 @@
 Status: [x] erledigt · [~] läuft · [ ] offen. Nach jeder Phase: Zusammenfassung, dann OK abwarten.
 
 - [x] **Phase 0 – Setup**: uv-Umgebung, PDF, Transliterationen, Seitenbilder, Folio-Zuordnung
-- [ ] **Phase 1 – Korpus**: Holdout abtrennen, IVTFF-Parser → `data/corpus.parquet`, Hände (Davis) verifizieren,
+- [x] **Phase 1 – Korpus**: Holdout abtrennen, IVTFF-Parser → `data/corpus.parquet`, Hände (Davis) verifizieren,
       zwei Tokenisierungen, Konkordanz der Transliterationen
 - [ ] **Phase 2 – Folio-Tagger (Haiku)**: `.claude/agents/folio-tagger.md`, JSON-Schema, Batches,
       Transliterations-Stichprobe (vorher Kostenschätzung)
