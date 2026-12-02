@@ -1,0 +1,27 @@
+scheme  comma_split      B  sigma
+   eva         True 0.1735 0.0097
+   eva        False 0.1376 0.0082
+ glyph         True 0.1794 0.0102
+ glyph        False 0.1403 0.0089
+glyph2         True 0.1801 0.0102
+glyph2        False 0.1409 0.0088
+            family  n  env_max_eva  env_max_glyph  env_max_glyph2  min_sigma_above  excluded
+     H-010 natural  8       0.0995         0.0995          0.0995           4.5905      True
+H-011 substitution  8       0.0977         0.0977          0.0977           4.7987      True
+H-012 abbreviation  3       0.1575         0.1575          0.1575          -2.4330     False
+  H-013 homophonic 48       0.0913         0.0913          0.0913           5.5208      True
+     H-014 verbose 16       0.0830         0.0992          0.1051           4.0568      True
+      H-015 naibbe 24       0.0051         0.0112          0.0111          14.5368      True
+     H-016 anagram 32       0.0627         0.0627          0.0627           8.7321      True
+    H-017 codebook 16       0.0230         0.0261          0.0285          12.7421      True
+                     B_eva         B_glyph         B_glyph2        
+                       min     max     min     max      min     max
+family                                                             
+H-010 natural       0.0396  0.0995  0.0396  0.0995   0.0396  0.0995
+H-011 substitution  0.0386  0.0977  0.0386  0.0977   0.0386  0.0977
+H-012 abbreviation  0.0810  0.1575  0.0810  0.1575   0.0810  0.1575
+H-013 homophonic    0.0125  0.0913  0.0125  0.0913   0.0125  0.0913
+H-014 verbose       0.0060  0.0830  0.0102  0.0992   0.0107  0.1051
+H-015 naibbe       -0.0008  0.0051 -0.0015  0.0112  -0.0018  0.0111
+H-016 anagram      -0.0018  0.0627 -0.0018  0.0627  -0.0018  0.0627
+H-017 codebook     -0.0008  0.0230 -0.0027  0.0261  -0.0022  0.0285

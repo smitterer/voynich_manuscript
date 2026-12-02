@@ -552,3 +552,36 @@ deshalb nicht nachträglich zum Kriterium gemacht. Kandidat für eine neue, vora
 - Falsifikation: B > 0,02 bit (p < 0,01) **und** B_LB < 50 % von B. Dann ist die Zeilengebundenheit eine
   allgemeine Eigenschaft von Handschriftzeilen, etwa durch Abkürzungen am Zeilenende, und kein
   Voynich-Spezifikum.
+
+## Ergebnisse Iteration 3 (2026-12-02)
+
+### H-070 (`src/test_boundary.py [--holdout]`, `results/boundary_*`)
+Voynich B (bit): Exploration 0,138–0,180 (σ ≈ 0,009), Holdout 0,157–0,197 (σ ≈ 0,024).
+
+| Familie | Hüllenmax. B (Expl.) | Abstand Expl. | Abstand Holdout | Urteil |
+|---|---:|---:|---:|---|
+| H-010 natürlich | 0,100 | 4,6σ | 1,4σ | nicht bestätigt |
+| H-011 Substitution | 0,098 | 4,8σ | 2,0σ | nicht bestätigt |
+| H-012 Abkürzungen | 0,158 | −2,4σ | −0,8σ | nicht ausgeschlossen |
+| H-013 homophon | 0,091 | 5,5σ | 1,8σ | nicht bestätigt |
+| H-014 Verbose | 0,083–0,105 | 4,1σ | 1,5σ | nicht bestätigt |
+| **H-015 Naibbe** | 0,005–0,011 | **14,5σ** | **5,6σ** | **ausgeschlossen (bestätigt)** |
+| **H-016 Anagramm** | 0,063 | **8,7σ** | **4,0σ** | **ausgeschlossen (bestätigt)** |
+| **H-017 Codebuch** | 0,023–0,029 | **12,7σ** | **5,5σ** | **ausgeschlossen (bestätigt)** |
+
+Familien, die jedes Chiffrewort unabhängig vom vorigen erzeugen (Naibbe, Codebuch) oder die Buchstaben
+im Wort umstellen (Anagramm), zerstören die Abhängigkeit zwischen Wortende und nächstem Wortanfang. Der
+Voynich-Text hat sie stark (≈ 0,14–0,20 bit), natürliche Prosa schwächer (0,04–0,12).
+
+### H-073 (`src/test_boundary.py --h073`, `results/h073.json`)
+lat_abbr, echte Handschriftzeilen, 69 Seiten: B innerhalb der Zeile 0,148 bit (p = 0,001, 33.502
+Paare), über Zeilenumbrüche 0,112 bit (4.624 Übergänge) = **75 %**. **H-073 nicht falsifiziert:** In
+echten lateinischen Handschriften läuft die Abhängigkeit über den Umbruch weiter. Im Voynich-Text
+(H-063) bricht sie ab (Holdout 0,015 bit gegen 0,195, ≈ 8 %). Die Zeilengebundenheit ist ein
+**Voynich-Spezifikum**.
+
+### Endstand der Klartext-Familien nach Iteration 3
+- Bestätigt ausgeschlossen: H-010, H-011, H-013 (h2); H-014 (sd_len); **H-015, H-016, H-017 (B)**.
+- Nicht ausgeschlossen: **H-012 Abkürzungssystem**. Hinweise dagegen, die nicht als
+  Kriterium registriert waren: h2 (3,05–3,83 gegenüber 2,1–2,5) und die fehlende Zeilengebundenheit
+  in echten Abkürzungs-Handschriften (H-073).
