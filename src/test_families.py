@@ -64,6 +64,7 @@ def specs():
     return out
 
 
+HOLDOUT = "--holdout" in sys.argv  # validation: Voynich = holdout only, instances truncated to its size
 MEDIAL = "--r1" in sys.argv  # R-1 robustness: line-medial pairs, position-stratified null
 
 
@@ -82,7 +83,7 @@ def measure(t: M.Text, n_perm: int, seed: int) -> dict:
 def run_instance(spec):
     fam, gen, lang, seed, param = spec
     rng = random.Random(1000 * seed + zlib.crc32(lang.encode()) % 997)  # hash() is salted per process
-    n = len(voy_text.build("eva").words)
+    n = len(voy_text.build("eva", only_holdout=HOLDOUT).words)
     ws = [list(w) for w in synth.load_words(lang)[:n]]
     if gen == "natural":
         out = ws
@@ -101,7 +102,7 @@ def run_instance(spec):
 
 
 def build_variant(scheme, comma):
-    return voy_text.build(scheme, comma_is_space=comma)
+    return voy_text.build(scheme, comma_is_space=comma, only_holdout=HOLDOUT)
 
 
 def run_voynich_point(v):
@@ -130,7 +131,7 @@ def main():
         inst = pd.DataFrame(list(ex.map(run_instance, specs())))
         vpt = pd.DataFrame(list(ex.map(run_voynich_point, VARIANTS)))
         boots = pd.DataFrame(list(ex.map(run_boot, [(v, b) for v in VARIANTS for b in range(N_BOOT)])))
-    sfx = "_r1" if MEDIAL else ""
+    sfx = ("_holdout" if HOLDOUT else "") + ("_r1" if MEDIAL else "")
     inst.to_csv(ROOT / f"results/families_instances{sfx}.csv", index=False)
     sig = boots.groupby(["scheme", "comma_split"])[["h2", "drep", "ded", "sd_len"]].std().add_prefix("sigma_")
     vpt = vpt.merge(sig, left_on=["scheme", "comma_split"], right_index=True)

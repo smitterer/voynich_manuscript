@@ -146,7 +146,7 @@ def main():
     print(json.dumps(out, indent=1, default=str))
 
 
-if __name__ == "__main__" and "--followup" not in sys.argv:
+if __name__ == "__main__" and "--followup" not in sys.argv and "--holdout" not in sys.argv:
     main()
 
 
@@ -211,8 +211,15 @@ def h044(df):
                 separable_share_par_mean=float(null.mean()), par_q95=q95, falsified=bool(obs <= q95))
 
 
-if __name__ == "__main__" and "--followup" in sys.argv:
+if __name__ == "__main__" and "--followup" in sys.argv and "--holdout" not in sys.argv:
     _df = corpus.load(include_holdout=False, clean_only=True)
     _out = {"H-043": h043(_df), "H-044": h044(_df)}
     (ROOT / "results/labels_followup.json").write_text(json.dumps(_out, indent=1, default=str))
+    print(json.dumps(_out, indent=1, default=str))
+
+
+if __name__ == "__main__" and "--holdout" in sys.argv:
+    _df = corpus.load(only_holdout=True, clean_only=True)
+    _out = {"H-040": h040(_df), "H-043": h043(_df)}
+    (ROOT / "results/labels_holdout.json").write_text(json.dumps(_out, indent=1, default=str))
     print(json.dumps(_out, indent=1, default=str))

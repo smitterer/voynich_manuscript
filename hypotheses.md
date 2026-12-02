@@ -358,3 +358,43 @@ Voynich-Referenz (EVA): h2 2,099 (σ 0,014), Starrheit 0,187 (σ 0,0016), sd_len
   99-%-Intervall. **H-043:** wie registriert, falls sich mindestens 5 seitenübergreifende Formen
   ergeben, sonst nicht aussagekräftig.
 - **H-050/H-051:** keine Validierung nötig, weil auf der Exploration bereits falsifiziert.
+
+# Holdout-Validierung – Ergebnisse (2026-12-02)
+
+Holdout: 18 Blätter, 6.297 Absatzwörter auf 40 Seiten.
+Skripte: `src/test_families.py --holdout [--r1]`, `src/test_h001.py --holdout [--h002]`,
+`src/test_labels.py --holdout`. Ausgaben: `results/*_holdout*`.
+
+**Voynich-Holdout-Werte** (EVA / Glyphen / GLYPH_V2; mit `,` getrennt):
+- h2: 2,14 / 2,45 / 2,53 (σ 0,03–0,04)
+- Δrep: +0,0010 (σ 0,0011), unter R-1 +0,0026 (σ 0,0016)
+- Δed: **−0,0023 / −0,0066 / −0,0095** (σ 0,004–0,005), unter R-1 **+0,0014 / −0,0038 / −0,0073**
+
+| Familie | Exploration | Holdout (Standard / R-1) | Gesamturteil |
+|---|---|---|---|
+| H-010 natürlich | falsifiziert | h2 12,9σ; Δrep 4,4σ / 3,7σ; Δed nicht | **bestätigt ausgeschlossen** |
+| H-011 Substitution | falsifiziert | wie H-010 | **bestätigt ausgeschlossen** |
+| H-012 Abkürzungen | falsifiziert | Δrep 6,3σ / 5,1σ; Δed nicht | **bestätigt ausgeschlossen** |
+| H-013 homophon | falsifiziert | h2 38σ; Δrep 0,9σ / 1,5σ; Δed nicht | **bestätigt ausgeschlossen (nur über h2)** |
+| H-014 Verbose | falsifiziert | Δrep 4,4σ / 3,7σ; sd_len 15,5σ; Δed nicht | **bestätigt ausgeschlossen** |
+| H-015 Naibbe | falsifiziert | Δrep 1,7σ / 2,1σ; Δed nicht | **nicht bestätigt → nicht ausgeschlossen** |
+| H-016 Anagramm | falsifiziert | Δrep 1,6σ / 1,9σ; Δed nicht | **nicht bestätigt → nicht ausgeschlossen** |
+| H-017 Codebuch | falsifiziert | Δrep 4,4σ / 3,7σ | **bestätigt ausgeschlossen** |
+
+**Korrektur der Phase-3/4-Darstellung:** Die erhöhte **Nachbarähnlichkeit (Δed < 0) repliziert auf
+dem Holdout nicht** zuverlässig. In EVA ist sie nicht von null unterscheidbar, in R-1 mit EVA ist sie
+sogar positiv. Nur in Glyphen-Tokenisierung bleibt sie negativ, bei etwa 1,5–2,5σ. Möglicher Grund:
+Der Holdout ist kräuterlastig, und schon auf der Exploration war der Effekt im Herbal-Teil schwach
+(z = −2,6). Die Nachbarähnlichkeit wird deshalb **nicht mehr als tragender Befund** geführt. Tragend
+bleibt die **erhöhte direkte Wiederholung** (Δrep > 0). Sie repliziert, ist aber klein: etwa 1–3
+zusätzliche Wiederholungen je 1.000 Wortpaare.
+
+| Hypothese | Holdout | Gesamturteil |
+|---|---|---|
+| H-001 Fehlbindung | (b) 31 Paare, d = 0,18, p_Holm = 0,054; Kontrolle (a) 19 Paare, d = 0,41, p_Holm = 0,018 | **nicht falsifiziert, repliziert** |
+| H-002 konjugierte Öffnungen | (b1) nur **3** Paare (< 8) | **nicht aussagekräftig** → bleibt Hinweis |
+| H-040 Labels gleiche Grammatik | 224 Labels: Slot 0,667 (99 %: 0,764–0,869), Starrheit 0,134 (0,173–0,208) | **Falsifikation bestätigt** |
+| H-043 seitenübergreifende Typbindung | keine Hand mit ≥ 5 Formen | **nicht aussagekräftig**; Explorationsergebnis (falsifiziert) bleibt unbestätigt |
+
+Hinweis zu H-043: `labels_holdout.json` zeigt `falsified: true` bei leerer Liste. Das ist ein
+Programmierfehler, gemeint ist „nicht aussagekräftig“.

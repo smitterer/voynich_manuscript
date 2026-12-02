@@ -26,7 +26,8 @@ def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     top_k = int(args[0]) if args else 500
     scheme = args[1] if len(args) > 1 else "eva"
-    df = corpus.load(include_holdout=False, clean_only=True)
+    holdout_mode = "--holdout" in sys.argv
+    df = corpus.load(include_holdout=holdout_mode, clean_only=True)
     df = df[df.locus_generic == "paragraph"]
     col = "word" if scheme == "eva" else "glyph"
     order = list(dict.fromkeys(df.page))
@@ -56,6 +57,11 @@ def main():
         if by_leaf[l1] and by_leaf[l2]:
             B.append((by_leaf[l1][-1], by_leaf[l2][0]))
     special = set(A) | set(B) | {(q, p) for p, q in A + B}
+    if holdout_mode:  # registered: only pairs with at least one page on a holdout leaf
+        hl = set(json.loads((ROOT / "data/holdout.json").read_text())["holdout_leaves"])
+        inh = lambda p: meta.leaf[p] in hl  # noqa: E731
+        A = [pq for pq in A if inh(pq[0]) or inh(pq[1])]
+        B = [pq for pq in B if inh(pq[0]) or inh(pq[1])]
     by_str = {}
     for p in pages:
         by_str.setdefault(stratum[p], []).append(p)
@@ -98,7 +104,7 @@ def main():
     out = dict(hypothesis="H-002" if "--h002" in sys.argv else "H-001", top_k=top_k, scheme=scheme, pages=len(pages), results=res)
     print(json.dumps(out, indent=1))
     suffix = "" if (top_k, scheme) == (500, "eva") else f"_{top_k}_{scheme}"
-    stem = "h002" if "--h002" in sys.argv else "h001"
+    stem = ("h002" if "--h002" in sys.argv else "h001") + ("_holdout" if "--holdout" in sys.argv else "")
     (ROOT / f"results/{stem}{suffix}.json").write_text(json.dumps(out, indent=1))
 
 

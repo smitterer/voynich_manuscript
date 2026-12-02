@@ -1,0 +1,26 @@
+{
+ "hypothesis": "H-001",
+ "top_k": 500,
+ "scheme": "eva",
+ "pages": 193,
+ "results": [
+  {
+   "test": "(b) leaf transition vs matched null",
+   "n_pairs": 31,
+   "obs_mean": 0.4007,
+   "null_mean": 0.3704,
+   "d": 0.18,
+   "p": 0.05419458054194581,
+   "p_holm": 0.05419458054194581
+  },
+  {
+   "test": "(a) recto/verso same leaf vs matched null",
+   "n_pairs": 19,
+   "obs_mean": 0.4746,
+   "null_mean": 0.4144,
+   "d": 0.405,
+   "p": 0.008999100089991,
+   "p_holm": 0.017998200179982
+  }
+ ]
+}

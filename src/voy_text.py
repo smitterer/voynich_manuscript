@@ -20,8 +20,8 @@ from voytok import units  # noqa: E402
 
 
 def build(scheme="eva", comma_is_space=True, locus="paragraph", subset=None,
-          clean_only=True, include_holdout=False, name=None) -> Text:
-    df = corpus.load(include_holdout=include_holdout)
+          clean_only=True, include_holdout=False, name=None, only_holdout=False) -> Text:
+    df = corpus.load(include_holdout=include_holdout, only_holdout=only_holdout)
     if locus != "all":
         df = df[df.locus_generic == locus]
     for k, v in (subset or {}).items():
