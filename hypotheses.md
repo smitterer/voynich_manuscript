@@ -70,4 +70,12 @@ Vorlage:
 - Falsifikationskriterium: d(b2) ≥ 0,1 mit p_Holm < 0,05 **oder** d(b1) < 0,3. Bei weniger als
   8 konjugierten Paaren ist der Test nicht aussagekräftig.
 - Freiheitsgrade: keine zusätzlichen gegenüber H-001 (Aufteilung durch `$B`/`$Q` festgelegt).
-- Ergebnis: (erst nach dem Lauf)
+- Ergebnis (2026-12-02, `src/test_h001.py --h002`, `results/h002.json`):
+  (b1) konjugiert: 9 Paare (f20v/21r, f28v/29r, f36v/37r, f44v/45r, f52v/53r, f88v/89r1, f94v/95r1,
+  f100v/101r, f108v/111r), Ähnlichkeit 0,511 gegen Null 0,409, **d = 0,77**, p_Holm = 0,008.
+  (b2) nicht konjugiert: 66 Paare, 0,378 gegen 0,359, **d = 0,10**, p_Holm = 0,075 (nicht signifikant).
+  **H-002 nicht falsifiziert** (n = 9 ≥ 8). Der Resteffekt aus H-001 sitzt in den physisch
+  untrennbaren Öffnungen; an umordnungsfähigen Übergängen ist kaum lexikalische Nähe übrig, wie
+  bei Fehlbindung erwartet. Anmerkung: Bei f108v/f111r fehlt heute das innere Bifolium (f109/110),
+  die beiden Seiten waren also ursprünglich nicht benachbart, liegen aber auf demselben Bogen.
+  **Status: Hinweis, kein Befund** – datengeleitet, Holdout-Validierung ausstehend.

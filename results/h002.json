@@ -1,0 +1,26 @@
+{
+ "hypothesis": "H-002",
+ "top_k": 500,
+ "scheme": "eva",
+ "pages": 157,
+ "results": [
+  {
+   "test": "(b1) conjoint transition vs matched null",
+   "n_pairs": 9,
+   "obs_mean": 0.5106,
+   "null_mean": 0.4087,
+   "d": 0.769,
+   "p": 0.003999600039996,
+   "p_holm": 0.007999200079992
+  },
+  {
+   "test": "(b2) non-conjoint transition vs matched null",
+   "n_pairs": 66,
+   "obs_mean": 0.3779,
+   "null_mean": 0.3593,
+   "d": 0.104,
+   "p": 0.074992500749925,
+   "p_holm": 0.074992500749925
+  }
+ ]
+}

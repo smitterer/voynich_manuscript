@@ -23,8 +23,9 @@ SEED, N_NULL, MIN_WORDS = 20261202, 10_000, 50
 
 
 def main():
-    top_k = int(sys.argv[1]) if len(sys.argv) > 1 else 500
-    scheme = sys.argv[2] if len(sys.argv) > 2 else "eva"
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    top_k = int(args[0]) if args else 500
+    scheme = args[1] if len(args) > 1 else "eva"
     df = corpus.load(include_holdout=False, clean_only=True)
     df = df[df.locus_generic == "paragraph"]
     col = "word" if scheme == "eva" else "glyph"
@@ -42,7 +43,8 @@ def main():
         v /= len(g)
         vec[p] = v / (np.linalg.norm(v) or 1)
     meta = df.groupby("page").agg(leaf=("leaf", "first"), hand=("hand", "first"),
-                                  currier=("currier", "first"), section=("section", "first"))
+                                  currier=("currier", "first"), section=("section", "first"),
+                                  quire=("quire", "first"), bifolio=("bifolio", "first"))
     stratum = {p: (meta.hand[p], meta.currier[p], meta.section[p]) for p in pages}
     side = {p: ("r" if re.match(r"f\d+r", p) else "v") for p in pages}
 
@@ -81,14 +83,23 @@ def main():
         d = (obs - null_means.mean()) / np.std(pair_vals)
         return dict(test=name, n_pairs=len(pairs), obs_mean=round(obs, 4),
                     null_mean=round(float(null_means.mean()), 4), d=round(float(d), 3), p=float(p))
-    res = [test(B, "(b) leaf transition vs matched null"), test(A, "(a) recto/verso same leaf vs matched null")]
+    if "--h002" in sys.argv:
+        conj = lambda p, q: (meta.quire[p], meta.bifolio[p]) == (meta.quire[q], meta.bifolio[q])  # noqa: E731
+        B1 = [pq for pq in B if conj(*pq)]
+        B2 = [pq for pq in B if not conj(*pq)]
+        print("conjoint openings:", B1)
+        res = [test(B1, "(b1) conjoint transition vs matched null"),
+               test(B2, "(b2) non-conjoint transition vs matched null")]
+    else:
+        res = [test(B, "(b) leaf transition vs matched null"), test(A, "(a) recto/verso same leaf vs matched null")]
     ps = sorted(range(2), key=lambda i: res[i]["p"])
     for rank, i in enumerate(ps):
         res[i]["p_holm"] = min(1.0, max(res[j]["p"] * (2 - k) for k, j in enumerate(ps[:rank + 1])))
-    out = dict(hypothesis="H-001", top_k=top_k, scheme=scheme, pages=len(pages), results=res)
+    out = dict(hypothesis="H-002" if "--h002" in sys.argv else "H-001", top_k=top_k, scheme=scheme, pages=len(pages), results=res)
     print(json.dumps(out, indent=1))
     suffix = "" if (top_k, scheme) == (500, "eva") else f"_{top_k}_{scheme}"
-    (ROOT / f"results/h001{suffix}.json").write_text(json.dumps(out, indent=1))
+    stem = "h002" if "--h002" in sys.argv else "h001"
+    (ROOT / f"results/{stem}{suffix}.json").write_text(json.dumps(out, indent=1))
 
 
 if __name__ == "__main__":
