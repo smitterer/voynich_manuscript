@@ -1,0 +1,303 @@
+"""Phase 3: synthetic comparison texts. All generators are seeded and return metrics.Text.
+
+Plaintext-based (input: words of a natural corpus, letters only):
+- substitution   one-to-one letter permutation (control: changes nothing statistical)
+- homophonic     each letter -> one of k homophones, k proportional to letter frequency
+- verbose        each letter -> fixed EVA cluster (1-3 glyphs), clusters ranked by Voynich
+                 frequency matched to letter frequency rank; word spaces kept
+- naibbe         Greshko 2025 (Cryptologia), re-implemented from the formulas and lookup
+                 tables of his supplementary workbook (Zenodo 17219445, CC-BY 4.0)
+- abjad          vowels removed
+- abbreviated    rule-based Latin scribal abbreviations (subset of common sigla)
+Plaintext-free:
+- timm_like      simplified self-citation generator in the spirit of Timm & Schinner 2020
+                 (copy a word from earlier lines of the page, apply 0-3 similar-glyph
+                 substitutions, sometimes add/drop a prefix). NOT a port of their app.
+- rugg_grille    Cardan-grille table generator in the spirit of Rugg 2004: a table of
+                 prefix/mid/suffix cells, a 3-hole grille slid over it.
+- syllables      random words from a syllable inventory (CV/CVC syllables of a corpus).
+Degrees of freedom of every generator are listed in GENERATOR_DOF (used in Phase 4).
+"""
+from __future__ import annotations
+
+import random
+import re
+import unicodedata
+from collections import Counter
+from functools import lru_cache
+from pathlib import Path
+
+import numpy as np
+
+from metrics import Text
+
+ROOT = Path(__file__).resolve().parents[1]
+
+GENERATOR_DOF = {
+    "substitution": "alphabet permutation (no free statistical parameters)",
+    "homophonic": "number of homophones per letter (rule: proportional to frequency, total 2x alphabet)",
+    "verbose": "cluster inventory (top-26 Voynich EVA clusters) and frequency-rank matching",
+    "naibbe": "Greshko's published tables; deck size 78, spacing 'Standard' (47.2/52.8/0)",
+    "abjad": "vowel set aeiouy",
+    "abbreviated": "list of ~15 abbreviation rules (see ABBREV_RULES)",
+    "timm_like": "substitution table (SIMILAR), copy window, mutation counts, prefix rates; seed lines",
+    "rugg_grille": "table size, cell inventories (from Voynich affix statistics), grille offsets",
+    "syllables": "syllable inventory and word-length distribution taken from the source corpus",
+}
+
+VOWELS = set("aeiouyàèéìòùáíóúâêîôûäëïöü")
+
+
+# ---------------------------------------------------------------- natural corpora
+
+def normalise_word(w: str) -> str:
+    w = unicodedata.normalize("NFC", w.lower())
+    return "".join(ch for ch in w if unicodedata.category(ch).startswith("L"))
+
+
+def load_words(lang: str) -> list[str]:
+    txt = (ROOT / f"data/corpora/{lang}.txt").read_text(encoding="utf-8")
+    return [x for x in (normalise_word(w) for w in txt.split()) if x]
+
+
+def reflow(words: list[list[str] | tuple], name: str, rng: random.Random, line_lengths=None,
+           lines_per_page: int = 30) -> Text:
+    """Cut a word stream into pseudo-lines with Voynich-like line lengths and pages."""
+    if line_lengths is None:
+        line_lengths = voynich_line_lengths()
+    lines, meta, i, ln_no = [], [], 0, 0
+    while i < len(words):
+        n = rng.choice(line_lengths)
+        lines.append([tuple(w) for w in words[i:i + n]])
+        meta.append(dict(page=f"p{ln_no // lines_per_page}", par_start=(ln_no % 10 == 0)))
+        i += n
+        ln_no += 1
+    return Text(name, lines, meta)
+
+
+@lru_cache(None)
+def _vll():
+    import voy_text
+    t = voy_text.build("eva")
+    return tuple(len(ln) for ln in t.lines if len(ln) >= 3)
+
+
+def voynich_line_lengths():
+    return list(_vll())
+
+
+def natural(lang: str, rng: random.Random, n_words: int | None = None) -> Text:
+    ws = load_words(lang)[:n_words] if n_words else load_words(lang)
+    return reflow([list(w) for w in ws], f"nat:{lang}", rng)
+
+
+# ---------------------------------------------------------------- plaintext ciphers
+
+def substitution(words, rng):
+    alpha = sorted({c for w in words for c in w})
+    perm = alpha[:]
+    rng.shuffle(perm)
+    m = dict(zip(alpha, perm))
+    return [[m[c] for c in w] for w in words]
+
+
+def homophonic(words, rng, factor: float = 2.0):
+    freq = Counter(c for w in words for c in w)
+    total = sum(freq.values())
+    n_sym = int(round(factor * len(freq)))
+    k = {c: max(1, int(round(n_sym * f / total))) for c, f in freq.items()}
+    homs = {c: [f"{c}{i}" for i in range(k[c])] for c in freq}
+    return [[rng.choice(homs[c]) for c in w] for w in words]
+
+
+@lru_cache(None)
+def _voynich_clusters():
+    import voy_text
+    from voytok import units
+    t = voy_text.build("glyph")
+    c = Counter(u for w in t.words for u in w)
+    return [u for u, _ in c.most_common(26)]
+
+
+def verbose(words, rng):
+    freq = [c for c, _ in Counter(c for w in words for c in w).most_common()]
+    cl = _voynich_clusters()
+    m = {c: cl[i % len(cl)] for i, c in enumerate(freq)}
+    return [list("".join(m[c] for c in w)) for w in words]
+
+
+@lru_cache(None)
+def _naibbe_tables():
+    import openpyxl
+    wb = openpyxl.load_workbook(ROOT / "data/raw/naibbe/Naibbe_Cipher.xlsx", read_only=True, data_only=True)
+    uni = {}
+    for row in wb["unigram_lookup"].iter_rows(min_row=2, values_only=True):
+        if row[4] and row[10]:
+            uni[str(row[4])] = str(row[10])          # E: code, K: 'manual' word type
+    ps = {}
+    for row in wb["presuf_lookup"].iter_rows(min_row=2, values_only=True):
+        if row[4] and row[5]:
+            ps[str(row[4])] = str(row[5])            # E: key, F: glyph string
+    deck = {}
+    for row in wb["deck and spacing"].iter_rows(min_row=2, max_row=3, values_only=True):
+        deck[int(row[0])] = [float(x) for x in row[1:7]]   # cumulative alpha..gamma2
+    spacing = {}
+    for row in wb["deck and spacing"].iter_rows(min_row=2, max_row=4, values_only=True):
+        if row[9]:
+            spacing[str(row[9]).split(" ")[0]] = (float(row[10]), float(row[11]))
+    return uni, ps, deck, spacing
+
+
+NAIBBE_ALPHABETS = ["alpha", "beta1", "beta2", "beta3", "gamma1", "gamma2"]
+
+
+def naibbe(words, rng, deck_size: int = 78, spacing: str = "Standard"):
+    """Words are joined (the cipher ignores plaintext word spaces), chunked into 1-2 letter
+    n-grams, and each n-gram becomes one ciphertext word, as in Greshko's workbook."""
+    uni, ps, deck, sp = _naibbe_tables()
+    cdf = deck[deck_size]
+    p1, p2 = sp[spacing]
+    # Greshko's tables cover 23 letters: strip accents, j->i, k->c, w->v (documented choice)
+    def norm(c):
+        c = unicodedata.normalize("NFD", c)[0]
+        return {"j": "i", "k": "c", "w": "v"}.get(c, c)
+    letters = [norm(c) for w in words for c in w]
+    valid = {k.split("_")[2] for k in uni}
+    letters = [c for c in letters if c in valid]
+
+    def alph():
+        r = rng.random()
+        return next((a for a, t in zip(NAIBBE_ALPHABETS, cdf) if r < t), NAIBBE_ALPHABETS[-1])
+    out, i, failed = [], 0, 0
+    while i < len(letters):
+        r = rng.random()
+        n = 1 if r < p1 else (2 if r < p1 + p2 else 3)
+        chunk = letters[i:i + n]
+        i += n
+        if len(chunk) == 1:
+            w = uni.get(f"unigram_{alph()}_{chunk[0]}")
+        else:
+            w = ps.get(f"{alph()}_{chunk[0]}_prefix")
+            for c in chunk[1:]:
+                s = ps.get(f"{alph()}_{c}_suffix")
+                w = None if (w is None or s is None) else w + s
+        if w is None:
+            failed += 1
+            continue
+        out.append(list(w))
+    naibbe.last_failed = failed
+    return [w for w in out if w]
+
+
+def abjad(words, rng=None):
+    out = [[c for c in w if c not in VOWELS] for w in words]
+    return [w for w in out if w]
+
+
+ABBREV_RULES = [  # (regex on whole word or ending, replacement) — common Latin sigla
+    (r"^et$", "⁊"), (r"^est$", "ē"), (r"^que$", "q;"), (r"que$", "q;"),
+    (r"^per", "ꝑ"), (r"^pro", "ꝓ"), (r"^prae", "p̄"), (r"^con", "ꝯ"), (r"^com", "ꝯ"),
+    (r"orum$", "oꝝ"), (r"arum$", "aꝝ"), (r"us$", "ꝰ"), (r"um$", "ū"),
+    (r"([aeiou])[mn](?=[bcdfgpqstv])", r"\1̄"), (r"^quod$", "ꝗ"), (r"^enim$", "ēi"),
+]
+
+
+def abbreviated(words, rng=None):
+    out = []
+    for w in words:
+        s = "".join(w)
+        for pat, rep in ABBREV_RULES:
+            s = re.sub(pat, rep, s)
+        out.append(list(unicodedata.normalize("NFC", s)))
+    return out
+
+
+# ---------------------------------------------------------------- plaintext-free generators
+
+SIMILAR = {  # glyph substitution classes for the simplified self-citation generator
+    "o": ["a", "y"], "a": ["o"], "y": ["o", "a"], "k": ["t", "p", "f"], "t": ["k", "p", "f"],
+    "p": ["k", "t", "f"], "f": ["k", "t", "p"], "ch": ["sh", "ee"], "sh": ["ch"], "ee": ["ch", "e"],
+    "e": ["ee"], "d": ["l", "r", "s"], "l": ["d", "r"], "r": ["l", "s"], "s": ["r", "d"],
+    "in": ["iin", "ir"], "iin": ["in", "iiin", "ir"], "ir": ["in"], "n": ["r", "l"], "m": ["n", "l"],
+}
+PREFIXES = ["qo", "o", "y", "ch", "sh", "d", "l"]
+
+
+def timm_like(seed_lines: list[list[str]], n_words: int, rng: random.Random, page_lines: int = 30):
+    """Each new word: copy a word from up to the previous 10 lines of the same page (or the
+    seed for the first line), then 0-3 substitutions of similar glyph units, then with
+    p=0.15 add a prefix, with p=0.10 drop the first unit."""
+    from voytok import units
+    out_lines, page, total = [], [], 0
+    line_len = voynich_line_lengths()
+    while total < n_words:
+        if len(page) >= page_lines:
+            page = []
+        src_lines = page[-10:] if page else seed_lines
+        pool = [w for ln in src_lines for w in ln]
+        ln = []
+        for _ in range(rng.choice(line_len)):
+            w = units(rng.choice(pool), "glyph")
+            for _ in range(rng.choice([0, 1, 1, 2, 3])):
+                idx = [i for i, u in enumerate(w) if u in SIMILAR]
+                if idx:
+                    i = rng.choice(idx)
+                    w[i] = rng.choice(SIMILAR[w[i]])
+            if rng.random() < 0.15:
+                w = [rng.choice(PREFIXES)] + w
+            elif rng.random() < 0.10 and len(w) > 2:
+                w = w[1:]
+            ln.append("".join(w))
+        page.append(ln)
+        out_lines.append(ln)
+        total += len(ln)
+    return out_lines
+
+
+def rugg_grille(n_words: int, rng: random.Random, affixes: dict, rows: int = 40, cols: int = 36):
+    """Table with columns cycling prefix|mid|suffix cells filled from the affix inventories;
+    a grille with 3 holes (one per part) at fixed offsets is placed at random positions; each
+    placement yields one word = prefix+mid+suffix (empty cells allowed)."""
+    table = [[None] * cols for _ in range(rows)]
+    for r in range(rows):
+        for c in range(cols):
+            part = ("pre", "mid", "suf")[c % 3]
+            table[r][c] = rng.choices(affixes[part][0], weights=affixes[part][1])[0]
+    out = []
+    for _ in range(n_words):
+        r = rng.randrange(rows)
+        c = 3 * rng.randrange(cols // 3)
+        out.append(table[r][c] + table[r][c + 1] + table[r][c + 2])
+    return [w for w in out if w]
+
+
+def voynich_affixes():
+    """Prefix/mid/suffix inventories from Voynich words split at the first gallows/bench and
+    the last o/a/y/i-cluster boundary (a crude 3-part segmentation; documented DOF)."""
+    import voy_text
+    t = voy_text.build("glyph")
+    pre, mid, suf = Counter(), Counter(), Counter()
+    for w in t.words:
+        n = len(w)
+        a, b = (n // 3, 2 * n // 3) if n >= 3 else (0, n)
+        pre["".join(w[:a])] += 1
+        mid["".join(w[a:b])] += 1
+        suf["".join(w[b:])] += 1
+    def top(c, k=60):
+        items = c.most_common(k)
+        return [x for x, _ in items], [v for _, v in items]
+    return {"pre": top(pre), "mid": top(mid), "suf": top(suf)}
+
+
+def syllables(words, n_words: int, rng: random.Random):
+    """Random words from the CV(C) syllable inventory of a corpus, word length (in
+    syllables) drawn from the corpus distribution."""
+    syl_re = re.compile(r"[^aeiouy]*[aeiouy]+(?:[^aeiouy](?![aeiouy]))?")
+    inv, lens = Counter(), []
+    for w in words:
+        s = syl_re.findall("".join(w))
+        if s:
+            inv.update(s)
+            lens.append(len(s))
+    items, weights = list(inv), list(inv.values())
+    return [list("".join(rng.choices(items, weights=weights, k=rng.choice(lens)))) for _ in range(n_words)]
