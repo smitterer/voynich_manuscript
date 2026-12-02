@@ -1173,3 +1173,43 @@ bleiben die Wortränder lautgetreu, weil Anlaut und Auslaut eigene Zeichen trage
 - **Vorbehalt:** Drei der fünf Kennzahlen sind über die Voynich-Inventare eingebaut. Der Befund sagt
   „dieser Bauplan ist mit den Daten verträglicher als alle bisherigen“, nicht „so wurde geschrieben“.
   Eine Zuordnung Laut → Zeichen ist damit nicht gefunden; T1 ist nicht besser als Zufall.
+
+---
+
+# Iteration 9 (registriert 2026-12-02, vor jeder Berechnung)
+
+**Anlass:** H-120 trifft h2, Reihenfolge-Gewinn und teils B_in, aber drei Kennzahlen sind über die
+Voynich-Inventare eingebaut. Geprüft werden deshalb zwei Befunde, die **nicht** eingebaut sind und
+die das Verfahren nur über den Klartext erreichen kann: die Zeilengebundenheit (H-063) und die
+Ähnlichkeit zur Zeile darüber (H-064).
+
+**Nicht getestet (bewusst):** eine Variante mit mehrsilbigen Wörtern für die Wortlängen. Ich habe
+keine Regel gefunden, die ohne zusätzliche frei wählbare Stellgröße auskommt. Eine solche Variante
+wäre Anpassung an sd_len, kein Test.
+
+## H-130: Slot-Silbenschrift auf Verstexten zeigt Voynichs Zeilengebundenheit
+- **Klartexte:** `lat_verse` (ein Hexameter je Zeile) und `san_verse` (ein Halbvers je Zeile), mit
+  ihren echten Zeilen und Kapiteln als Seiten.
+- **Verfahren:** `synth.slot_syllabary` wie H-120, T1 (Rang) über den ganzen Text. Jede Klartextzeile
+  wird zur Chiffrezeile ihrer Silbenwörter. Dazu 20 T2-Tabellen je Text als Kalibrierung.
+- **Kennzahl:** R = B_lb / B_in (`test_linebreak.ratio`, 200 Permutationen), EVA-Einheiten.
+  Voynich: R = 0,06 (σ 0,04), B_in = 0,17.
+- **Vorhersage P1:** R ≤ 0,30 bei B_in ≥ 0,02 für beide Texte (Schwelle wie H-081).
+- **Vorhersage P2:** Mindestens ein Text hat zusätzlich B_in ≥ 0,144.
+- **Falsifikation:** P1 bzw. P2 verfehlt.
+- **Berichtet wird zusätzlich:** R und B_in des Klartexts in Buchstaben; Anteil der T2-Tabellen, die
+  P1 erfüllen.
+
+## H-131: Dieselben Texte zeigen die Ähnlichkeit zur Zeile darüber (H-064)
+- **Metrik wie H-064:** Für jedes mittlere Wort einer Zeile die kleinste normierte Editierdistanz zu
+  den mittleren Wörtern der Zeile D = 1 darüber, gemittelt. Nullmodell: Zeilenreihenfolge innerhalb
+  des Kapitels permutiert (50 Permutationen). Kapitel treten an die Stelle der Absätze; die erste
+  Zeile jedes Kapitels entfällt.
+- **Umfang:** lat_verse ganz (2.269 Zeilen), san_verse die ersten 3.000 Zeilen (Rechenzeit).
+- **Instanzen:** T1-Chiffretext aus H-130 und der Klartext in Buchstaben.
+- **Vorhersage:** Mindestens ein Chiffretext zeigt einen Effekt mit z ≤ −3 (ähnlicher als zufällig).
+  Voynich-Holdout: Effekt −0,022, z = −4,8.
+- **Falsifikation:** kein Chiffretext mit z ≤ −3.
+- **Lesart vorab:** Hält H-130, aber H-131 nicht, dann erklärt „Verse in Slot-Silbenschrift“ die
+  Zeilengrenze, aber nicht die Ähnlichkeit benachbarter Zeilen. Dafür bräuchte es einen Klartext mit
+  Wiederholung von Zeile zu Zeile (Liste, Formel, Litanei) oder einen Schreibprozess.
