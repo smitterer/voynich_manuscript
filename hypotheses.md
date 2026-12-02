@@ -984,3 +984,61 @@ Korpus `san_verse`: Mahābhārata, Bhīṣmaparvan (Buch 6, mit Bhagavadgītā),
 - Was keine getestete Sprache und keine Notation zugleich trifft: **h2 ≈ 2,1 zusammen mit Starrheit
   ≈ 0,19**. Das ist jetzt der härteste offene Befund. Die Wortränder sehen nach Lauten aus, das
   Wortinnere ist regelhafter, als es eine Sprache in Buchstaben je zeigt.
+
+---
+
+# Iteration 7 (registriert 2026-12-02, vor jeder Berechnung)
+
+**Voraussetzung (analytisch, keine Hypothese):**
+- h2 und die Positionsstarrheit sind invariant unter jeder umkehrbar eindeutigen Umbenennung der
+  Einheiten. Eine Schrift mit einer Glyphe je Buchstabe behält deshalb das h2 ihres Klartexts, bei
+  allen getesteten Texten 2,44–3,38.
+- Voynichs h2 von 2,10 ist nur auf drei Wegen erreichbar:
+  1. ein Klartext, der schon in seinen eigenen Einheiten ein niedrigeres h2 hat;
+  2. eine **verlustbehaftete Schrift**, die mehrere Laute auf eine Glyphe legt;
+  3. Expansion in Glyphengruppen mit fester innerer Ordnung.
+- Weg 3 ist in zwei Formen gescheitert: H-014 an sd_len, H-091 am zu hohen h2 beliebiger Gruppen.
+- Iteration 7 prüft **Weg 2**, kombiniert mit **Positionsformen**, die die Starrheit erhöhen. Die
+  Positionsformen haben historische Vorbilder in Final- und Initialformen semitischer Schriften und
+  mittelalterlicher Buchschriften. Die Wortränder bleiben dabei lautgetreu, die Klassen nur vergröbert.
+
+## H-110: Reduzierte Lautschrift mit Positionsformen erreicht h2 und Starrheit zugleich
+- **Generator** `synth.reduced_positional(words, k, mode, seed)`:
+  - Die Buchstaben des Klartexts werden nach Häufigkeit geordnet. Ihre Klasse ist
+    Rang mod k (**T1**) oder eine zufällige Zerlegung in k nichtleere Klassen (**T2**).
+  - Klasse c wird geschrieben als:
+    - A[c] am Wortanfang,
+    - M[c] im Wortinneren,
+    - E[c] am Wortende,
+    - E[c] bei einbuchstabigen Wörtern.
+  - A, M und E sind die Voynich-Einheiten (EVA, Komma als Wortgrenze, Explorationsteil) an
+    Anfangs-, Innen- und Endposition. Grundlage sind Wörter mit mindestens 2 bzw. 3 Einheiten, nach
+    Häufigkeit geordnet. Ist k größer als ein Inventar, wird zyklisch zugeordnet.
+  - Wortlängen bleiben unverändert.
+- **Raster:** k ∈ {6, 8, 10, 12, 14, 16, 18, 20, 24, ∞}. Bei ∞ gibt es keine Vergröberung, nur
+  Positionsformen.
+- **Klartexte:** alle 14 (lat, ita, pro, gmh, ces_old, heb, ara, lat_verse, haw, lat_ger_mac, yid_old,
+  ita_north, bar_early, san_verse), je die ersten 28.566 Wörter. Pseudo-Zeilen wie H-091.
+- **Stufe 1:** 140 T1-Instanzen, 5 Kennzahlen (EVA) gegen den Voynich-Explorationspunkt, σ wie H-091.
+- **Vorhersage P1 (Kern):** Mindestens eine T1-Instanz hat |z_h2| ≤ 3 **und** |z_Starrheit| ≤ 3.
+- **Vorhersage P2:** Mindestens eine T1-Instanz liegt auf allen 5 Kennzahlen innerhalb von 3σ.
+- **Falsifikation:** keine solche Instanz, für P1 und P2 getrennt.
+- **Stufe 2 (Kalibrierung):**
+  - Für die beste T1-Instanz je Klartext (kleinstes max(|z_h2|, |z_Starrheit|)) werden 50 T2-Zerlegungen
+    bei gleichem k gerechnet.
+  - Berichtet wird der Anteil der T2-Zerlegungen, die P1 erfüllen.
+  - „Die Zuordnung zählt“ gilt nur, wenn T1 besser ist als 95 % von T2.
+- **Validierung:**
+  - Jede Instanz, die P1 oder P2 erfüllt, wird mit neuem Umbruch-Seed gegen den
+    **Voynich-Holdout** gerechnet.
+  - Holdout-Punkt und σ entstehen per Seiten-Bootstrap (100) mit derselben Messfunktion wie
+    `generators_voynich.json`.
+  - P1/P2 gelten als bestätigt nur, wenn sie auch dort halten.
+- **Freiheitsgrade:**
+  - 140 Versuche auf 2 Kennzahlen; σ_Starrheit = 0,0016 ist sehr eng. Ein Zufallstreffer bei P1
+    ist möglich, deshalb T2 und Holdout.
+  - Inventar-Reihenfolge und Zyklik sind fest gewählt.
+- **Berichtet wird zusätzlich:**
+  - der Verlauf von h2(k) und Starrheit(k) je Klartext;
+  - B_in bei vergröberter Schrift, besonders für san_verse: bleibt die Sandhi-Abhängigkeit
+    oberhalb von 0,144, wenn h2 auf Voynich-Niveau sinkt?
