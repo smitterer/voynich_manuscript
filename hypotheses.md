@@ -652,3 +652,49 @@ H-070 bereits ausgeschlossen.
 ## H-083: Randerhaltendes Anagramm (erster und letzter Buchstabe fest, Inneres zufällig umgestellt)
 - **Instanzen:** alle 8 bisherigen Klartexte × 2 Seeds, Pseudo-Zeilen.
 - **Regel:** wie H-070 (B). Außerdem geht die Familie in H-080 ein (R auf echten Handschriftzeilen).
+
+## Ergebnisse Iteration 4 (2026-12-02; `src/test_linebreak.py`, `results/linebreak_*`, `h080_*`, `h081_*`, `h083*`, `iter4_corpora.json`)
+
+**Voynich R** (B_lb / B_in):
+- Exploration 0,063–0,078 (σ 0,04–0,07)
+- Holdout 0,064–0,200 (σ 0,12–0,18; 719 Übergänge)
+
+**H-080 – nicht bestätigt.**
+- Hülle (lat_abbr und fro_abbr × natürlich / Substitution / Homophonie / randerhaltendes
+  Anagramm): R = 0,33–2,60. Das Minimum stammt von Homophonie auf lat_abbr; natürlich, Substitution
+  und Anagramm liegen bei ≥ 0,75.
+- Voynich liegt auf der Exploration 3,85σ unter dem Minimum, auf dem Holdout nur 0,71σ.
+- Nachträglich und nur beschreibend: Ohne Homophonie wären es 10,2σ bzw. 3,0σ, also auch knapp nicht
+  über der Schwelle.
+- Nebenbefund: fro_abbr hat R = 2,6. Am Zeilenende getrennte Wörter (ohne Trennstrich, nicht
+  wieder zusammengefügt) tragen die Abhängigkeit über den Umbruch.
+
+**H-081 – nicht falsifiziert.**
+- lat_verse (Macer Floridus, ein Hexameter pro Zeile): R = 0,040–0,044 bei B_in = 0,143.
+- lat_gloss (Sinonoma Bartholomei, ein Eintrag pro Zeile): R = 0,24–0,27 bei B_in = 0,039.
+- Texte, deren Zeile eine Einheit ist, erreichen Voynichs Zeilengebundenheit. Beim Vers ist der
+  Grund vermutlich prosodisch: Hiat-Vermeidung und Elision gelten nur innerhalb des Verses.
+- In den übrigen Kennzahlen bleiben beide Texte weit von Voynich entfernt: h2 3,30 / 3,37,
+  Starrheit 0,054 / 0,051, sd_len 2,23 / 2,76.
+
+**H-082 – falsifiziert.**
+- Hawaiianisch (Baibala 1868, 28.566 Wörter, ohne ʻokina und kahakō): **h2 = 2,588 ≤ 2,60.**
+- Der h2-Ausschluss aus H-010 **gilt nicht** für Sprachen mit sehr kleinem Lautinventar und strenger
+  Silbenstruktur.
+- Übrige Kennzahlen von Hawaiianisch: Starrheit 0,111 (Voynich 0,19), sd_len 2,14 (Voynich 1,4–1,8),
+  Ø Länge 3,12. In Pseudo-Zeilen B_in = 0,069 (Voynich 0,14–0,20) und R = 1,07 (Pseudo-Zeilen; ohne
+  Aussage).
+
+**H-083:** B auf der Exploration 4,97σ über der Hülle, auf dem Holdout 1,45σ → **nicht bestätigt
+ausgeschlossen.** Auch über R (H-080) nicht bestätigt.
+
+**Folgen:**
+1. Die Reichweite von H-010 und H-011 wird eingeschränkt: Ausgeschlossen sind Sprachen mit
+   Lautinventar und Silbenbau ähnlich den 8 getesteten, nicht natürliche Sprache allgemein.
+2. Die Zeilengebundenheit ist mit Sprache in Vers- oder Eintragsform vereinbar.
+3. Ein Text, der **alle** Voynich-Kennzahlen zugleich trifft, ist weiterhin nicht gefunden:
+   - niedrige Entropie (wie Hawaiianisch)
+   - Zeilengebundenheit (wie Vers)
+   - hohe Positionsstarrheit (0,19; keine natürliche Sprache über 0,11)
+   - schmale Längenverteilung
+   - starke Wortgrenzen-Abhängigkeit innerhalb der Zeile

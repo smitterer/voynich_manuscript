@@ -1,6 +1,6 @@
 # Voynich-Manuskript (Beinecke MS 408) – Abschlussbericht des Analyse-Frameworks
 
-Stand 2026-12-02, nach Iteration 3. Repository `~/dev/voynich`, nur lokal. Alle Zahlen sind reproduzierbar aus
+Stand 2026-12-02, nach Iteration 4. Repository `~/dev/voynich`, nur lokal. Alle Zahlen sind reproduzierbar aus
 `src/`. Die Hypothesen mit ihren Registrierungs-Commits und Ergebnissen stehen in `hypotheses.md`,
 die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `baseline_report.md`.
 
@@ -8,7 +8,8 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
 
 - **Ausgeschlossen**, bestätigt auf Exploration und Holdout:
   - ein natürlicher Text in einer der acht geprüften mittelalterlichen Sprachen, buchstabenweise notiert
-    (1 Glyphe ≈ 1 Buchstabe), auch unter einfacher Substitution;
+    (1 Glyphe ≈ 1 Buchstabe), auch unter einfacher Substitution. **Nicht** ausgeschlossen sind
+    Sprachen mit sehr kleinem Lautinventar: Hawaiianisch erreicht h2 = 2,59 (H-082);
   - homophone Substitution;
   - Verbose Cipher mit fester Buchstaben→Glyphenfolge-Zuordnung.
 
@@ -18,7 +19,14 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
   Nomenklator und Anagramm**. Der Voynich-Text hat eine starke Abhängigkeit zwischen Wortende und
   nächstem Wortanfang (0,14–0,20 bit). Familien mit unabhängig gezogenen Chiffrewörtern oder
   umgestellten Buchstaben erzeugen sie nicht (Abstand 4–14σ, H-070).
+- **Iteration 4:** Die Zeilengebundenheit allein spricht nicht gegen Sprache. Lateinische Verse mit
+  einem Vers pro Zeile zeigen sie ebenso (R = 0,04 gegen Voynich 0,06–0,08; H-081). Ein Ausschluss
+  fortlaufender Prosa über R gelingt auf der Exploration, ist auf dem Holdout aber nicht bestätigt
+  (H-080).
 - **Nicht ausgeschlossen:**
+  - eine **unbekannte Sprache mit kleinem Lautinventar, in Vers- oder Eintragsform**, buchstaben- oder
+    lautweise notiert. Kein getesteter Text trifft aber alle Kennzahlen zugleich; die Positionsstarrheit
+    (0,19 gegen höchstens 0,11) passt zu keiner natürlichen Sprache.
   - Abkürzungssystem. Es ist die einzige getestete Klartext-Transformation, die nicht fällt. Zwei
     Hinweise dagegen waren nicht als Kriterium registriert.
   - Kunstsprache
@@ -76,6 +84,8 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
 
 **Reichweite:**
 - Die Aussage gilt für die acht getesteten Sprachen und für Sprachen mit ähnlicher Buchstabenstatistik.
+  **Sie gilt nicht für Sprachen mit sehr kleinem Lautinventar und strenger Silbenstruktur** (H-082:
+  Hawaiianisch h2 = 2,59, innerhalb von 3σ des Voynich-Bereichs).
 - Sie setzt voraus, dass eine der drei geprüften Glyphendefinitionen (EVA, GLYPH_V1, GLYPH_V2) den
   Schriftzeichen nahekommt. Ein Schriftsystem, in dem *mehrere* EVA-Einheiten einen Laut bilden, ist
   ein Grenzfall zwischen H-010 und H-014. Die Glyphendefinitionen decken ihn nur teilweise ab.
@@ -111,8 +121,12 @@ die Originalverfahren:
    Zufallstabellen. Die Nähe ist Entwurf, nicht Mechanismus.
 3. *(erledigt, H-070)* Wortgrenzen-Signatur gegen alle Familien: schließt Naibbe, Codebuch und
    Anagramm aus.
-4. **Zeile als Einheit:** Welche Erzeugungsweise produziert eine Wortgrenzen-Abhängigkeit, die *nur
-   innerhalb* der Zeile gilt? Kandidaten sind Generatoren, die Zeile für Zeile arbeiten (Tabelle oder
+4. **Zeile als Einheit** *(teilweise erledigt, H-080/H-081)*: Vers und Glossar erzeugen die Zeilen-
+   gebundenheit, fortlaufende Prosa nicht. Offen ist, ob ein Text **zugleich** zeilengebunden,
+   entropiearm, positionsstarr und längenschmal sein kann. Nächster Test: Verse oder Listen in einer
+   Sprache mit kleinem Lautinventar (z. B. hawaiianische Mele, ein Text pro Zeile), und die Frage,
+   welche Notation die Starrheit 0,19 erzeugt. Welche Erzeugungsweise produziert eine
+   Wortgrenzen-Abhängigkeit, die *nur innerhalb* der Zeile gilt? Kandidaten sind Generatoren, die Zeile für Zeile arbeiten (Tabelle oder
    Gitter je Zeile), Chiffren mit Zustand, der am Zeilenanfang zurückgesetzt wird, und
    Notationssysteme, bei denen die Wortgrenze innerhalb der Zeile keine Sprachgrenze ist. Ein solcher
    Test muss die Zeilenrücksetzung **und** h2, Starrheit sowie sd_len zugleich treffen.
@@ -139,6 +153,8 @@ die Originalverfahren:
 | Phase 2 | Opus-Köderprüfung 3/5 | Kontrollaufbau ließ den Originalwortlaut über Kontextzeilen durchsickern; Anker-Effekt beim Lesen |
 | Phase 2 | Haiku-Batch b16 | Beschreibungen um ein Bild verschoben; entdeckt über Folionummer und Seitenverhältnis |
 | Holdout-Design v1 | – | hätte einzigartige Schichten (Rosetten) komplett entzogen; vor jeder Kennzahl korrigiert |
+| H-010 (Reichweite) | „natürliche Sprache ausgeschlossen“ über h2 | gilt nicht für Sprachen mit kleinem Lautinventar (Hawaiianisch h2 2,59, H-082) |
+| Iteration 3/4 | Zeilengebundenheit als Argument gegen Sprache | Verse zeigen sie ebenso (H-081) |
 
 **Muster:** Jeder große Effekt, der nur gegen ein naives Permutations-Nullmodell stand, ist bei einem
 strengeren Nullmodell oder auf dem Holdout geschrumpft oder verschwunden. Bestanden haben Kennzahlen
@@ -188,6 +204,7 @@ mit großen Abständen (h2, Längenstreuung) und Strukturbefunde mit z > 5 auf d
 | Köder-Nachtest | Sonnet 5.5 | 0,15 Mio. | 0,2–0,4 US-$ |
 | Köder-Nachtest und Blindtranskription | Opus 5.5 | 0,72 Mio. | 3–4 US-$ |
 | Hypothesengenerator | Fable 5.2 | 0,16 Mio. | 2–4 US-$ |
+| Korpusbeschaffung Iteration 4 | Opus 5.5 (Subagent) | 0,25 Mio. | 1–2 US-$ |
 | Iteration 3 (H-070, H-072, H-073) | lokal | – | – |
 | Korpusbeschaffung, Recherche | Opus 5.5 (Subagenten) | 0,5 Mio. | 2–3 US-$ |
 

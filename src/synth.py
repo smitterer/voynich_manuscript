@@ -410,3 +410,16 @@ def copy_postprocess(words, rng, c=0.2, k=3, mu=0.5):
         else:
             out.append(list(w))
     return out
+
+
+def anagram_edges(words, rng):
+    """H-083: first and last letter fixed, interior letters permuted at random (per token)."""
+    out = []
+    for w in words:
+        w = list(w)
+        if len(w) > 3:
+            mid = w[1:-1]
+            rng.shuffle(mid)
+            w = [w[0]] + mid + [w[-1]]
+        out.append(w)
+    return out
