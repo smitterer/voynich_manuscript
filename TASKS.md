@@ -9,6 +9,6 @@ Status: [x] erledigt · [~] läuft · [ ] offen. Nach jeder Phase: Zusammenfassu
       Transliterations-Stichprobe (vorher Kostenschätzung)
 - [x] **Phase 3 – Basis-Statistik**: Metriken je Teilkorpus, Vergleichskorpora (natürlich + synthetisch),
       `results/baseline_report.md`
-- [ ] **Phase 4 – Hypothesen** (auf Opus): Familien in `hypotheses.md` pre-registrieren, testen, iterieren;
+- [~] **Phase 4 – Hypothesen** (auf Opus): erste Iteration abgeschlossen, Holdout-Validierung offen: Familien in `hypotheses.md` pre-registrieren, testen, iterieren;
       Label↔Illustration-Korrelation
 - [ ] **Phase 5 – Bericht**: `results/REPORT.md` inkl. „Wo wir uns selbst getäuscht haben könnten“

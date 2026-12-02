@@ -1,0 +1,19 @@
+Voynich {'h2': 2.0988, 'rigidity': 0.1869, 'sd_len': np.float64(1.7912), 'mean_len': np.float64(5.0154), 'msttr': 0.5136, 'drep': 0.0013, 'ded': -0.0106} 
+sigma {'h2': 0.0143, 'rigidity': 0.0016, 'sd_len': 0.0136, 'mean_len': 0.027, 'msttr': 0.009, 'drep': 0.0006, 'ded': 0.0017}
+
+H-050: 0 of 72 grid points pass (seed 1)
+               params  max_abs_z  z_h2  z_rigidity  z_sd_len  z_mean_len  z_msttr  z_drep  z_ded
+    W=10,mu=1,a=0,d=0      31.21 15.11      -31.21     18.09        2.70   -19.60   -2.80   5.50
+  W=10,mu=0.5,a=0,d=0      31.76 18.54      -23.08     -1.89      -16.70   -31.76   -6.16   6.39
+W=10,mu=0.5,a=0,d=0.1      32.33 18.39      -28.14     -0.45      -32.33   -31.98   -0.45   6.46
+
+H-051: 0 of 24 grid points pass (seed 1)
+               params  max_abs_z  z_h2  z_rigidity  z_sd_len  z_mean_len  z_msttr  z_drep  z_ded
+ita,c=0.1,k=10,mu=0.5       8.64  1.80       -8.64     -5.06        7.81     3.57    5.49   2.91
+  ita,c=0.1,k=10,mu=1       9.77  3.28       -9.77     -4.47        8.31     5.71    1.44   3.52
+  lat,c=0.2,k=10,mu=1      10.81  5.00      -10.14     -9.96       10.49     6.34   10.81  -0.56
+
+seed-2 replication:
+  hyp                  params  max_abs_z  passes  z_h2  z_rigidity  z_sd_len  z_mean_len  z_msttr  z_drep  z_ded
+H-050 W=10,mu=1.0,a=0.0,d=0.0      28.00   False 10.94      -28.00     25.51        0.19   -19.57   -2.17   4.95
+H-051   ita,c=0.1,k=10,mu=0.5       8.58   False  2.04       -8.58     -4.35        8.03     3.56    6.61   2.43

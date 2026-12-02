@@ -319,3 +319,22 @@ auch auf dem **Holdout** gilt (Validierung am Projektende).
 - Hinweis: Ein bestehender Punkt zeigt nur, dass Chiffre plus Kopieren mit den Kennzahlen
   **vereinbar** ist. Das Kopieren macht einen Teil des Texts bedeutungslos, im Sinne von nicht
   entschlüsselbar.
+
+### Ergebnisse H-050 und H-051 (2026-12-02; `src/test_generators.py`, `results/generators_grid.csv`)
+
+Voynich-Referenz (EVA): h2 2,099 (σ 0,014), Starrheit 0,187 (σ 0,0016), sd_len 1,79 (0,014),
+Ø Länge 5,02 (0,027), MSTTR 0,514 (0,009), Δrep +0,0013 (0,0006), Δed −0,0106 (0,0017).
+
+- **H-050:** 0 von 72 Gitterpunkten bestehen. Bester Punkt W = 10, μ = 1, a = 0, d = 0 mit maximal
+  31σ Abstand: Starrheit −31σ, MSTTR −20σ, sd_len +18σ, h2 +15σ. Mit Seed 2 sind es 28σ.
+  **Falsifiziert** für diese vereinfachte Klasse. Kopieren mit Abwandeln über die
+  Ersetzungstabelle zerstört die starre Wortstruktur. Über Timm & Schinners Originalverfahren sagt das
+  nichts aus.
+- **H-051:** 0 von 24 Gitterpunkten bestehen. Bester Punkt ita, c = 0,1, k = 10, μ = 0,5 mit maximal 8,6σ:
+  h2 +1,8σ und Δed +2,9σ liegen innerhalb, Starrheit −8,6σ, Ø Länge +7,8σ, Δrep +5,5σ und sd_len −5,1σ
+  liegen außerhalb. Mit Seed 2 sind es 8,6σ. **Falsifiziert** für diese Implementierung. Die Mischung
+  kommt auf mehreren Kennzahlen näher als alle anderen Familien. Was scheitert, sind die Größen,
+  die die Mutationstabelle beschädigt.
+- **Folgerung für die nächste Iteration:** Ein Kopierprozess, der die Slot-Struktur erhält, also nur
+  slot-gleiche Glyphen ersetzt statt aus der groben `SIMILAR`-Tabelle, ist der naheliegende nächste
+  Test für beide Klassen. Er ist hier nicht registriert und nicht gerechnet.

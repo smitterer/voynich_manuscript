@@ -20,6 +20,7 @@ Degrees of freedom of every generator are listed in GENERATOR_DOF (used in Phase
 """
 from __future__ import annotations
 
+import math
 import random
 import re
 import unicodedata
@@ -351,3 +352,59 @@ def codebook(words, rng, shuffle_block: int = 0):
             target[i:i + shuffle_block] = blk
     m = {w: target[i % len(target)] for i, w in enumerate(pt)}
     return [list(m["".join(x)]) for x in words]
+
+
+def _poisson(rng, lam):
+    k, p, L = 0, 1.0, math.exp(-lam)
+    while True:
+        p *= rng.random()
+        if p <= L:
+            return k
+        k += 1
+
+
+def mutate(units_list, rng, mu):
+    w = list(units_list)
+    for _ in range(_poisson(rng, mu)):
+        idx = [i for i, u in enumerate(w) if u in SIMILAR]
+        if idx:
+            i = rng.choice(idx)
+            w[i] = rng.choice(SIMILAR[w[i]])
+    return w
+
+
+def self_citation(seed_lines, n_words, rng, window=3, mu=1.0, add_prefix=0.1, drop=0.1, page_lines=30):
+    """H-050: parametrised copy-and-mutate generator (own simplified version)."""
+    from voytok import units
+    line_len = voynich_line_lengths()
+    out_lines, page, total = [], [], 0
+    while total < n_words:
+        if len(page) >= page_lines:
+            page = []
+        src = page[-window:] if page else seed_lines
+        pool = [w for ln in src for w in ln]
+        ln = []
+        for _ in range(rng.choice(line_len)):
+            w = mutate(units(rng.choice(pool), "glyph"), rng, mu)
+            if rng.random() < add_prefix:
+                w = [rng.choice(PREFIXES)] + w
+            elif rng.random() < drop and len(w) > 2:
+                w = w[1:]
+            ln.append("".join(w))
+        page.append(ln)
+        out_lines.append(ln)
+        total += len(ln)
+    return out_lines
+
+
+def copy_postprocess(words, rng, c=0.2, k=3, mu=0.5):
+    """H-051: with prob. c replace a ciphertext word by a mutated copy of one of the last k words."""
+    from voytok import units
+    out = []
+    for w in words:
+        if out and rng.random() < c:
+            src = rng.choice(out[-k:])
+            out.append(list("".join(mutate(units("".join(src), "glyph"), rng, mu))))
+        else:
+            out.append(list(w))
+    return out
