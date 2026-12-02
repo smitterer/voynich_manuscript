@@ -6,6 +6,7 @@ they are candidates, not findings, until the false-alarm rate is known to be low
 Output: results/phase2_translit_spotcheck.md
 """
 import json
+import sys
 from pathlib import Path
 
 import pandas as pd
@@ -14,10 +15,15 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def main():
+    """usage: eval_translit_check.py [raw_dir_name] [pages...]  (default translit_raw, all pages)"""
+    raw = sys.argv[1] if len(sys.argv) > 1 else "translit_raw"
+    only = set(sys.argv[2:])
     key = json.loads((ROOT / "data/tagging/translit_key.json").read_text())
+    if only:
+        key = {k: v for k, v in key.items() if k in only}
     rows = []
     for pg, items in key.items():
-        f = ROOT / f"data/tagging/translit_raw/{pg}.json"
+        f = ROOT / f"data/tagging/{raw}/{pg}.json"
         got = {x["id"]: x for x in json.loads(f.read_text())["lines"]} if f.exists() else {}
         for it in items:
             g = got.get(it["id"], {})
@@ -44,7 +50,9 @@ def main():
     flagged = gen[gen.verdict == "obvious_deviation"]
     md += [flagged[["id", "line", "pos", "detail", "eva"]].to_markdown(index=False) if len(flagged) else "keine", ""]
     md += ["## Köder im Detail", "", dec[["id", "verdict", "pos", "true_pos", "replaced", "by", "detail"]].to_markdown(index=False), ""]
-    (ROOT / "results/phase2_translit_spotcheck.md").write_text("\n".join(md) + "\n")
+    suffix = "" if raw == "translit_raw" else "_" + raw.removeprefix("translit_raw_")
+    md[0] += f" — {raw}"
+    (ROOT / f"results/phase2_translit_spotcheck{suffix}.md").write_text("\n".join(md) + "\n")
     print("\n".join(md))
 
 

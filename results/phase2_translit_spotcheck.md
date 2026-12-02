@@ -1,4 +1,4 @@
-# Phase 2b – Transliterations-Stichprobe (Bild vs. ZL) mit Positivkontrolle
+# Phase 2b – Transliterations-Stichprobe (Bild vs. ZL) mit Positivkontrolle — translit_raw
 
 15 Folios, 45 echte Zeilen, 15 Köderzeilen (ein Wort durch ein Korpuswort ähnlicher Länge ersetzt).
 

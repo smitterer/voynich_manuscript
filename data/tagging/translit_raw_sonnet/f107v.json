@@ -1,0 +1,6 @@
+{"page":"f107v","lines":[
+{"id":"f107v-L1","verdict":"matches","word_position":null,"detail":"Found: paragraph-start line (p-gallows first word, short 'or', 'ar', then kalkal with two gallows, then q-word and p-gallows words at end); 10 words, no obvious deviation."},
+{"id":"f107v-L2","verdict":"cannot_judge","word_position":null,"detail":"Very dense page, could not locate line 26 reliably."},
+{"id":"f107v-L3","verdict":"cannot_judge","word_position":null,"detail":"Very dense page, could not locate line 14 reliably."},
+{"id":"f107v-L4","verdict":"cannot_judge","word_position":null,"detail":"Very dense page, could not locate line 33 reliably."}
+]}

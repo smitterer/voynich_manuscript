@@ -80,3 +80,25 @@ Zwei Köder hat es sogar als „passt“ durchgewunken. Ohne Positivkontrolle h�
 Abweichung gefunden“ wie eine Bestätigung der Transliteration ausgesehen.
 Die Transliterationsunsicherheit ist deshalb weiter nur über die Konkordanz der sieben
 Fassungen aus Phase 1 belegt: Zeichenfehlerrate 1,5–3,8 %, je Zeichen ausgewiesen.
+
+## Nachtest mit Sonnet 5.5 (3 Folios, gleiche Aufträge und Köder)
+
+Folios f2r, f52r, f107v: 9 echte Zeilen und 3 Köder. Details in
+`results/phase2_translit_spotcheck_sonnet.md`.
+
+| Modell | Köder erkannt | Köder als „passt“ | echte Zeilen „passt“ | Fehlalarme | nicht beurteilbar |
+|---|---:|---:|---:|---:|---:|
+| Haiku 5.5 | 0/3 | 1 | 0/9 | 0 | 11/12 |
+| Sonnet 5.5 | **1/3, Wortposition richtig** | 1 | 6/9 | 0 | 4/12 |
+
+- Sonnet verortet Zeilen auf locker beschriebenen Kräuterseiten. Auf f2r hat es den Köder an
+  Wortposition 5 gefunden und die Bildform richtig beschrieben: „ch/cth-artiges Wort mit y am
+  Ende“, das Original ist `ckholsy`.
+- Auf der dichten Rezeptseite f107v fand es 3 von 4 Zeilen nicht.
+- Ein Köder mit ähnlicher Form (`cheey` → `chol`) ging als „passt“ durch.
+- Bei 3 Ködern ist die Trefferquote statistisch kaum bestimmt: 33 %, 95-%-Intervall etwa
+  1–91 %. Belastbar ist nur: Sonnet kann den Abgleich prinzipiell, Haiku nicht.
+- Protokollabweichung: Sonnet hat seine Dateien mit Bash statt mit Write geschrieben, entgegen
+  der Anweisung. Inhaltlich ohne Folgen, aber vermerkt.
+
+Verbrauch: ≈ 0,15 Mio. Sonnet-Tokens, zum API-Preis etwa 0,2–0,4 US-$.

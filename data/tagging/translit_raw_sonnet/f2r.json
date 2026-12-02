@@ -1,0 +1,6 @@
+{"page":"f2r","lines":[
+{"id":"f2r-L1","verdict":"obvious_deviation","word_position":5,"detail":"Line found (6 words, first word starts with a gallows, 5th word has p-type gallows). Last word looks like a ch/cth-type word ending in a y-like glyph, not 'kodaiin' ending in n; low-moderate confidence."},
+{"id":"f2r-L2","verdict":"matches","word_position":null,"detail":"7 words in the column layout, qot-laiin start, cth-type 2nd word with gallows, single y, ending in a ch-type word; no obvious deviation."},
+{"id":"f2r-L3","verdict":"matches","word_position":null,"detail":"7 words; word 0 starts with o and has a gallows t in the middle, 'al' short word, shodaiin-like long word, final 'dan' present; no obvious deviation."},
+{"id":"f2r-L4","verdict":"cannot_judge","word_position":null,"detail":"Page is a multi-column layout and the lower paragraph's lines are shorter than the 9-word transliteration; could not locate the line reliably."}
+]}
