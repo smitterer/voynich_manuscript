@@ -234,3 +234,19 @@ auch auf dem **Holdout** gilt (Validierung am Projektende).
   Mittel 0,854, 95-%-Quantil 0,880. **H-044 falsifiziert.** Labels sind nicht häufiger
   zusammengeschrieben als Fließtextwörter. Warum Labels von der Wortgrammatik abweichen, ist
   weiter offen.
+
+## R-1: Robustheit der Wortfolge-Ausschlüsse gegen Positionseffekte (zu H-010…H-017)
+
+- Registriert: 2026-12-02, **nach** dem Ergebnis von H-010…H-017 (siehe unten), **vor** dieser Prüfung.
+- Bedenken: Voynich-Wörter am Zeilenanfang und -ende unterscheiden sich stark von anderen (Phase 3:
+  KL 0,55 bzw. 0,30). Das Seiten-Nullmodell paart nach Permutation Rand- mit Mittelwörtern. Das allein
+  kann Zufallspaare unähnlicher machen und ein negatives Δed bzw. ein positives Δrep vortäuschen.
+  Den Vergleichstexten in Pseudo-Zeilen fehlt dieser Effekt.
+- Prüfung: Δrep und Δed nur über benachbarte Paare **innerhalb einer Zeile**, deren beide Wörter
+  **weder erstes noch letztes Wort der Zeile** sind (Zeilen mit ≥ 4 Wörtern). Nullmodell: Die
+  Mittelwörter einer Seite werden untereinander permutiert und in die Mittelpositionen
+  zurückgesetzt; 200 Ziehungen. Dieselbe Rechnung läuft für alle Familien-Instanzen (neue Hüllen)
+  und für alle 6 Voynich-Varianten. σ per Seiten-Bootstrap (100 × 30).
+- Regel: Ein Wortfolge-Ausschluss aus H-010…H-017 bleibt nur bestehen, wenn er unter R-1 nach
+  derselben 3σ-Regel ebenfalls gilt. Andernfalls wird er zurückgenommen. Die Familie bleibt dann nur
+  falsifiziert, wenn eine andere entscheidende Kennzahl (h2, sd_len) sie allein trägt.

@@ -1,0 +1,51 @@
+scheme  comma_split     h2  sd_len   drep     ded  sigma_h2  sigma_drep  sigma_ded  sigma_sd_len
+   eva         True 2.0988  1.7912 0.0013 -0.0106    0.0143      0.0006     0.0017        0.0136
+   eva        False 2.1140  1.8440 0.0017 -0.0127    0.0145      0.0006     0.0016        0.0137
+ glyph         True 2.4117  1.6347 0.0013 -0.0139    0.0211      0.0006     0.0018        0.0120
+ glyph        False 2.4334  1.7064 0.0017 -0.0156    0.0214      0.0006     0.0017        0.0115
+glyph2         True 2.5108  1.4239 0.0013 -0.0152    0.0193      0.0006     0.0016        0.0104
+glyph2        False 2.5357  1.5076 0.0017 -0.0169    0.0195      0.0006     0.0015        0.0101
+            family metric  decisive  n_instances  env_min  env_max  voynich_min  voynich_max  min_sigma_distance  excluded
+     H-010 natural     h2      True            8   3.0306   3.8292       2.0988       2.5357             25.3692      True
+     H-010 natural   drep      True            8  -0.0164  -0.0038       0.0013       0.0017              8.6860      True
+     H-010 natural    ded      True            8   0.0021   0.0190      -0.0169      -0.0106              7.4155      True
+     H-010 natural sd_len     False            8   1.3905   2.7045       1.4239       1.8440              0.0000     False
+H-011 substitution     h2      True            8   3.0306   3.8292       2.0988       2.5357             25.3692      True
+H-011 substitution   drep      True            8  -0.0164  -0.0038       0.0013       0.0017              8.7181      True
+H-011 substitution    ded      True            8   0.0020   0.0192      -0.0169      -0.0106              7.3321      True
+H-011 substitution sd_len     False            8   1.3905   2.7045       1.4239       1.8440              0.0000     False
+H-012 abbreviation     h2     False            3   3.0488   3.8292       2.0988       2.5357             26.3007      True
+H-012 abbreviation   drep      True            3  -0.0164  -0.0060       0.0013       0.0017             12.5014      True
+H-012 abbreviation    ded      True            3   0.0061   0.0176      -0.0169      -0.0106              9.7248      True
+H-012 abbreviation sd_len     False            3   2.3993   2.7045       1.4239       1.8440             40.6455      True
+  H-013 homophonic     h2      True           48   4.0407   5.9400       2.0988       2.5357             75.1681      True
+  H-013 homophonic   drep      True           48  -0.0040  -0.0001       0.0013       0.0017              2.3641     False
+  H-013 homophonic    ded      True           48  -0.0002   0.0068      -0.0169      -0.0106              6.0783      True
+  H-013 homophonic sd_len     False           48   1.3905   2.7045       1.4239       1.8440              0.0000     False
+     H-014 verbose     h2     False           16   1.9675   3.0471       2.0988       2.5357              0.0000     False
+     H-014 verbose   drep      True           16  -0.0166  -0.0038       0.0013       0.0017              8.6443      True
+     H-014 verbose    ded      True           16   0.0049   0.0200      -0.0169      -0.0106              9.0403      True
+     H-014 verbose sd_len      True           16   2.3534   5.8545       1.4239       1.8440             37.2828      True
+      H-015 naibbe     h2     False           24   2.0439   2.1189       2.0988       2.5357              0.0000     False
+      H-015 naibbe   drep      True           24  -0.0031  -0.0015       0.0013       0.0017              4.7064      True
+      H-015 naibbe    ded      True           24  -0.0016   0.0059      -0.0169      -0.0106              5.2310      True
+      H-015 naibbe sd_len     False           24   1.5899   1.7173       1.4239       1.8440              0.0000     False
+     H-016 anagram     h2     False           32   2.5586   4.3863       2.0988       2.5357              1.1741     False
+     H-016 anagram   drep      True           32  -0.0166  -0.0007       0.0013       0.0017              3.3710      True
+     H-016 anagram    ded      True           32   0.0031   0.0212      -0.0169      -0.0106              7.9551      True
+     H-016 anagram sd_len     False           32   1.3905   2.7045       1.4239       1.8440              0.0000     False
+    H-017 codebook     h2     False           16   1.9249   2.2480       2.0988       2.5357              0.0000     False
+    H-017 codebook   drep      True           16  -0.0165  -0.0038       0.0013       0.0017              8.6789      True
+    H-017 codebook    ded     False           16  -0.0014   0.0179      -0.0169      -0.0106              5.3742      True
+    H-017 codebook sd_len     False           16   1.6666   1.9269       1.4239       1.8440              0.0000     False
+
+FAMILY FALSIFIED (registered rule):
+family
+H-010 natural         True
+H-011 substitution    True
+H-012 abbreviation    True
+H-013 homophonic      True
+H-014 verbose         True
+H-015 naibbe          True
+H-016 anagram         True
+H-017 codebook        True

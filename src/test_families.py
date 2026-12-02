@@ -64,8 +64,15 @@ def specs():
     return out
 
 
+MEDIAL = "--r1" in sys.argv  # R-1 robustness: line-medial pairs, position-stratified null
+
+
 def measure(t: M.Text, n_perm: int, seed: int) -> dict:
     rng = random.Random(seed)
+    if MEDIAL:
+        nm = M.neighbours_medial(t, rng, n_perm)
+        return dict(h2=M.entropies(t)["h2"], sd_len=M.basic(t)["sd_len"],
+                    drep=nm["rep_obs"] - nm["rep_null"], ded=nm["ed_obs"] - nm["ed_null"])
     nb = M.neighbours(t, rng, n_perm)
     return dict(h2=M.entropies(t)["h2"], sd_len=M.basic(t)["sd_len"],
                 drep=nb["adjacent_repeat_rate"]["obs"] - nb["adjacent_repeat_rate"]["null_mean"],
@@ -123,10 +130,11 @@ def main():
         inst = pd.DataFrame(list(ex.map(run_instance, specs())))
         vpt = pd.DataFrame(list(ex.map(run_voynich_point, VARIANTS)))
         boots = pd.DataFrame(list(ex.map(run_boot, [(v, b) for v in VARIANTS for b in range(N_BOOT)])))
-    inst.to_csv(ROOT / "results/families_instances.csv", index=False)
+    sfx = "_r1" if MEDIAL else ""
+    inst.to_csv(ROOT / f"results/families_instances{sfx}.csv", index=False)
     sig = boots.groupby(["scheme", "comma_split"])[["h2", "drep", "ded", "sd_len"]].std().add_prefix("sigma_")
     vpt = vpt.merge(sig, left_on=["scheme", "comma_split"], right_index=True)
-    vpt.to_csv(ROOT / "results/families_voynich.csv", index=False)
+    vpt.to_csv(ROOT / f"results/families_voynich{sfx}.csv", index=False)
 
     rows = []
     for fam, decisive in FAMILIES.items():
@@ -142,7 +150,7 @@ def main():
                              env_min=lo, env_max=hi, voynich_min=vpt[m].min(), voynich_max=vpt[m].max(),
                              min_sigma_distance=min(dists), excluded=min(dists) > 3))
     ver = pd.DataFrame(rows)
-    ver.to_csv(ROOT / "results/families_verdicts.csv", index=False)
+    ver.to_csv(ROOT / f"results/families_verdicts{sfx}.csv", index=False)
     fam_v = ver[ver.decisive].groupby("family").excluded.any()
     print(vpt.round(4).to_string(index=False))
     print(ver.round(4).to_string(index=False))
