@@ -850,3 +850,74 @@ Substitution ist in allen Kennzahlen identisch mit dem Klartext.)
   Zuordnungstabelle. Diese Lesart ist eine Deutung von drei Fehlschlägen und kein Test. Sie müsste
   als eigene Hypothese registriert werden. Ein möglicher Prüfweg: B_in eines Klartexts unter
   Zuordnungen, die Ränder lautgetreu lassen und das Wortinnere beliebig verschlüsseln.
+
+---
+
+# Iteration 6 (registriert 2026-12-02, vor Beschaffung des Sanskrit-Korpus und vor jeder Berechnung)
+
+**Anlass:** Iteration 5 legt nahe, dass Voynichs Wortgrenzen-Abhängigkeit (B_in 0,17) nur entsteht,
+wenn die Wortränder **lautgetreu** sind. Vorab bekannt aus H-070/H-090: Natürliche Texte erreichen in
+Buchstaben nur B_in 0,04–0,14 (Höchstwert Altvenezianisch). Eine Abbildung der Ränder kann das MI
+nicht wesentlich über den Klartextwert heben (Datenverarbeitungs-Ungleichung; die Nullkorrektur
+ändert das nur geringfügig). Deshalb braucht der Test eine Sprache, deren **Schrift** Lautverschmelzungen
+an der Wortgrenze festhält: Sanskrit mit geschriebenem Sandhi. Wie Hawaiianisch (H-082) ist das ein
+**Vergleich des Mechanismus**, keine Herkunftsbehauptung.
+
+## H-100: Lautgetreue Wortränder plus Voynich-Wortinneres treffen alle fünf Kennzahlen zugleich
+- **Verfahren** (`synth.edge_faithful`):
+  - Voynich-Wörter des Explorationsteils (EVA, Komma als Wortgrenze) mit mindestens 2 Zeichen werden
+    in Anfangszeichen, Inneres (Zeichenfolge dazwischen, auch leer) und Endzeichen zerlegt. Daraus
+    entstehen drei Inventare, nach Häufigkeit geordnet.
+  - Jedes Klartext-Wort (Buchstaben) wird zu A(erster Buchstabe) + I(Inneres als Typ) + E(letzter
+    Buchstabe). Ein einbuchstabiges Wort x wird zu A(x) + E(x).
+  - **T1 (Rang):** Alle drei Tabellen nach Rang. Gibt es mehr Klartext-Einheiten als
+    Inventareinträge, wird zyklisch zugeordnet; mehrere Klartext-Einheiten fallen dann zusammen.
+  - **T2 (Zufall):** Für A und E je eine zufällige Permutation über dieselben Rangplätze, für I eine
+    zufällige Zuordnung, gewichtet nach Inventarhäufigkeit. 100 Seeds je Klartext.
+  - **K (Kontrolle, willkürliche Ränder):** Anfangs- und Endzeichen hängen nicht vom Buchstaben,
+    sondern vom Klartext-**Worttyp** ab. Sie werden je Typ fest gezogen, gewichtet nach
+    Inventarhäufigkeit. Das Innere wird wie bei T1 gebildet. 20 Seeds je Klartext.
+- **Klartexte:** alle Buchstabenkorpora (lat, ita, pro, gmh, ces_old, heb, ara, lat_verse, haw,
+  lat_ger_mac, yid_old, ita_north, bar_early) sowie `san_verse` (H-101). Länge: die ersten 28.566
+  Wörter oder der ganze Text. Pseudo-Zeilen wie in H-091.
+- **Kennzahlen und σ:** wie H-091 (EVA; h2, Starrheit, sd_len, Ø Länge, B_in; Voynich-Explorationsteil).
+- **Vorhersage:** Mindestens eine T1-Instanz liegt auf allen 5 Kennzahlen innerhalb von 3σ.
+- **Falsifikation:** keine T1-Instanz.
+- **Erwartung vorab:** Ohne Sanskrit ist die Vorhersage wegen B_in voraussichtlich falsch. Der Test
+  sagt dann vor allem etwas über die übrigen vier Kennzahlen und über den Abstand von T1 zu K.
+- **Wenn die Vorhersage hält:**
+  - Prüfung gegen den Voynich-Holdout (Punkt und σ aus `boundary_voynich_holdout.csv` bzw. dem
+    Holdout-Bootstrap);
+  - B_in(T1) muss über dem 95. Perzentil von K liegen (sonst kommt B nicht von den lautgetreuen
+    Rändern).
+- **Berichtet wird zusätzlich:** B_in des Klartexts in Buchstaben, damit sichtbar wird, wie viel die
+  Abbildung erhält.
+
+## H-101: Geschriebenes Sandhi erreicht Voynichs Wortgrenzen-Abhängigkeit
+- **Korpus `san_verse`:**
+  - Sanskrit-Verstext in IAST, **mit angewandtem Sandhi** (Saṃhitā-Form, keine aufgelöste
+    Padapāṭha-Fassung), mindestens 10.000 Wörter, aus GRETIL.
+  - Bevorzugt Bhagavadgītā und weitere Kapitel aus dem Mahābhārata oder Rāmāyaṇa.
+  - Eine Zeile entspricht einem Halbvers, wie ihn die Edition setzt. Kapitel bilden die Seiten.
+  - Versnummern, Daṇḍas und Satzzeichen werden entfernt; Normalisierung mit `synth.normalise_word`
+    (der Avagraha fällt dabei weg).
+- **Kennzahl:** B_in in Buchstaben, Unicode-Buchstaben als Einheiten, auf den echten Zeilen (wie
+  H-081). Schwelle aus dem Voynich-Explorationsteil (EVA, Komma als Wortgrenze): B = 0,1735,
+  σ = 0,0097.
+- **Vorhersage:** B_in(san_verse) ≥ B_voy − 3σ = 0,144.
+- **Falsifikation:** B_in < 0,144.
+- **Wenn die Vorhersage hält:** dieselbe Prüfung gegen den Voynich-Holdout-Wert (B − 3σ des Holdouts).
+- **Nur berichtet, kein Kriterium:**
+  - B_in mit IAST-Digraphen als einer Einheit (kh gh ch jh ṭh ḍh th dh ph bh ai au);
+  - h2, Starrheit, sd_len, Ø Länge;
+  - B_in nach Umbruch in Pseudo-Zeilen.
+
+## H-102: Sandhi-Verse zeigen die Voynich-Signatur aus H-062/H-063
+- **Begründung:** Am Ende eines Halbverses wird Sandhi in Editionen meist nicht angewandt. Das
+  ergäbe eine starke Wortgrenzen-Abhängigkeit, die am Zeilenumbruch endet. Allein zeigt ein niedriges
+  R nichts, denn lateinische Verse ohne Sandhi haben ebenfalls R = 0,04 (H-081). Aussagekräftig ist
+  erst die **Kombination**.
+- **Kennzahl:** R = B_lb / B_in auf `san_verse` (Halbvers-Zeilen, Kapitel als Seiten;
+  `test_linebreak.ratio`).
+- **Vorhersage:** B_in ≥ 0,144 (H-101) **und** R ≤ 0,5.
+- **Falsifikation:** eine der beiden Bedingungen verfehlt.
