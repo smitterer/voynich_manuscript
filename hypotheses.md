@@ -287,3 +287,35 @@ auch auf dem **Holdout** gilt (Validierung am Projektende).
 - Kunstsprachen.
 
 **Status:** Ausschluss auf dem Explorationsteil; die Holdout-Validierung steht aus.
+
+## H-050: Selbstzitat-Generator (Klasse „Kopieren + Abwandeln“, ohne Klartext)
+
+- Registriert: 2026-12-02, abgeleitet aus dem Rest von H-010…H-017: Die Wortfolge verlangt einen
+  Rückgriff auf den bereits geschriebenen Text.
+- Implementierung: `synth.timm_like` mit Parametern. Es ist eine **eigene vereinfachte Fassung, keine
+  Portierung von Timm & Schinner**. Ein Ergebnis betrifft diese Klasse, nicht deren Algorithmus.
+- Parameter-Gitter (72 Punkte = Freiheitsgrade der Suche):
+  - Kopierfenster W ∈ {1, 3, 10} Zeilen
+  - mittlere Mutationszahl μ ∈ {0,5; 1; 1,5; 2} (Poisson)
+  - Präfix-Zusatzrate a ∈ {0; 0,1; 0,2}
+  - Abwurfrate d ∈ {0; 0,1}
+  - Starttext: die ersten 20 Zeilen des Explorationsteils (ebenfalls ein Freiheitsgrad)
+- Kennzahlen (EVA, `,` als Grenze): h2, Starrheit, sd_len, Ø Länge, MSTTR, Δrep, Δed; Werte und σ
+  aus dem Seiten-Bootstrap des Voynich-Texts (100 × 30).
+- Vorhersage: Mindestens ein Gitterpunkt liegt auf **allen 7 Kennzahlen** innerhalb von 3σ, und
+  derselbe Punkt besteht mit einem neuen Seed erneut.
+- Falsifikation: kein Gitterpunkt erfüllt das. Berichtet wird außerdem der beste Punkt (kleinster
+  maximaler σ-Abstand) und die Anzahl bestehender Punkte als Maß für die Überanpassung.
+
+## H-051: Hybrid – Naibbe-Chiffre plus Kopieren durch den Schreiber
+
+- Registriert: 2026-12-02. Prüft, ob eine Chiffre mit natürlichem Klartext durch einen zusätzlichen
+  lokalen Kopierprozess die Wortfolge erreichen kann.
+- Verfahren: Der Naibbe-Chiffretext (lat bzw. ita, Deck 78) wird nachbearbeitet. Mit
+  Wahrscheinlichkeit c wird ein Chiffrewort ersetzt durch eine Kopie eines der letzten k Wörter, die
+  Poisson(μ) ähnliche Glyphen-Ersetzungen erhält (Tabelle `SIMILAR`).
+- Gitter: c ∈ {0,1; 0,2; 0,3}, k ∈ {3, 10}, μ ∈ {0,5; 1} → 12 Punkte × 2 Klartexte = 24.
+- Kennzahlen, Kriterium, Seed-Wiederholung und Falsifikation wie H-050.
+- Hinweis: Ein bestehender Punkt zeigt nur, dass Chiffre plus Kopieren mit den Kennzahlen
+  **vereinbar** ist. Das Kopieren macht einen Teil des Texts bedeutungslos, im Sinne von nicht
+  entschlüsselbar.
