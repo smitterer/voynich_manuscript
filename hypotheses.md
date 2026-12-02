@@ -44,5 +44,30 @@ Vorlage:
 - Freiheitsgrade: Wahl der Ähnlichkeitsmetrik (Kosinus, Top-500), Mindestlänge 50, Matching-
   Variablen. Sensitivität (nicht entscheidungsrelevant): Top-200/Top-1000, Glyphen-Tokenisierung.
 - Validierung auf dem Holdout: dieselben Paartypen, wenn mindestens ein Blatt im Holdout liegt.
-- Ergebnis: (erst nach dem Lauf)
+- Ergebnis (2026-12-02, `src/test_h001.py`, `results/h001.json`): 157 Seiten.
+  (b) Blattübergänge: 75 Paare, Ähnlichkeit 0,394 gegen Null 0,365, **d = 0,165**, p_Holm = 0,008.
+  (a) Recto/Verso: 82 Paare, 0,512 gegen 0,441, d = 0,465, p_Holm = 0,0002 → Trennschärfe belegt.
+  **H-001 nicht falsifiziert:** (b) ist signifikant, verfehlt aber das registrierte Mindestmaß
+  d ≥ 0,2. Sensitivität (nicht entscheidungsrelevant): Top-200 d = 0,152 (p_Holm 0,018), Top-1000
+  d = 0,161 (0,008), Glyphen-Tokenisierung identisch mit EVA (gleiche Wortformen). Der kleine,
+  stabile Resteffekt an Blattübergängen ist nicht null und wird in H-002 gezielt untersucht.
+  Holdout-Validierung: ausstehend (gesammelt am Projektende).
 
+
+## H-002: Der Resteffekt an Blattübergängen stammt aus konjugierten Öffnungen (Lagenmitte)
+
+- Familie: Kodikologie
+- Registriert: 2026-12-02, **datengeleitet** nach dem Ergebnis von H-001 → beweiskräftig nur
+  die Holdout-Validierung; das Explorationsergebnis gilt als Hinweis.
+- Annahme: Liegen Blatt n und n+1 auf demselben Bifolium (Lagenmitte, `$B` gleich, gleiche Lage),
+  ist ihre Öffnung physisch untrennbar und bleibt bei jeder Umordnung von Bifolien erhalten. Bei
+  allen anderen Übergängen kann eine Umordnung die ursprüngliche Nachbarschaft zerstört haben.
+- Vorhersage: Übergänge (b) aufgeteilt in (b1) konjugiert (beide Blätter gleiche Lage und
+  gleiches `$B`) und (b2) nicht konjugiert. Unter H-002: d(b1 gegen Null) ≥ 0,3 und
+  d(b2 gegen Null) < 0,1.
+- Test: wie H-001 (gleiches Nullmodell, gleiche Metrik Top-500 EVA, 10.000 Ziehungen), Holm über
+  (b1) und (b2).
+- Falsifikationskriterium: d(b2) ≥ 0,1 mit p_Holm < 0,05 **oder** d(b1) < 0,3. Bei weniger als
+  8 konjugierten Paaren ist der Test nicht aussagekräftig.
+- Freiheitsgrade: keine zusätzlichen gegenüber H-001 (Aufteilung durch `$B`/`$Q` festgelegt).
+- Ergebnis: (erst nach dem Lauf)

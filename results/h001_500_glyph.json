@@ -1,0 +1,26 @@
+{
+ "hypothesis": "H-001",
+ "top_k": 500,
+ "scheme": "glyph",
+ "pages": 157,
+ "results": [
+  {
+   "test": "(b) leaf transition vs matched null",
+   "n_pairs": 75,
+   "obs_mean": 0.3938,
+   "null_mean": 0.3652,
+   "d": 0.165,
+   "p": 0.008399160083991601,
+   "p_holm": 0.008399160083991601
+  },
+  {
+   "test": "(a) recto/verso same leaf vs matched null",
+   "n_pairs": 82,
+   "obs_mean": 0.5121,
+   "null_mean": 0.4414,
+   "d": 0.465,
+   "p": 9.999000099990002e-05,
+   "p_holm": 0.00019998000199980003
+  }
+ ]
+}
