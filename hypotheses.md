@@ -398,3 +398,69 @@ zusätzliche Wiederholungen je 1.000 Wortpaare.
 
 Hinweis zu H-043: `labels_holdout.json` zeigt `falsified: true` bei leerer Liste. Das ist ein
 Programmierfehler, gemeint ist „nicht aussagekräftig“.
+
+---
+
+# Iteration 2 – aus dem Fable-Hypothesengenerator (registriert 2026-12-02)
+
+Quelle: `results/fable_proposals/hypotheses_proposed.md`. Ein Fable-Agent hatte nur den
+Explorations-Export, keinen Holdout. Er hat etwa 150 Statistiken explorativ angesehen. **Alle F-Hypothesen
+sind datengeleitet und gelten nur über den Holdout.** Ihre Vorhersagen und Falsifikationskriterien
+werden wörtlich übernommen. Holm wird über H-061…H-067 angewandt, Permutationen jeweils 1.000.
+
+## R-2: Wortfolge-Ausschlüsse unter längenerhaltendem Nullmodell (aus F-01)
+
+- Anlass: F-01 zeigt auf der Exploration, dass Δed unter einem Nullmodell, das die Längenfolge jeder
+  Zeile erhält, fast verschwindet (z −6,8 → −0,2). Auf dem Holdout repliziert Δed ohnehin nicht. Offen
+  ist, ob **Δrep** dasselbe Schicksal hat, denn identische Wörter haben gleiche Länge.
+- Prüfung: wie R-1 (zeilenmittige Paare), aber die Mittelwörter werden **innerhalb von (Seite, Länge
+  in Einheiten)** permutiert (N-page×len). Gerechnet für alle Familien-Instanzen und für Voynich in 6
+  Varianten, auf Exploration und auf Holdout (mit Hüllen in Holdout-Größe). σ per Seiten-Bootstrap
+  (100 × 30).
+- Regel: Ein Δrep- oder Δed-Ausschluss bleibt nur bestehen, wenn er nach der 3σ-Regel auch unter R-2
+  gilt, und zwar auf Exploration **und** Holdout. Sonst wird er zurückgenommen. Familien bleiben nur
+  über andere entscheidende Kennzahlen (h2, sd_len) ausgeschlossen.
+
+## H-061 (= F-02): Ähnlichkeit hat ein Maximum beim Abstand 2, nicht 1
+- Metrik, Nullmodell, Vorhersage: wie F-02. ned bei Abstand k = 1…5 zwischen Mittelwörtern derselben
+  Zeile (EVA); Anteil mit gleicher erster Glyphe (ohne identische Paare); Nullmodell N-page×len.
+- Falsifikation (Holdout): Der Effekt bei Abstand 2 ist nicht größer als bei Abstand 1, oder er fehlt
+  in Currier A oder B (|z| < 3).
+
+## H-062 (= F-03): Letzte Glyphe eines Worts bestimmt die erste des nächsten (innerhalb der Zeile)
+- Metrik: MI(letzte Glyphe von Wort i, erste Glyphe von Wort i+1), Mittelwörter derselben Zeile,
+  GLYPH_V1. Nullmodell N-line.
+- Falsifikation (Holdout): MI-Überschuss < 0,05 bit. Die Teilbedingung „in jeder Hand mit ≥ 4.000
+  Paaren“ entfällt auf dem Holdout mangels Paaren; berichtet wird je Hand mit ≥ 500 Paaren.
+
+## H-063 (= F-04): Diese Abhängigkeit endet am Zeilenumbruch
+- Metrik: dieselbe MI über Übergänge letztes Wort Zeile n → erstes Wort Zeile n+1 (gleicher Absatz,
+  aufeinanderfolgend, beide Zeilen ≥ 2 Wörter). Nullmodell: erste Wörter innerhalb der Seite
+  permutiert.
+- Falsifikation (Holdout): Überschuss ≥ 0,05 bit mit z ≥ 3.
+
+## H-064 (= F-07): Ähnlichkeit zu den Zeilen darüber nimmt über etwa drei Zeilen ab
+- Metrik und Nullmodell: wie F-07 (Bestwert-ned zur Zeile D = 1…4 darüber; Zeilenreihenfolge im
+  Absatz permutiert).
+- Falsifikation (Holdout): kein Unterschied bei D = 1 (|z| < 3), oder der Effekt bei D = 4 ist so groß
+  wie bei D = 1.
+
+## H-065 (= F-08): Wortform hängt auch abseits der Ränder von der Position in der Zeile ab
+- Metrik: wie F-08 (Zeilen ≥ 8 Wörter, Drittel der Mittelwörter, MI(Drittel, erste Glyphe), Anteil
+  `sh`- bzw. `d`-initial). Nullmodell N-line.
+- Falsifikation (Holdout): MI-Überschuss < 0,003 bit oder `sh`-Verhältnis links/rechts < 1,2.
+  Wegen der Holdout-Größe gilt das gepoolt; A und B werden nur berichtet.
+
+## H-066 (= F-09): `p`/`f` markieren die ganze erste Absatzzeile und vertreten teilweise `k`/`t`
+- Metrik: wie F-09, Teile (a), (b), (c).
+- Falsifikation (Holdout): einer der drei Teile verfehlt seine Vorhersage.
+
+## H-067 (= F-10): Das Vokabular driftet von oben nach unten auf der Seite
+- Metrik: wie F-10 (Spearman zwischen Zeilenrang und Zeilenwert je Seite, gemittelt). Nullmodell:
+  Zeilenränge innerhalb der Seite permutiert.
+- Falsifikation (Holdout): Weniger als vier der fünf Korrelationen erfüllen beide Bedingungen. Seiten
+  mit ≥ 8 Zeilen sind auf dem Holdout gering; bei weniger als 10 Seiten je Sprache gilt das Ergebnis
+  als nicht aussagekräftig.
+
+**Nicht registriert (offen für den Bericht):** F-05 braucht denselben Test auf den Vergleichskorpora,
+sonst fehlt die Trennschärfe. F-06 braucht eine Kalibrierung an echten Handschriftzeilen.
