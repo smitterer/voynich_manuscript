@@ -1,0 +1,5 @@
+{"page": "f28r", "targets": [
+ {"id": "f28r-B1", "located": true, "eva": "o[t:k]cho[r:l].o[t:k]cho[r:l].c[t:k]hol.c[t:k]hy.c[t:k]heol,dy.dcho[r:l].cho[t:k]od.d?y", "confidence": "low", "note": "Line 2: left block (6 words) plus right block right of the plant (3 words). Final r vs l unclear in several words; 'dy' after word 5 may be attached; middle glyph of last word unreadable."},
+ {"id": "f28r-B2", "located": true, "eva": "qo[t:k]chaiin.sho[r:l].c[t:k]hol.c[t:k]hol.sho[r:l].cho[t:k]chy.[t:k]chodar", "confidence": "low", "note": "Line 3: five words left of the plant, two right of it. Plume marks over words 2 and 5 read as sh; first glyph of last word is a gallows with unusual shape; bench-gallows identity t/k unresolved."},
+ {"id": "f28r-B3", "located": true, "eva": "qo[t:k]chol.qodaiin.o[t:k]chol,chy.daiin.cho.qo[t:k]ol.o[t:k]a[l:r]", "confidence": "medium", "note": "Line 6: four (or five) words left of the plant, three right. Word 3 looks written as one unit (otcholchy?), space doubtful; final glyph of last word r vs l unclear."}
+]}

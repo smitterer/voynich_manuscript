@@ -1,0 +1,5 @@
+{"page": "f8r", "targets": [
+ {"id": "f8r-B1", "located": true, "eva": "[p:t]chol.chor.otcha[s:l].cho[t:k]y.c[t:k]hol.chody.shy.c[p:f]hodar.shor", "confidence": "low", "note": "First line, left half under leaf, right half continues past the stalk (slopes down). Initial gallows has a very long top flourish (p or t); bench-gallows identities and final glyph of word 3 not resolvable; word 9 sh vs ch unclear."},
+ {"id": "f8r-B2", "located": true, "eva": "daiin.chey.kchodaiin.dy.chocthy.otcheo.dol.dai[n:r]d", "confidence": "low", "note": "Second line of paragraph 2 (after the line with p/f gallows). Word 2 may be cheey (4 c-strokes); gallows in words 3 and 6 k vs t uncertain; last word unclear, possibly dain/dair + d."},
+ {"id": "f8r-B3", "located": true, "eva": "chol.dchy.qo[t:k]a[l:r].chl.aiin.cha[n:r].c[t:k]hy.cha[l:r].chaiin", "confidence": "low", "note": "Fourth line of paragraph 3; right half sits lower than left (sloping). 'chl' (just left of stalk) and 'aiin' (just right of stalk) may be one word; several final r/l/n distinctions unclear."}
+]}

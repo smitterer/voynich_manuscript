@@ -1,0 +1,5 @@
+{"page": "f57r", "targets": [
+ {"id": "f57r-B1", "located": true, "eva": "dair.air.che?y.cheoc?hey.cheoc?hey.cheoc?hey.cheoc?hey.shc?hey.s.odaiin.shey", "confidence": "low", "note": "2nd line, runs across both tiles; a run of near-identical 'cheo + bench-gallows + ey' words, so the exact number of repeats (3 or 4) is uncertain where the tiles overlap; bench gallows type (cth/ckh/cph) unreadable; I count 11 words, 12 expected"},
+ {"id": "f57r-B2", "located": true, "eva": "qo[k:t]chody.cheo[k:t]y.qo[k:t]chody.che?y.o[k:t]eody.cheody.che?ody.cheo[k:t]eody", "confidence": "low", "note": "3rd line, 8 words; a stray dot in word 2 may be a word break (che.o.y); ch vs ee in the e-runs not separable; 7th word middle glyph unclear"},
+ {"id": "f57r-B3", "located": true, "eva": "[t:k]cheodar.o[t:k]am.ch[k:t]?y.o?chdy.do[t:k]ch?o.olch?y.dy.[t:k]?daiin.o[t:k]o?a?", "confidence": "low", "note": "6th line (after the short 3-word line), passes above the flower into the right tile; several ascenders above the line make it hard to tell which gallows belong to which word; the last three words on the right are faint/cramped"}
+]}

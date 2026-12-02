@@ -1,0 +1,542 @@
+[
+ {
+  "page": "f2r",
+  "tiles": [
+   "./data/iiif_crops/f2r/r1c1.jpg",
+   "./data/iiif_crops/f2r/r1c2.jpg",
+   "./data/iiif_crops/f2r/r2c1.jpg",
+   "./data/iiif_crops/f2r/r2c2.jpg",
+   "./data/iiif_crops/f2r/r3c1.jpg",
+   "./data/iiif_crops/f2r/r3c2.jpg",
+   "./data/iiif_crops/f2r/r4c1.jpg",
+   "./data/iiif_crops/f2r/r4c2.jpg"
+  ],
+  "targets": [
+   {
+    "id": "f2r-B1",
+    "line_number": 3,
+    "n_words_zl": 7,
+    "line_before": "dorchory.chkar.s.shor.cthy.cto",
+    "line_after": "coaiidy.chtod.dy.cphy.dals.chokaiin.d"
+   },
+   {
+    "id": "f2r-B2",
+    "line_number": 5,
+    "n_words_zl": 7,
+    "line_before": "coaiidy.chtod.dy.cphy.dals.chokaiin.d",
+    "line_after": "saiin.dain.d.dkol.sor.ytoldy.dchol.dchy.cthy"
+   },
+   {
+    "id": "f2r-B3",
+    "line_number": 10,
+    "n_words_zl": 9,
+    "line_before": "dls.sho.kol.sheey.qokey.ykody.so.chol.yky.dain.daiisol",
+    "line_after": "ychain.dal.chy.dalor.shan.dan.olsaiin.sheey.ckhor"
+   }
+  ]
+ },
+ {
+  "page": "f8r",
+  "tiles": [
+   "./data/iiif_crops/f8r/r1c1.jpg",
+   "./data/iiif_crops/f8r/r1c2.jpg",
+   "./data/iiif_crops/f8r/r2c1.jpg",
+   "./data/iiif_crops/f8r/r2c2.jpg",
+   "./data/iiif_crops/f8r/r3c1.jpg",
+   "./data/iiif_crops/f8r/r3c2.jpg",
+   "./data/iiif_crops/f8r/r4c1.jpg",
+   "./data/iiif_crops/f8r/r4c2.jpg"
+  ],
+  "targets": [
+   {
+    "id": "f8r-B1",
+    "line_number": 1,
+    "n_words_zl": 9,
+    "line_before": null,
+    "line_after": "tchty.sh.kcheals.sho.okche.do.dchy.dain.al"
+   },
+   {
+    "id": "f8r-B2",
+    "line_number": 10,
+    "n_words_zl": 8,
+    "line_before": "tchoep.sho.pcheey.pchey.ofchey.dsheey.sholdaiin.shor",
+    "line_after": "shol.cheodaiin.daiin.do.y.tchody.chot.choty.otariin"
+   },
+   {
+    "id": "f8r-B3",
+    "line_number": 17,
+    "n_words_zl": 9,
+    "line_before": "ychey.kchekchy.chsey.kchy.scheaiin.cthaiihar.cthy.dar",
+    "line_after": "okar.cfhaiin.chaiin.cl.daiin.chor.cha.rchealcham"
+   }
+  ]
+ },
+ {
+  "page": "f17r",
+  "tiles": [
+   "./data/iiif_crops/f17r/r1c1.jpg",
+   "./data/iiif_crops/f17r/r1c2.jpg",
+   "./data/iiif_crops/f17r/r2c1.jpg",
+   "./data/iiif_crops/f17r/r2c2.jpg",
+   "./data/iiif_crops/f17r/r3c1.jpg",
+   "./data/iiif_crops/f17r/r3c2.jpg",
+   "./data/iiif_crops/f17r/r4c1.jpg",
+   "./data/iiif_crops/f17r/r4c2.jpg"
+  ],
+  "targets": [
+   {
+    "id": "f17r-B1",
+    "line_number": 2,
+    "n_words_zl": 9,
+    "line_before": "fshody.daram.ydar.chog.opydy.ypod.chop.otchy.dody.oldckhy",
+    "line_after": "chol.or.chy.qodam.okor.chor.okchom"
+   },
+   {
+    "id": "f17r-B2",
+    "line_number": 7,
+    "n_words_zl": 6,
+    "line_before": "tsho.qof.cho.qokcheor.cheteg",
+    "line_after": "dchchy.dychear.schar.ykchy"
+   },
+   {
+    "id": "f17r-B3",
+    "line_number": 10,
+    "n_words_zl": 6,
+    "line_before": "soy.chckho.o.das.chypcham",
+    "line_after": "otchol.cthar.okaiin.chol.daiiin"
+   }
+  ]
+ },
+ {
+  "page": "f23r",
+  "tiles": [
+   "./data/iiif_crops/f23r/r1c1.jpg",
+   "./data/iiif_crops/f23r/r1c2.jpg",
+   "./data/iiif_crops/f23r/r2c1.jpg",
+   "./data/iiif_crops/f23r/r2c2.jpg",
+   "./data/iiif_crops/f23r/r3c1.jpg",
+   "./data/iiif_crops/f23r/r3c2.jpg",
+   "./data/iiif_crops/f23r/r4c1.jpg",
+   "./data/iiif_crops/f23r/r4c2.jpg"
+  ],
+  "targets": [
+   {
+    "id": "f23r-B1",
+    "line_number": 6,
+    "n_words_zl": 12,
+    "line_before": "ychor.qokchol.ytym.chol.dair.chol.ar.ol.ol.dol.dain",
+    "line_after": "okar.olchar.shaiin.qokchol.dar.qokchol.dairo.r.ol.daiin.alg"
+   },
+   {
+    "id": "f23r-B2",
+    "line_number": 8,
+    "n_words_zl": 10,
+    "line_before": "okar.olchar.shaiin.qokchol.dar.qokchol.dairo.r.ol.daiin.alg",
+    "line_after": "okol.ok.shy.qokol.dy.dal.dshe.qokeees.y.oly.daiin.dal"
+   },
+   {
+    "id": "f23r-B3",
+    "line_number": 10,
+    "n_words_zl": 10,
+    "line_before": "okol.ok.shy.qokol.dy.dal.dshe.qokeees.y.oly.daiin.dal",
+    "line_after": "ykyka.dalory"
+   }
+  ]
+ },
+ {
+  "page": "f28r",
+  "tiles": [
+   "./data/iiif_crops/f28r/r1c1.jpg",
+   "./data/iiif_crops/f28r/r1c2.jpg",
+   "./data/iiif_crops/f28r/r2c1.jpg",
+   "./data/iiif_crops/f28r/r2c2.jpg",
+   "./data/iiif_crops/f28r/r3c1.jpg",
+   "./data/iiif_crops/f28r/r3c2.jpg",
+   "./data/iiif_crops/f28r/r4c1.jpg",
+   "./data/iiif_crops/f28r/r4c2.jpg"
+  ],
+  "targets": [
+   {
+    "id": "f28r-B1",
+    "line_number": 2,
+    "n_words_zl": 9,
+    "line_before": "pchodar.shod.chocphy.opchol.daiin.otchol.chy.qo.ldy",
+    "line_after": null
+   },
+   {
+    "id": "f28r-B2",
+    "line_number": 3,
+    "n_words_zl": 7,
+    "line_before": null,
+    "line_after": "choty.chtol.otol.chotchy.cthol.otol.choky.qoty"
+   },
+   {
+    "id": "f28r-B3",
+    "line_number": 6,
+    "n_words_zl": 8,
+    "line_before": "oksho.otorchy.kchoror.chodaiin.sho.cthody.okoy",
+    "line_after": "sho.otor.shockhy.shocthy.otoldy.dshor.dol.dar"
+   }
+  ]
+ },
+ {
+  "page": "f35r",
+  "tiles": [
+   "./data/iiif_crops/f35r/r1c1.jpg",
+   "./data/iiif_crops/f35r/r1c2.jpg",
+   "./data/iiif_crops/f35r/r2c1.jpg",
+   "./data/iiif_crops/f35r/r2c2.jpg",
+   "./data/iiif_crops/f35r/r3c1.jpg",
+   "./data/iiif_crops/f35r/r3c2.jpg",
+   "./data/iiif_crops/f35r/r4c1.jpg",
+   "./data/iiif_crops/f35r/r4c2.jpg"
+  ],
+  "targets": [
+   {
+    "id": "f35r-B1",
+    "line_number": 3,
+    "n_words_zl": 5,
+    "line_before": "qokeeaiin.chokaiin.qo.tchy.daiin",
+    "line_after": "qotchy.shet.chy.ckhol.cheey.daiin.dainl"
+   },
+   {
+    "id": "f35r-B2",
+    "line_number": 5,
+    "n_words_zl": 7,
+    "line_before": "qotchy.shet.chy.ckhol.cheey.daiin.dainl",
+    "line_after": "schaiin.char.chan.daiin"
+   },
+   {
+    "id": "f35r-B3",
+    "line_number": 14,
+    "n_words_zl": 8,
+    "line_before": "qokoiin.chaiin.qokchaiin.lshy.lodaly.oteey.taiin",
+    "line_after": "ochor.s.chiin.daiin.ytain"
+   }
+  ]
+ },
+ {
+  "page": "f41r",
+  "tiles": [
+   "./data/iiif_crops/f41r/r1c1.jpg",
+   "./data/iiif_crops/f41r/r1c2.jpg",
+   "./data/iiif_crops/f41r/r2c1.jpg",
+   "./data/iiif_crops/f41r/r2c2.jpg",
+   "./data/iiif_crops/f41r/r3c1.jpg",
+   "./data/iiif_crops/f41r/r3c2.jpg",
+   "./data/iiif_crops/f41r/r4c1.jpg",
+   "./data/iiif_crops/f41r/r4c2.jpg"
+  ],
+  "targets": [
+   {
+    "id": "f41r-B1",
+    "line_number": 5,
+    "n_words_zl": 8,
+    "line_before": "chdchy.ytcheeky.ypchedy.schdy.ytedy.cthhy.chees.oteey.otal.dam",
+    "line_after": "shedey.polchedy.qokeey.chekedy.ytey.chkeeod.ypchedpy.shepy.shedy"
+   },
+   {
+    "id": "f41r-B2",
+    "line_number": 8,
+    "n_words_zl": 10,
+    "line_before": "parchdy.kchey.yteedy.qokeodo.okedy.chkedy.qokedy.chedy.qokedy",
+    "line_after": "qokeedy.okedy.chekedy.chedy.chckheody.chekol.daiin.cheo.al.otedy"
+   },
+   {
+    "id": "f41r-B3",
+    "line_number": 11,
+    "n_words_zl": 4,
+    "line_before": "sshok.shedy.qekchdy.dchdaldy.ykedy.qokeedy.qokedy.qokeg",
+    "line_after": null
+   }
+  ]
+ },
+ {
+  "page": "f47r",
+  "tiles": [
+   "./data/iiif_crops/f47r/r1c1.jpg",
+   "./data/iiif_crops/f47r/r1c2.jpg",
+   "./data/iiif_crops/f47r/r2c1.jpg",
+   "./data/iiif_crops/f47r/r2c2.jpg",
+   "./data/iiif_crops/f47r/r3c1.jpg",
+   "./data/iiif_crops/f47r/r3c2.jpg",
+   "./data/iiif_crops/f47r/r4c1.jpg",
+   "./data/iiif_crops/f47r/r4c2.jpg"
+  ],
+  "targets": [
+   {
+    "id": "f47r-B1",
+    "line_number": 3,
+    "n_words_zl": 8,
+    "line_before": "chokchol.chol.choldy.dair.chad.aiin",
+    "line_after": null
+   },
+   {
+    "id": "f47r-B2",
+    "line_number": 4,
+    "n_words_zl": 6,
+    "line_before": null,
+    "line_after": "dain.olshey.chokolg"
+   },
+   {
+    "id": "f47r-B3",
+    "line_number": 11,
+    "n_words_zl": 4,
+    "line_before": "shy.otcho.keey.tor.chey.otchy.tchol.dain.dam",
+    "line_after": null
+   }
+  ]
+ },
+ {
+  "page": "f52r",
+  "tiles": [
+   "./data/iiif_crops/f52r/r1c1.jpg",
+   "./data/iiif_crops/f52r/r1c2.jpg",
+   "./data/iiif_crops/f52r/r2c1.jpg",
+   "./data/iiif_crops/f52r/r2c2.jpg",
+   "./data/iiif_crops/f52r/r3c1.jpg",
+   "./data/iiif_crops/f52r/r3c2.jpg",
+   "./data/iiif_crops/f52r/r4c1.jpg",
+   "./data/iiif_crops/f52r/r4c2.jpg"
+  ],
+  "targets": [
+   {
+    "id": "f52r-B1",
+    "line_number": 2,
+    "n_words_zl": 9,
+    "line_before": "tdokchcfhy.ycphko.ytair.shar.qofy.daiin.ypchy.otchol.dar.yty",
+    "line_after": "tchotshey.qoty.okchol.tchody.qotam.oky.ytoldy"
+   },
+   {
+    "id": "f52r-B2",
+    "line_number": 5,
+    "n_words_zl": 8,
+    "line_before": "l.shopchy.qoky.qotchy.oty.dar.oty.dam.ychcthod",
+    "line_after": null
+   },
+   {
+    "id": "f52r-B3",
+    "line_number": 6,
+    "n_words_zl": 8,
+    "line_before": null,
+    "line_after": "qokchy.qockhom.dals.shodaim.tcham.dody.ykeey.daig.am"
+   }
+  ]
+ },
+ {
+  "page": "f57r",
+  "tiles": [
+   "./data/iiif_crops/f57r/r1c1.jpg",
+   "./data/iiif_crops/f57r/r1c2.jpg",
+   "./data/iiif_crops/f57r/r2c1.jpg",
+   "./data/iiif_crops/f57r/r2c2.jpg",
+   "./data/iiif_crops/f57r/r3c1.jpg",
+   "./data/iiif_crops/f57r/r3c2.jpg",
+   "./data/iiif_crops/f57r/r4c1.jpg",
+   "./data/iiif_crops/f57r/r4c2.jpg"
+  ],
+  "targets": [
+   {
+    "id": "f57r-B1",
+    "line_number": 2,
+    "n_words_zl": 12,
+    "line_before": "poeeockhey.odain.cheop.sheody.shocfhey.dy.sheep.sheody.eodam",
+    "line_after": null
+   },
+   {
+    "id": "f57r-B2",
+    "line_number": 3,
+    "n_words_zl": 8,
+    "line_before": null,
+    "line_after": "dchos.cheocthy.cheody.qoteeody.octhody.okeeody.chteody.cheody.s"
+   },
+   {
+    "id": "f57r-B3",
+    "line_number": 6,
+    "n_words_zl": 9,
+    "line_before": "qokcho.daiin.cheeodam",
+    "line_after": "daiis.sheedy.qokeedy.chetey.oteeod.shekey.tedy.okaldg"
+   }
+  ]
+ },
+ {
+  "page": "f79r",
+  "tiles": [
+   "./data/iiif_crops/f79r/r1c1.jpg",
+   "./data/iiif_crops/f79r/r1c2.jpg",
+   "./data/iiif_crops/f79r/r2c1.jpg",
+   "./data/iiif_crops/f79r/r2c2.jpg",
+   "./data/iiif_crops/f79r/r3c1.jpg",
+   "./data/iiif_crops/f79r/r3c2.jpg",
+   "./data/iiif_crops/f79r/r4c1.jpg",
+   "./data/iiif_crops/f79r/r4c2.jpg"
+  ],
+  "targets": [
+   {
+    "id": "f79r-B1",
+    "line_number": 5,
+    "n_words_zl": 13,
+    "line_before": "teey.dar.qotar.sheds.sheekeey.qokeey.okey.qolshy.olchey.qoky.ol",
+    "line_after": "shol.okar.ol.olkeey.qokey.sain.olcheey.qol.chey"
+   },
+   {
+    "id": "f79r-B2",
+    "line_number": 25,
+    "n_words_zl": 8,
+    "line_before": "qokshedy.qolkeey.qolkeedy.qokedy.otain.otchey.okain.y",
+    "line_after": "polaiin.olteedy.qotchey.dykeedy.qokchdy.opchedy.shol.ory"
+   },
+   {
+    "id": "f79r-B3",
+    "line_number": 41,
+    "n_words_zl": 9,
+    "line_before": "y.shedy.qokched.oltchey.otchotar.ol.okaiin.chckhy",
+    "line_after": "sain.okaio.chedy.lkchedy.aiin.okain.oly.cheedy"
+   }
+  ]
+ },
+ {
+  "page": "f85r1",
+  "tiles": [
+   "./data/iiif_crops/f85r1/r1c1.jpg",
+   "./data/iiif_crops/f85r1/r1c2.jpg",
+   "./data/iiif_crops/f85r1/r2c1.jpg",
+   "./data/iiif_crops/f85r1/r2c2.jpg",
+   "./data/iiif_crops/f85r1/r3c1.jpg",
+   "./data/iiif_crops/f85r1/r3c2.jpg",
+   "./data/iiif_crops/f85r1/r4c1.jpg",
+   "./data/iiif_crops/f85r1/r4c2.jpg"
+  ],
+  "targets": [
+   {
+    "id": "f85r1-B1",
+    "line_number": 11,
+    "n_words_zl": 12,
+    "line_before": "dair.chotaiin.cheod.cheolkeedy",
+    "line_after": "tdain.okeody.lchdy.lkor.oeeseary.dar.shedaiin.oto.daiin.dlar.am"
+   },
+   {
+    "id": "f85r1-B2",
+    "line_number": 15,
+    "n_words_zl": 12,
+    "line_before": "daror.sheedy.keody.oteody.s.ar.aiin.cheedy.otaiin.dar.al.odaiiin",
+    "line_after": "shoiin.qokar.okar.y.cheey"
+   },
+   {
+    "id": "f85r1-B3",
+    "line_number": 18,
+    "n_words_zl": 10,
+    "line_before": "polky.shey.olkedaiin.shor.cphedy.dair.shcphhy.opchey.shtor.aiinsham",
+    "line_after": "okchy.okchdy.otchedy.dam.lam"
+   }
+  ]
+ },
+ {
+  "page": "f99r",
+  "tiles": [
+   "./data/iiif_crops/f99r/r1c1.jpg",
+   "./data/iiif_crops/f99r/r1c2.jpg",
+   "./data/iiif_crops/f99r/r2c1.jpg",
+   "./data/iiif_crops/f99r/r2c2.jpg",
+   "./data/iiif_crops/f99r/r3c1.jpg",
+   "./data/iiif_crops/f99r/r3c2.jpg",
+   "./data/iiif_crops/f99r/r4c1.jpg",
+   "./data/iiif_crops/f99r/r4c2.jpg"
+  ],
+  "targets": [
+   {
+    "id": "f99r-B1",
+    "line_number": 15,
+    "n_words_zl": 9,
+    "line_before": null,
+    "line_after": "saroshy.shor.s.shor.sheol.kolsheol.qoeol.sholkol.ckhol.ckhory"
+   },
+   {
+    "id": "f99r-B2",
+    "line_number": 18,
+    "n_words_zl": 10,
+    "line_before": "dcheor.chr.al.yckhy.okeol.ckhor.oraiin.chor.qokeeor.chory",
+    "line_after": "kodaiin.opchey.qoky.dar.otchor.opsho.okeol.sheol.oteoefol"
+   },
+   {
+    "id": "f99r-B3",
+    "line_number": 31,
+    "n_words_zl": 7,
+    "line_before": "tol.cheody.qokol.okoly.okoldy.qokoly.qokal.okchol.qokold",
+    "line_after": "tsheeor.cpheol.ckey.pchol.ckhey.ypchol.chor.choly.qotocthey.qkory"
+   }
+  ]
+ },
+ {
+  "page": "f107v",
+  "tiles": [
+   "./data/iiif_crops/f107v/r1c1.jpg",
+   "./data/iiif_crops/f107v/r1c2.jpg",
+   "./data/iiif_crops/f107v/r2c1.jpg",
+   "./data/iiif_crops/f107v/r2c2.jpg",
+   "./data/iiif_crops/f107v/r3c1.jpg",
+   "./data/iiif_crops/f107v/r3c2.jpg",
+   "./data/iiif_crops/f107v/r4c1.jpg",
+   "./data/iiif_crops/f107v/r4c2.jpg"
+  ],
+  "targets": [
+   {
+    "id": "f107v-B1",
+    "line_number": 20,
+    "n_words_zl": 10,
+    "line_before": "soral.olaiin.chor.okaiin.chkain.okaiin",
+    "line_after": "taiin.ol.kaiin.chol.kchedy.qokol.ain.air.kaiin.okal.otar.otalal"
+   },
+   {
+    "id": "f107v-B2",
+    "line_number": 26,
+    "n_words_zl": 12,
+    "line_before": "kaolkar.kolkar.okeol.qokeor.al.tody.opchey.oty.al.ky.pchey.rag",
+    "line_after": "dal.okain.okchey.qokshy.okol.lkshedy.taraiin.sho.qokor.cheey.qokam"
+   },
+   {
+    "id": "f107v-B3",
+    "line_number": 33,
+    "n_words_zl": 11,
+    "line_before": "tay.oaiin.okeeody.okaiin.otaiin.otchey.qokaiin.otedy.qokam",
+    "line_after": "dyair.chey.lkchy.lchedy.raiin.sheey"
+   }
+  ]
+ },
+ {
+  "page": "f114v",
+  "tiles": [
+   "./data/iiif_crops/f114v/r1c1.jpg",
+   "./data/iiif_crops/f114v/r1c2.jpg",
+   "./data/iiif_crops/f114v/r2c1.jpg",
+   "./data/iiif_crops/f114v/r2c2.jpg",
+   "./data/iiif_crops/f114v/r3c1.jpg",
+   "./data/iiif_crops/f114v/r3c2.jpg",
+   "./data/iiif_crops/f114v/r4c1.jpg",
+   "./data/iiif_crops/f114v/r4c2.jpg"
+  ],
+  "targets": [
+   {
+    "id": "f114v-B1",
+    "line_number": 3,
+    "n_words_zl": 12,
+    "line_before": "dshedal.qoteody.choddy.otol.chedal.otain.chedol.chedain.shedy.qotched.dl",
+    "line_after": "qokedy.cheocthedy.qoted.qotedol.chedar.qotedy.okeedy.daiin.chedaiin.oky"
+   },
+   {
+    "id": "f114v-B2",
+    "line_number": 19,
+    "n_words_zl": 4,
+    "line_before": "dorkcheky.cheo.aiin.qotaiin.otody.qokalsheody.choypshedy.qoto.\u00bdshxam",
+    "line_after": "tshedain.qotchody.qokol.shedy.qokchedy.daiin.qofchdar.chdor.chdy.dary"
+   },
+   {
+    "id": "f114v-B3",
+    "line_number": 40,
+    "n_words_zl": 12,
+    "line_before": "qo.?eecheedy.o.kecheokeo.oteo.daiin.okaiin.choty.odaiin.otam",
+    "line_after": "yaiin.o?oy.okeey.cheody.qokaiin.otain.al.kain.choty"
+   }
+  ]
+ }
+]

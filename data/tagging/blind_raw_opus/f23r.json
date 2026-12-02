@@ -1,0 +1,5 @@
+{"page": "f23r", "targets": [
+ {"id": "f23r-B1", "located": true, "eva": "[t:k]cho[l:r].y[t:k]o[r:l].qo[t:k]aiin.y[t:k]y.dar.o[t:k]ol.dchy.daiin,dal.dar.y[t:k]cho.?dal?", "confidence": "low", "note": "Line 6 of the continuous text block, full width; gallows k/t not separable at this resolution; 'daiin' and 'dal' written nearly touching; last word at right edge has unclear first and last glyph."},
+ {"id": "f23r-B2", "located": true, "eva": "qo[k:t]chy.char.daiin.qo[k:t]aiin.o[r:s]ol.qoain.y[t:k]chy.s.da[l:r].o[k:t]chy", "confidence": "low", "note": "Line 8; first 8 words left of the blue flower, last two right of it. Bench vs ee in words 1/7 unclear; 'qoain' may be qoaiin; isolated 's' before the flower."},
+ {"id": "f23r-B3", "located": true, "eva": "qo[k:t].o[k:t]aiin.ch[k:t]chy,s.y[t:k]aiin.odal,chal,dy.dal.y[t:k]aiin", "confidence": "low", "note": "Line 10, broken by two flowers into three segments; word 1 is short (qo + gallows); 'odal chal dy' looks written almost continuously, spaces doubtful; final s of word 3 may be separate."}
+]}

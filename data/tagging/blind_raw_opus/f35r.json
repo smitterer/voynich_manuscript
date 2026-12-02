@@ -1,0 +1,5 @@
+{"page": "f35r", "targets": [
+ {"id": "f35r-B1", "located": true, "eva": "scheyaiin.cthe[o:a].qo[k:t]chy,[t:k]aiin.cthody", "confidence": "low", "note": "3rd line of top block under the line 'q.. ..aiin ch..aiin qo ..chy daiin'; first glyph low and open, read s not d; gallows k/t indistinguishable at this resolution; word 3/4 boundary doubtful; last word end (ody vs oy) unclear"},
+ {"id": "f35r-B2", "located": true, "eva": "o[t:k]chor.sho.[t:k]chey.schey.daiin.dai?.o?", "confidence": "low", "note": "5th line of top block (line after it reads schaiin char chan daiin); plume over word 2 read as sh; last two words at right edge near plant ('dai?' then 'o' + looped final glyph) unclear"},
+ {"id": "f35r-B3", "located": true, "eva": "c[k:t]hor.chor.aiin.qo[k:t]chy.o[t:k]chor.daiin.shor.qo[k:t]aiin", "confidence": "low", "note": "lower block, penultimate line; last two words sit right of the plant stem; gallows type and ch/ee in qo..chy uncertain; plume over 'chor' after the stem read as shor"}
+]}

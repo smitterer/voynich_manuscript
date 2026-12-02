@@ -1,0 +1,14 @@
+{"page": "f99r", "targets": [
+ {"id": "f99r-B1", "located": true,
+  "eva": "pcheody.okeody.daiin.cphey.kshol.dal.cphol.o[l:r]aiin.sar",
+  "confidence": "low",
+  "note": "First line of paragraph 1 (below dragon drawing), split by a hole in the vellum after word 2; tall plumes above words 1, 4, 7 suggest p/f gallows but could be t/k; word 9 initial s vs r uncertain."},
+ {"id": "f99r-B2", "located": true,
+  "eva": "qokol.chol.ykol.cheey.chody.ckho[l:r].daiin.okeoly.daiin.ckhey",
+  "confidence": "medium",
+  "note": "Fourth line of paragraph 1 (line_before matches line 3); 10 words; gallows type in bench words (ckh vs cth) and r/l finals uncertain."},
+ {"id": "f99r-B3", "located": true,
+  "eva": "cheed.okeey.qokol.sheol.daiin.qokol.okeol",
+  "confidence": "medium",
+  "note": "Last (short) line of paragraph 2, 7 words; first word's ending glyph (d vs s) and e-count unclear; k vs t gallows not reliably separable."}
+]}

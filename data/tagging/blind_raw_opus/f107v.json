@@ -1,0 +1,14 @@
+{"page": "f107v", "targets": [
+ {"id": "f107v-B1", "located": true,
+  "eva": "[p:t]alar.o[l:r].air.kalkal.okaiin.cthal.cheody.qotchedy.tcholkal.otalkar",
+  "confidence": "low",
+  "note": "Star-paragraph start line after 'soral olaiin...'; 10 words; initial gallows has a plume (p/t?), words 2-3 spacing doubtful, 'kalkal' written as one unit, ch vs e in word 9 unclear."},
+ {"id": "f107v-B2", "located": true,
+  "eva": "o[l:r]aiin.chol.qokaiin.cheody.qokaiin.okal.okaiin.olkeo[l:r]al,al.oldy",
+  "confidence": "low",
+  "note": "Located between 'kaolkar kolkar...' and 'dal okain...'; 'chol' is written raised above the line; word 8 is a long run whose internal spaces are unclear (zl count 12 vs ~9-10 seen)."},
+ {"id": "f107v-B3", "located": true,
+  "eva": "o[l:r]aiin.chol.qodaiin.odaiin.aiin.okaiin.ckha[l:r]y.raiin.ykaiin,a[l:r]dy",
+  "confidence": "medium",
+  "note": "Located after 'tay oaiin okeeody...'; 10 words seen vs 11 expected; r/l distinction unreliable at this resolution; last word may be one or two words."}
+]}

@@ -1,0 +1,14 @@
+{"page": "f114v", "targets": [
+ {"id": "f114v-B1", "located": true,
+  "eva": "orar.qokee?.odaiin.qokaiin.okar.qokeed.chol.qokeedy.choky.ol.?chedaiin.dar",
+  "confidence": "low",
+  "note": "Line 3 of first star paragraph; 12 words; k vs t gallows (ll-shape) indistinguishable at this resolution; end of word 2 and initial of word 11 unreadable."},
+ {"id": "f114v-B2", "located": true,
+  "eva": "o,rladaiin.chokaiin.qokar",
+  "confidence": "low",
+  "note": "Short last line of a paragraph after 'dorkcheky cheo aiin...'; spacing at start doubtful (zl counts 4 words, 3-4 visible); 'rl' glyphs uncertain; gallows k/t uncertain."},
+ {"id": "f114v-B3", "located": true,
+  "eva": "?cho.cheey.ok[a:e]y.qokaiin.cheol,okeey.daiin.ok[a:e]y.kchedy.d?",
+  "confidence": "low",
+  "note": "Penultimate line of the page (above 'yaiin o?oy okeey...'); initial glyph a bare vertical stroke; word 9 has an ink blot on the gallows; only ~10 words visible vs 12 expected; last word partly illegible."}
+]}

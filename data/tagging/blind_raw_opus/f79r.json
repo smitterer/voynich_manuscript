@@ -1,0 +1,14 @@
+{"page": "f79r", "targets": [
+ {"id": "f79r-B1", "located": true,
+  "eva": "q[o]kal.shedy.chekey.ol.cheal.s[a:o]l,cheey.qol.chas.cheyl.cheol.cheol,chey",
+  "confidence": "low",
+  "note": "Line 5 located via neighbours (line 4 'teey dar...', line 6 'shol okar...'); tile resolution too low to separate k/t gallows, r/l finals and e/ch counts; words 6 and 11 may each be two words; 'cheyl' at right half barely legible."},
+ {"id": "f79r-B2", "located": true,
+  "eva": "cholchey.qokey.qol.chey.qoka?.chedy.ok[a:o]y.chekey",
+  "confidence": "low",
+  "note": "8 words clearly separated, but first word's opening (ch vs sh, r vs o) and the final glyph of word 5 (r/l/s) unreadable at this resolution; k vs t gallows not reliably distinguishable."},
+ {"id": "f79r-B3", "located": true,
+  "eva": "qokaiin.shedy.qokaiin.okedy.chekaiin.ol.ol.chedy.oly",
+  "confidence": "medium",
+  "note": "Located between 'y shedy qokched...' and 'sain okaio...'; 9 words; uncertain whether word 2 is shedy/sheedy and word 4 okedy/okeedy; gallows k/t not reliably separable."}
+]}

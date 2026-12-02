@@ -1,0 +1,14 @@
+{"page": "f85r1", "targets": [
+ {"id": "f85r1-B1", "located": true,
+  "eva": "dar.ol.shdair.qopcheedy.dar.chedal.chor.shecpholo.saiin.darol.aiin.o?alkar",
+  "confidence": "low",
+  "note": "Line located between 'dair chotaiin cheod cheolkeedy' and 'tdain okeody...'; 12 words; tall-gallows identity (p/f vs t) in words 4, 8, 12 uncertain, word 9 initial r/s uncertain, last word's gallows sequence unclear."},
+ {"id": "f85r1-B2", "located": true,
+  "eva": "qokeeodaiin.chey.okaiin.oka[r:l].a[r:l].d[r:l].lcheokey.cheokaiin.olkeeo,dar.olky",
+  "confidence": "low",
+  "note": "Located above 'shoiin qokar okar y cheey'; only 10-11 words visible vs 12 expected; final r vs l indistinguishable in words 4-6; first glyph of word 7 (l/r/s) uncertain."},
+ {"id": "f85r1-B3", "located": true,
+  "eva": "olkeey.ok?eey.qokedy.qodaiin.chekeey.chepchey.okeeey.qokeeey.[r:s]chedy.dar",
+  "confidence": "low",
+  "note": "Located after 'polky shey olkedaiin...' line; 10 words; e-count in several words and gallows in word 6 (plume suggests p/f) uncertain; the given line_after appears to be the right-hand part of the following line."}
+]}

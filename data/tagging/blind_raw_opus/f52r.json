@@ -1,0 +1,5 @@
+{"page": "f52r", "targets": [
+ {"id": "f52r-B1", "located": true, "eva": "o[t:k]y.sh[a:o]r.o[t:k]ordy.qo[t:k]y.[t:k]ordar.o[t:k]char.dar?.o[t:k]a?.d?", "confidence": "low", "note": "2nd line; 7 words left of the flower, 2 short words right of it; t/k gallows not separable; final glyph of word 7 and the short right-hand words (o.a? d?) unclear; word 6 could be otcheal/otchal"},
+ {"id": "f52r-B2", "located": true, "eva": "o[t:k]y.cho[l:r].o[t:k]char.o[t:k]ch?a?.chor.[t:k]o[r:l].y[t:k]aiin.[t:k]chdam", "confidence": "low", "note": "5th line, 7 words left of flower + 1 right (with tall gallows ascender); number of e/c strokes in words 3-4 and their final glyphs uncertain; word 5 may carry a plume (shor)"},
+ {"id": "f52r-B3", "located": true, "eva": "daiin.sh[o:e]daiin.qodar.dy.cho[t:k]a?.o[t:k]ch?o?dy.o[t:k]chor.do", "confidence": "low", "note": "6th line, 6 words left + 2 right of flower; plume over word 2, its 3rd glyph (o vs none) unclear; word 6 middle glyphs (cheo/chor) unclear; t/k not separable"}
+]}

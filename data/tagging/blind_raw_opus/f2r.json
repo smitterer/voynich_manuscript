@@ -1,0 +1,5 @@
+{"page": "f2r", "targets": [
+ {"id": "f2r-B1", "located": true, "eva": "qotaiin.cthy.y.chor.chy.ydy.chaiin", "confidence": "medium", "note": "Line 3 of upper block, split by two flower heads into three column fragments; gallows in word 1 could be k; 'cthy' may carry an extra e; final word aiin/ain minim count uncertain."},
+ {"id": "f2r-B2", "located": true, "eva": "otochol.al.shodaiin.chol.dal.ytchaiin.dal", "confidence": "low", "note": "Line 5 of upper block, three fragments around flower stems; first word 'otochol' second bench looks r-like (could be otoerol); sh vs s in 'shodaiin' and minim counts unclear; final glyphs of 'dal' could be r."},
+ {"id": "f2r-B3", "located": true, "eva": "qo[k:t]y.cholaiin.shol.chky.daiin.c[t:k]hy.[k:t]chol.saiin.saiin", "confidence": "low", "note": "Third line of lower text block (line 8 counting from upper block is lower line 1); gallows identities k/t not resolvable at this scale; 'cholaiin' written without visible space; last two words s+aiin, minim counts uncertain."}
+]}

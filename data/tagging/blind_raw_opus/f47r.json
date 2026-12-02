@@ -1,0 +1,5 @@
+{"page": "f47r", "targets": [
+ {"id": "f47r-B1", "located": true, "eva": "dol.chol.chy.chaiin.c[t:k]hy.chol.daiin.o[t:k]aiin", "confidence": "medium", "note": "3rd line of first paragraph, 8 words, clear hand; word 3 'chy' could be 'chey'; gallows type (t/k) of cthy and o.aiin not certain"},
+ {"id": "f47r-B2", "located": true, "eva": "qo[k:t]cheo.c[t:k]hey.cho[k:t]aiin.chor.daiin.[t:k]chdar", "confidence": "medium", "note": "4th line of first paragraph, 6 words; word 1 ending (cheo vs cho) and word 2 middle (he vs h-ee) uncertain; t/k gallows not separable"},
+ {"id": "f47r-B3", "located": true, "eva": "dch[o:e]?.c[t:k]hy.daiin.dai?y", "confidence": "low", "note": "last line of second paragraph, 4 words, left side only; word 1 has an unclear third/fourth glyph (cho vs cheo); last word ending after 'dai' is a minim cluster followed by a tailed y, could be daiiny/dainy"}
+]}

@@ -1,0 +1,5 @@
+{"page": "f17r", "targets": [
+ {"id": "f17r-B1", "located": true, "eva": "ydaiin.cho[t:k]y.o[t:k]chy.qoda[r:m].c[t:k]hody.do[r:l].otcho[r:l].qodc[t:k]hy.od[s:r]", "confidence": "low", "note": "Second line of paragraph 1, faded ink; minim count in word 1 unclear (ain/aiin); gallows identities not resolvable; last word at right margin is short and its final glyph unclear."},
+ {"id": "f17r-B2", "located": true, "eva": "tsho.qo[t:k]chy.cho[r:s]dchy.?[t:k]chy.d[e:ch]a.o[t:k]cho[r:s]dy", "confidence": "low", "note": "First line of paragraph 2; line is interrupted by a flower head, last two words sit right of the flower and either side of the stalk. Small initial glyph of word 4 unreadable; word 3 may be two words run together (chol dchy?); word 5 very short and unclear."},
+ {"id": "f17r-B3", "located": true, "eva": "dar.chea[r:l].d[ch:sh]eo[l:r].sain.[y:a].dol", "confidence": "low", "note": "Fourth line of paragraph 2 (left of the lower flower); faded; word 1 final glyph r vs l, word 4 ain vs aiin, isolated word 5 is a or y, last word d vs ch initial unclear."}
+]}

@@ -135,3 +135,25 @@ f8r hat Opus ebenfalls erkannt, wegen des Lecks zählt der Treffer hier nicht.
 Opus machbar. Sie müssen aber **blind** laufen: Das Modell bekommt die Bildstelle ohne die
 ZL-Lesung, schreibt das Wort selbst, und erst danach wird verglichen. So entfällt der
 Anker-Effekt. Verbrauch dieses Tests: ≈ 0,2 Mio. Opus-Tokens, etwa 1 US-$.
+
+## Blind-Transkription mit Opus (alle 15 Folios, 45 Zeilen)
+
+Protokoll: `.claude/agents/word-verifier.md` (Modell `opus`). Opus sieht die Bildstelle und die
+Nachbarzeilen, aber nie die Lesung der Zielzeile. Ist eine Nachbarzeile selbst Zielzeile, bleibt
+ihr Kontext leer. Auswertung: `src/eval_blind_check.py`, Ergebnis in `results/phase2_blind_opus.md`.
+
+| Lesung | Zeichenfehlerrate gegen ZL |
+|---|---|
+| Opus blind (erste Option) | **19,1 %** (Median 16 %) |
+| Opus blind (beste Option bei Alternativen, optimistisch) | 16,3 % |
+| IT / GC / RF (menschlich, dieselben Zeilen) | 1,4 % / 2,0 % / 1,0 % |
+
+Opus hat alle 45 Zeilen gefunden. Die Wortzahl stimmt in 89 % der Zeilen mit ZL überein.
+Opus' eigene Konfidenz ist informativ: Zeilen mit „medium“ haben 10 % Fehler, Zeilen mit „low“ 21 %.
+Opus selbst nennt als Grenzen `k`/`t`, `r`/`l` am Wortende, die Zahl der Minims und `e`/`ch`.
+
+**Festlegung für Phase 4:** Opus liest blind etwa zehnmal ungenauer als menschliche Transkribenten.
+Als Schiedsrichter auf Glyphenebene scheidet es damit aus. Transliterationsunsicherheit wird über die
+Varianz zwischen den Transkriptionen gemessen (ZL gegen IT, GC, RF). Opus dient nur für grobe
+Prüfungen wie Wortzahl und Wortgrenzen sowie dafür, Stellen für eine Sichtprüfung vorzuschlagen.
+Verbrauch: ≈ 0,52 Mio. Opus-Tokens, etwa 2–3 US-$.
