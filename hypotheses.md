@@ -698,3 +698,56 @@ ausgeschlossen.** Auch über R (H-080) nicht bestätigt.
    - hohe Positionsstarrheit (0,19; keine natürliche Sprache über 0,11)
    - schmale Längenverteilung
    - starke Wortgrenzen-Abhängigkeit innerhalb der Zeile
+
+---
+
+# Iteration 5 (registriert 2026-12-02, vor Beschaffung der Korpora und vor jeder Berechnung)
+
+Begründung: Herkunftsindizien (Pergament 1404–1438; Bildstil „alpin“, Norditalien/Süddeutschland;
+Randnotiz f116v Pseudo-Latein + Deutsch). Kandidaten sind deshalb regionale Sprachen, Mischsprachen
+und Vorgängerformen. H-082 hat gezeigt, dass h2 einen **Sprachtyp** misst.
+
+## H-090: Regionale Sprachen und Mischsprachen des 15. Jh. bleiben in Buchstabenschreibung ausgeschlossen
+- **Instanzen**, neu zu beschaffen, je ≥ 10.000 Wörter, so nah wie möglich an 1400–1450 und am
+  Alpenraum:
+  (a) makkaronischer lateinisch-deutscher Medizin- oder Rezepttext;
+  (b) Jüdisch-Deutsch (Altjiddisch) in hebräischer Schrift;
+  (c) norditalienische Volkssprache (venezianisch/lombardisch), möglichst Kräuter- oder Rezepttext;
+  (d) bairisch-österreichisches oder alemannisches Deutsch des frühen 15. Jh.
+  Jeweils der natürliche Text und dessen einfache Substitution. Pseudo-Zeilen.
+- **Kriterium (wie H-010):** h2 mit Wortgrenze, Buchstaben als Einheiten, gemessen auf gleicher
+  Wortzahl N = min(Korpus, Voynich-Teil).
+  - Voynich wird in 6 Varianten auf die ersten N Wörter gekürzt; σ per Seiten-Bootstrap (100) bei
+    gleicher Größe.
+  - Ein Text gilt als ausgeschlossen, wenn Voynich in allen 6 Varianten mehr als 3σ unter seinem h2
+    liegt, auf Exploration **und** Holdout.
+  - Beim Holdout gilt N = min(Korpus, Holdout).
+- **Vorhersage:** Alle Instanzen sind ausgeschlossen.
+- **Falsifikation:** Mindestens eine Instanz ist nicht ausgeschlossen.
+- **Berichtet werden auch:** Starrheit, sd_len, B_in.
+
+## H-091: Eine Silbennotation erreicht die Voynich-Kennzahlen zugleich
+- **Verfahren:**
+  - Klartext-Wörter werden orthographisch in Silben zerlegt. Silbenkern ist eine Vokalfolge. Zwischen
+    zwei Kernen geht der letzte Konsonant in den Anlaut, die übrigen in den Auslaut. Konsonanten am
+    Wortende gehören zur letzten Silbe.
+  - Jede Silbentype erhält eine **feste Glyphengruppe**, und das Wort ist die Verkettung dieser
+    Gruppen.
+  - Gruppen-Inventar: alle Folgen aus 1–3 GLYPH_V1-Einheiten innerhalb von Voynich-Wörtern des
+    Explorationsteils, nach Häufigkeit geordnet.
+  - **T1 (Rang):** häufigste Silbe → häufigste Gruppe usw.
+  - **T2 (Zufall, Kalibrierung):** Zuordnung zufällig aus dem Inventar, gewichtet nach Häufigkeit,
+    100 Seeds.
+- **Klartexte:** alle Texte mit Vokalschrift: lat, ita, pro, gmh, ces_old, lat_verse, haw sowie die
+  neuen (a), (c) und (d). Ausgenommen sind Texte ohne Vokalschrift (heb, ara, Altjiddisch).
+- **Kennzahlen (EVA):** h2, Starrheit, sd_len, Ø Länge, B_in. σ aus dem Seiten-Bootstrap des
+  Voynich-Explorationsteils.
+- **Vorhersage:** Mindestens eine T1-Instanz liegt auf **allen 5** Kennzahlen innerhalb von 3σ.
+- **Falsifikation:** keine T1-Instanz.
+- **Wenn die Vorhersage hält**, wird zusätzlich geprüft:
+  1. ob die Instanz gegen den Voynich-Holdout ebenfalls besteht (σ dort);
+  2. ob T1 besser ist als 95 % der T2-Tabellen desselben Klartexts (sonst ist die Nähe Mechanismus +
+     Voynich-Bausteine, nicht Zuordnung).
+- **Berichtet wird zusätzlich:** R für lat_verse in Silbennotation (echte Verszeilen).
+- **Freiheitsgrade:** Silbenregel (1), Gruppen-Inventar (1), Rangkopplung (1) sowie die Wahl des
+  Klartexts (≥ 10).
