@@ -423,3 +423,87 @@ def anagram_edges(words, rng):
             w = [w[0]] + mid + [w[-1]]
         out.append(w)
     return out
+
+
+# ---------------------------------------------------------------- Iteration 5: syllabic notation (H-091)
+
+SYL_VOWELS = set("aeiouyàáâäãåæèéêëìíîïòóôöõøùúûüůýěœ")
+
+
+def syllabify(word: str) -> list[str]:
+    """Orthographic syllables: nucleus = maximal vowel run; between two nuclei the last consonant
+    goes to the onset of the next syllable, the others to the coda; final consonants to the last
+    syllable; words without a vowel are one syllable."""
+    w = word
+    nuclei, i = [], 0
+    while i < len(w):
+        if w[i] in SYL_VOWELS:
+            j = i
+            while j < len(w) and w[j] in SYL_VOWELS:
+                j += 1
+            nuclei.append((i, j))
+            i = j
+        else:
+            i += 1
+    if len(nuclei) <= 1:
+        return [w]
+    cuts = []
+    for (a1, b1), (a2, b2) in zip(nuclei, nuclei[1:]):
+        cons = a2 - b1
+        cuts.append(b1 + max(cons - 1, 0))
+    out, start = [], 0
+    for c in cuts:
+        out.append(w[start:c])
+        start = c
+    out.append(w[start:])
+    return [s for s in out if s]
+
+
+@lru_cache(None)
+def _voynich_chunks():
+    """1-3 GLYPH_V1-unit sequences inside Voynich exploration words, by frequency."""
+    import voy_text
+    t = voy_text.build("glyph")
+    c = Counter()
+    for w in t.words:
+        for n in (1, 2, 3):
+            for i in range(len(w) - n + 1):
+                c["".join(w[i:i + n])] += 1
+    items = c.most_common()
+    return tuple(x for x, _ in items), tuple(v for _, v in items)
+
+
+def syllabic(words, rng=None, mode="rank", seed=0):
+    """H-091: syllable type -> fixed Voynich glyph group. mode='rank' (T1) or 'random' (T2)."""
+    sylls = [syllabify("".join(w)) for w in words]
+    types = [s for s, _ in Counter(x for ws in sylls for x in ws).most_common()]
+    chunks, freqs = _voynich_chunks()
+    if mode == "rank":
+        code = {s: chunks[i % len(chunks)] for i, s in enumerate(types)}
+    else:
+        r = np.random.default_rng(seed)
+        p = np.array(freqs, float) / sum(freqs)
+        k = min(len(types), len(chunks))
+        pick = r.choice(len(chunks), size=k, replace=False, p=p)
+        code = {s: chunks[pick[i % k]] for i, s in enumerate(types)}
+    return [list("".join(code[s] for s in ws)) for ws in sylls]
+
+
+def syllable_words(words, mode="rank", seed=0, n_out=None):
+    """H-092: every plaintext syllable becomes one ciphertext word (Voynich word forms)."""
+    sylls = [s for w in words for s in syllabify("".join(w))]
+    types = [s for s, _ in Counter(sylls).most_common()]
+    vt = list(_voynich_types_by_freq())
+    if mode == "rank":
+        code = {s: vt[i % len(vt)] for i, s in enumerate(types)}
+    else:
+        import voy_text
+        c = Counter("".join(w) for w in voy_text.build("eva").words)
+        p = np.array([c[w] for w in vt], float)
+        p /= p.sum()
+        r = np.random.default_rng(seed)
+        k = min(len(types), len(vt))
+        pick = r.choice(len(vt), size=k, replace=False, p=p)
+        code = {s: vt[pick[i % k]] for i, s in enumerate(types)}
+    out = [list(code[s]) for s in sylls]
+    return out[:n_out] if n_out else out

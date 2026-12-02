@@ -71,11 +71,17 @@ Prüfsummen, Bereinigungsschritte, Vorbehalte) enthält `corpora/SOURCES.json`. 
 | heb | Maimonides, *Mishneh Torah* (Auswahl; Sefaria) | um 1170–80 | 68.617 | Text gemeinfrei; Digitalausgabe CC BY-SA |
 | ara | Ibn al-Bayṭār, *al-Jāmiʿ li-mufradāt* (OpenITI) | 1240er | 72.814 | Text gemeinfrei; Digitalfassung CC BY-NC-SA 4.0 |
 | lat_abbr | CREMMA Medii Aevi, 13 Handschriften, Abkürzungen erhalten (MUFI) | Hss. 12.–15. Jh. | 42.986 | CC BY 4.0 |
+| lat_ger_mac | *Erlauer Spiele*, lateinisch-deutsch, Kärnten (Kummer 1882, OCR) | Hs. 15. Jh. | 22.217 | gemeinfrei |
+| yid_old | Altjiddisch, hebr. Schrift: *Chad Gadya* (15. Jh.) + Purimspiel (1697), nach Frakes 2004 (yi.wikisource) | überwiegend 1697 | 10.027 | Texte gemeinfrei; Edition urheberrechtlich, nur Forschung |
+| ita_north | *Libro per cuoco*, altvenezianisch (Frati 1899, Gloning) | spätes 14./15. Jh. | 13.215 | Text gemeinfrei; Digitalfassung nur nicht-kommerziell |
+| bar_early | Hans Schiltberger, *Reisebuch* (Langmantel 1885, de.wikisource) | um 1427–30 | 37.297 | Text gemeinfrei; Transkription CC BY-SA |
 
 **Vorbehalte:**
 - Italienisch und Okzitanisch sind Übersetzungen aus dem Französischen.
 - Lat, gmh und heb liegen in normalisierter Editionsschreibung vor.
-- Ces_old enthält OCR-Fehler.
+- Ces_old und lat_ger_mac enthalten OCR-Fehler.
+- Die Korpora aus Iteration 5 (lat_ger_mac, yid_old, ita_north, bar_early) weichen von der
+  Registrierung in H-090 ab: Spiel statt Rezepttext, und das Altjiddische stammt überwiegend aus 1697.
 - lat_abbr besteht aus Seitenproben, nicht aus fortlaufendem Text. Am Zeilenende getrennte Wörter
   sind nicht zusammengefügt.
 - Die Wortnormalisierung (`synth.normalise_word`) behält Buchstaben, Kombinationszeichen,

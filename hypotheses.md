@@ -770,3 +770,83 @@ und Vorgängerformen. H-082 hat gezeigt, dass h2 einen **Sprachtyp** misst.
 - **Freiheitsgrade:** wie H-091, **zusätzlich die Übernahme des Voynich-Wortschatzes** (sehr groß;
   Starrheit und Wortlängen sind dadurch weitgehend eingebaut). Aussagekräftig ist hier vor allem
   **B_in** sowie der Vergleich T1 gegen T2.
+
+---
+
+## Ergebnisse Iteration 5 (2026-12-02; `src/test_h090.py`, `src/test_syllabic.py`, `results/h090.json`, `h091*`, `h092*`)
+
+Korpora (Abweichungen von der Registrierung beim Beschaffen festgehalten in `data/corpora/SOURCES.json`, vor der Berechnung):
+- (a) `lat_ger_mac`: Erlauer Spiele (lateinisch-deutsches Spiel, nicht Rezepttext), OCR, 22.217 Wörter.
+- (b) `yid_old`: Altjiddisch, überwiegend Druck von 1697 statt 15. Jh., 10.027 Wörter.
+- (c) `ita_north`: venezianisches Kochbuch, 13.215 Wörter.
+- (d) `bar_early`: Schiltberger (bairisch, frühes 15. Jh.), 37.297 Wörter, gekürzt auf 28.566.
+
+### H-090 – Vorhersage hält: alle vier ausgeschlossen
+
+| Korpus | h2 | Starrheit | sd_len | B_in | Abstand Exploration | Abstand Holdout |
+|---|---:|---:|---:|---:|---:|---:|
+| lat_ger_mac | 3,24 | 0,065 | 2,03 | 0,031 | 31,7σ | 18,2σ |
+| yid_old | 3,09 | 0,139 | 1,34 | 0,050 | 25,7σ | 15,1σ |
+| ita_north | 2,98 | 0,109 | 2,29 | 0,138 | 16,6σ | 10,7σ |
+| bar_early | 3,08 | 0,068 | 2,13 | 0,091 | 27,9σ | 12,0σ |
+| Voynich (EVA … GLYPH_V2) | 2,14–2,55 | 0,19 | 1,79 | 0,17 | | |
+
+(Abstand = kleinster Abstand über die 6 Varianten, Voynich unter dem Korpus-h2. Die einfache
+Substitution ist in allen Kennzahlen identisch mit dem Klartext.)
+
+- Mischsprache und regionale Schreibung verschieben h2 nicht in Richtung Voynich. Alle liegen im Band
+  der acht Prosasprachen (2,98–3,24 gegen 3,03–3,83).
+- Am nächsten kommt das Venezianische (2,98). Es hat auch die höchste Wortgrenzen-Abhängigkeit
+  (B_in 0,14, Voynich 0,17), vermutlich durch die vokalischen Auslaute.
+- Altjiddisch in hebräischer Schrift (ohne volle Vokalisierung) hat die schmalste Längenverteilung
+  (sd_len 1,34) und die höchste Starrheit (0,14) aller natürlichen Texte. Bei h2 liegt es aber 26σ
+  daneben.
+- **Einschränkung:** (a) ist OCR, (b) stammt aus dem Jahr 1697. Das schwächt die Aussage zu
+  „Sprache des 15. Jh.“, nicht die zum Sprachtyp.
+
+### H-091 – falsifiziert (keine T1-Instanz besteht)
+
+- T1 (Rang): max|z| 76–111 bei allen zehn Klartexten.
+- Das Muster ist überall gleich:
+  - h2 zu hoch (+31…+62σ);
+  - Starrheit viel zu niedrig (0,04–0,09 gegen 0,19);
+  - Wörter zu lang und zu breit gestreut (sd_len 2,3–3,3);
+  - B_in zu niedrig (−8…−18σ).
+- T2 (Zufall) ist nicht besser: bestes Seed 56–98σ, kein Seed besteht.
+- Hawaiianisch kommt bei h2 am nächsten (2,55), verliert aber bei der Wortlänge.
+- lat_verse in Silbennotation: B_in und B_lb negativ, R also nicht definiert. Die Silbennotation
+  zerstört die Wortgrenzen-Abhängigkeit, auch die der echten Verse.
+- **Lesart:** Feste Silbengruppen aneinanderzukleben ergibt keine Voynich-Wörter. Die Wörter werden
+  lang und uneinheitlich, und die Slot-Ordnung geht verloren.
+
+### H-092 – falsifiziert (keine T1-Instanz besteht)
+
+- T1 (Rang): max|z| 17–66.
+  - h2 zu niedrig (1,41–1,97).
+  - Starrheit zu hoch (0,21–0,30), weil die häufigsten Voynich-Wörter überrepräsentiert sind.
+- T2 (Zufall) liegt näher: bestes Seed 11,6–15,7σ, Median 15–21σ, kein Seed besteht.
+- Bei T2 treffen die ersten vier Kennzahlen fast (Median aller Klartexte):
+
+  | | h2 | Starrheit | sd_len | Ø Länge |
+  |---|---:|---:|---:|---:|
+  | T2 | 2,01–2,22 | 0,17–0,19 | 1,71–1,79 | 5,1–5,4 |
+  | Voynich | 2,10 | 0,19 | 1,79 | 5,02 |
+
+  Das ist wie registriert eingebaut, weil der Voynich-Wortschatz übernommen wird.
+- **Entscheidend ist B_in:** T1 0,008–0,029, T2 0,008–0,043, Voynich 0,17. Das sind −15 bis −17σ in
+  **jeder** Instanz, unabhängig vom Klartext. Die feste Silbe→Wort-Zuordnung überträgt die
+  Silbenabfolge nicht auf Endglyphe→Anfangsglyphe.
+- Rang-Kopplung (T1) ist schlechter als Zufall (T2): Die Frequenzangleichung hilft nicht.
+
+### Gemeinsame Lesart (nicht registriert, Idee für eine nächste Iteration)
+
+- Willkürliche Codes erzeugen die Wortgrenzen-Abhängigkeit nicht, ganz gleich auf welcher Ebene
+  (Buchstabe: Naibbe; Wort: Codebuch; Silbe: H-091/092). Sie entsteht nur, wenn **Endglyphe und
+  nächste Anfangsglyphe selbst die Klartext-Einheiten tragen**, die aneinanderstoßen. In natürlicher
+  Sprache sind das Laute (Sandhi, Elision, Vokalfolgen). Das Venezianische mit dem höchsten
+  natürlichen B_in passt dazu.
+- **Folge für den Hypothesenraum:** Wenn Voynich überhaupt Sprache trägt, dann wahrscheinlich in
+  einer Notation, in der die Wortränder **lautnah** sind, also kein Code mit beliebiger
+  Zuordnungstabelle. Diese Lesart ist eine Deutung von drei Fehlschlägen und kein Test. Sie müsste
+  als eigene Hypothese registriert werden. Ein möglicher Prüfweg: B_in eines Klartexts unter
+  Zuordnungen, die Ränder lautgetreu lassen und das Wortinnere beliebig verschlüsseln.

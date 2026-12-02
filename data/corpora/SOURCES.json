@@ -39,6 +39,165 @@
       "char_count": 404312
     },
     {
+      "language": "Early New High German, Bavarian (Munich; Central Bavarian), first half of the 15th c.",
+      "title": "Hans Schiltbergers Reisebuch (Nuremberg manuscript), complete travel account, introduction + chapters 1-67",
+      "author": "Hans (Johannes) Schiltberger of Munich/Freising",
+      "date_composed": "after his return in 1427 (c. 1427-1430); the Nuremberg manuscript used by Langmantel is 15th c.",
+      "edition": "Valentin Langmantel (ed.), Hans Schiltbergers Reisebuch nach der Nürnberger Handschrift, Bibliothek des Litterarischen Vereins in Stuttgart 172, Tübingen 1885; German Wikisource ProofreadPage transcription, page status level(s) ['4'] (4 = proofread twice), main page revision 3121412",
+      "source_urls": [
+        "https://de.wikisource.org/wiki/Hans_Schiltbergers_Reisebuch_nach_der_Nürnberger_Handschrift",
+        "https://de.wikisource.org/w/api.php?action=query&titles=Hans+Schiltbergers+Reisebuch+nach+der+N%C3%BCrnberger+Handschrift&prop=revisions%7Cinfo&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2",
+        "https://de.wikisource.org/w/api.php (titles=Seite:Hans Schiltbergers Reisebuch.djvu/007..118, prop=revisions)"
+      ],
+      "page_revisions": {
+        "007": 3326476,
+        "008": 3326477,
+        "009": 3326478,
+        "010": 3326479,
+        "011": 3326480,
+        "012": 3326481,
+        "013": 3326482,
+        "014": 3326483,
+        "015": 2983839,
+        "016": 3326484,
+        "017": 3326485,
+        "018": 3326486,
+        "019": 3326487,
+        "020": 3326488,
+        "021": 3326489,
+        "022": 3326490,
+        "023": 3326491,
+        "024": 3326492,
+        "025": 3326493,
+        "026": 3326494,
+        "027": 3326495,
+        "028": 3326496,
+        "029": 3326497,
+        "030": 3326498,
+        "031": 3326499,
+        "032": 3326500,
+        "033": 3326501,
+        "034": 3326502,
+        "035": 3326503,
+        "036": 3326504,
+        "037": 3326505,
+        "038": 3326506,
+        "039": 3326507,
+        "040": 3326508,
+        "041": 3326509,
+        "042": 3326510,
+        "043": 3326511,
+        "044": 3326512,
+        "045": 3326513,
+        "046": 3326514,
+        "047": 3121413,
+        "048": 3326515,
+        "049": 3326516,
+        "050": 3326517,
+        "051": 3326518,
+        "052": 3326519,
+        "053": 3326520,
+        "054": 3326521,
+        "055": 3326522,
+        "056": 3326523,
+        "057": 3326524,
+        "058": 3326525,
+        "059": 3326526,
+        "060": 3326527,
+        "061": 3326528,
+        "062": 3326529,
+        "063": 3113278,
+        "064": 3326530,
+        "065": 3326531,
+        "066": 3326532,
+        "067": 3326533,
+        "068": 3326534,
+        "069": 3326535,
+        "070": 3326536,
+        "071": 3326537,
+        "072": 3326538,
+        "073": 3326539,
+        "074": 3326540,
+        "075": 3326541,
+        "076": 3326542,
+        "077": 3326543,
+        "078": 3326544,
+        "079": 3326545,
+        "080": 4166789,
+        "081": 3326547,
+        "082": 3326548,
+        "083": 3326549,
+        "084": 3326550,
+        "085": 3326551,
+        "086": 3326552,
+        "087": 3326553,
+        "088": 3326554,
+        "089": 3326555,
+        "090": 3113279,
+        "091": 3326556,
+        "092": 3326557,
+        "093": 3326558,
+        "094": 3326559,
+        "095": 3326560,
+        "096": 3326561,
+        "097": 3326562,
+        "098": 3326563,
+        "099": 3326564,
+        "100": 3326565,
+        "101": 3326566,
+        "102": 3326567,
+        "103": 3326568,
+        "104": 3326569,
+        "105": 3326570,
+        "106": 3326571,
+        "107": 3326572,
+        "108": 3326573,
+        "109": 3326574,
+        "110": 3326575,
+        "111": 3326576,
+        "112": 3326577,
+        "113": 3326578,
+        "114": 3326579,
+        "115": 3326580,
+        "116": 3326581,
+        "117": 3326582,
+        "118": 3326583
+      },
+      "licence": "Text public domain (15th c.; edition published 1885). Wikisource transcription: CC BY-SA 4.0 / public domain marking per Wikimedia terms -- attribute de.wikisource contributors.",
+      "prose_or_verse": "prose (travel account / description of the Ottoman, Mongol and Middle Eastern world)",
+      "cleaning_steps": [
+        "downloaded via the MediaWiki API the main page and the 112 transcluded page wikitexts 'Seite:...djvu/007'..'/118' (= edition pp. 1-112); revision ids recorded in page_revisions",
+        "dropped <noinclude> header/footer (page status, citation template)",
+        "removed all footnotes: <ref>...</ref>, <ref name/follow=...> continuations, {{CRef}} templates (editor's notes and Wikisource 'Vorlage:' notes)",
+        "chapter headings: the editor's chapter numbers '12. (11.)' removed; headings that are the editor's bracketed modern-German summaries ('[Bajasid erobert ...]', also '[Einleitung.]') dropped (66); manuscript rubrics (unbracketed, e.g. 'Von dem grossen zug den chönig Sigmundt ... ist hernach ze merckenn.') kept as their own line",
+        "square brackets of the editor's supplements removed, the supplied letters/words kept (e.g. '[E]s' -> 'Es', '[man die]' -> 'man die')",
+        "removed the editor's parenthesised concordance numbers '(58)' (chapter numbers of Neumann's edition) at paragraph starts",
+        "removed two inline images of an abbreviation symbol (p. 94) and italic markup",
+        "paragraphs: blank lines in the wikitext; a paragraph continues across a page break unless the page ends with {{PRZU}}; one paragraph (or rubric) per line",
+        "HTML entities unescaped; space before punctuation removed; NFC; whitespace collapsed"
+      ],
+      "caveats": [
+        "Langmantel prints the Nuremberg manuscript with light normalisation (modern punctuation and capitalisation of names; manuscript spelling otherwise kept: 'pin', 'chönig', 'pey', 'thausent', 'ain')",
+        "Roman numerals of the manuscript (XII, M°CCCLXXXXIIII) are kept and count as words",
+        "Some foreign words and quoted Turkish/Tatar/Armenian phrases occur (e.g. the Islamic creed 'Thary bir dur ...', place names)",
+        "Topic is travel/ethnography, not medicine; prose preferred over the medical but diplomatic-only alternatives (see report)",
+        "Wikisource page revisions can change; the raw API JSON in raw/ is the version used"
+      ],
+      "pages_used": "djvu pages 007-118 (edition pp. 1-112)",
+      "code": "bar_early",
+      "file": "data/corpora/bar_early.txt",
+      "retrieved": "2026-12-02",
+      "raw_files": {
+        "data/raw/corpora/bar_early/raw/main_page.json": "775ff8c9326845a718a1dce0c471fc36d32eee805e2e54d59271579ab3d46df3",
+        "data/raw/corpora/bar_early/raw/pages_007-056.json": "dd89d6a5abd0898e5f4a791a2d97ac1b322010f3271b5cfd1f6dc3d0ffdf53bd",
+        "data/raw/corpora/bar_early/raw/pages_057-106.json": "a15450a0a8a109bc33c9c324f1010da5321b8270d067c1497e48e93669eb1f16",
+        "data/raw/corpora/bar_early/raw/pages_107-118.json": "a2a7cbcb2ae3dd208d400966b8db2aa7f649b2793ba7398b145aa28e25d3188a"
+      },
+      "clean_sha256": "428ed2c3261613d79010d027df3a8edabf8b71061b5493358e4d3341031ec325",
+      "word_count": 37297,
+      "char_count": 204133
+    },
+    {
       "language": "Old Czech (early 15th c.)",
       "title": "Postilla (Výklad svatých čtení nedělních)",
       "author": "Jan Hus",
@@ -833,6 +992,44 @@
       "char_count": 525687
     },
     {
+      "language": "Old Venetian (northern Italian vernacular), 14th/15th c.",
+      "title": "Libro di cucina / Libro per cuoco (Anonimo Veneziano), complete: 135 recipes (the last one breaks off)",
+      "author": "anonymous ('Anonimo Veneziano')",
+      "date_composed": "late 14th or early 15th c. (Frati: 14th c.; manuscript Casanatense 225: 15th c.)",
+      "edition": "Ludovico Frati (ed.), Libro di cucina del secolo XIV, Livorno: R. Giusti 1899; digital version by Thomas Gloning, 22.12.2000, v.1 (header kept in raw/frati.htm)",
+      "source_urls": [
+        "https://www.uni-giessen.de/de/fbz/fb05/germanistik/absprache/sprachverwendung/gloning/tx/frati.htm"
+      ],
+      "licence": "Text public domain (medieval text; edition published 1899, editor Lodovico Frati, d. 1941). Gloning's digital version: 'You may use/distribute this version for non-profit use only (scholarly, private use) provided that this header is included' -- research use only, header preserved in raw/.",
+      "prose_or_verse": "prose (cookery recipes; some for the sick)",
+      "cleaning_steps": [
+        "downloaded the HTML page of Gloning's transcription; used only the 'parent-fieldname-text' content (Gloning's header in <blockquote> skipped)",
+        "135 recipes = <h3> rubric + <p> text; editor's Roman recipe numbers 'I.'..'CXXXV.' removed; the rubric (title) is kept as its own line, followed by the recipe text as one line",
+        "edition line breaks (<br/>) joined with spaces (no hyphenated line ends occur)",
+        "dropped the transcriber's glosses '[=dolce]', '[?=ma-]', the lacuna mark '[...]', uncertainty mark '(?)', the closing note '[manca la fine]' and the trailing '...'",
+        "square brackets of supplied letters/words removed, content kept ('[s]chieto' -> 'schieto', '[de]' -> 'de', '[mille_c.]' -> 'mille c.')",
+        "dropped the sign-off 'TGl, 22.12.2000'",
+        "HTML entities unescaped; NFC; whitespace collapsed"
+      ],
+      "caveats": [
+        "Frati's 1899 text is a fairly conservative print transcription of the manuscript (spellings like 'maxenate', 'zenzevro', 'coxere', 'cossa' kept), with editorial punctuation and accents ('piú', 'è', 'à')",
+        "contains numerals (1/2, 3, 6) and Roman numerals (XII, ij, vj) as in the edition; digits are not counted as words",
+        "some Latin formulae (et cetera, Expliciunt) occur",
+        "Venetian with some Tuscanising forms typical of the genre (recipe books circulated between regions)",
+        "licence of the digital version is non-commercial (like the Bibliotheca Augustana texts used for gmh)"
+      ],
+      "recipe_count": 135,
+      "code": "ita_north",
+      "file": "data/corpora/ita_north.txt",
+      "retrieved": "2026-12-02",
+      "raw_files": {
+        "data/raw/corpora/ita_north/raw/frati.htm": "8bd4020dbdf4d2a499d40fb1d41a104b773e937f7c62e45de98c382dc06cbd10"
+      },
+      "clean_sha256": "0d9fc92da0a2e7db241b0f6c43a752e333d3e0e0559afc60eb294a9e5510b3d6",
+      "word_count": 13215,
+      "char_count": 66981
+    },
+    {
       "language": "Latin (medieval)",
       "title": "Physica (Liber subtilitatum diversarum naturarum creaturarum)",
       "author": "Hildegard of Bingen",
@@ -1075,6 +1272,61 @@
       "char_count": 248982
     },
     {
+      "language": "Macaronic Latin + Early New High German (Bavarian-Austrian, Carinthian), with a pseudo-Hebrew chant",
+      "title": "Erlauer Spiele (six plays: Ludus in cunabilis Christi, Ludus trium magorum, Visitacio sepulchri, Ludus Marie Magdalene in gaudio, Ludus Judeorum circa sepulchrum, Marienklage)",
+      "author": "anonymous",
+      "date_composed": "manuscript 15th c. (Kummer 1882 dates it only by script and watermarks to the 15th c.; a closer date was not verified here); the plays are partly older; Kummer localises their present form to western Carinthia (Gmünd/Millstatt area, mention of the Mur valley)",
+      "edition": "Karl Ferdinand Kummer (ed.), Erlauer Spiele. Sechs altdeutsche Mysterien nach einer Handschrift des XV. Jahrhunderts, Wien: Alfred Hölder 1882; Internet Archive item bub_gb_uzkLAAAAQAAJ (ABBYY FineReader 11.0; Google scan of the Oxford copy)",
+      "source_urls": [
+        "https://archive.org/details/bub_gb_uzkLAAAAQAAJ",
+        "https://archive.org/download/bub_gb_uzkLAAAAQAAJ/bub_gb_uzkLAAAAQAAJ_abbyy.gz",
+        "https://archive.org/metadata/bub_gb_uzkLAAAAQAAJ"
+      ],
+      "licence": "Public domain (published 1882; Internet Archive possible-copyright-status: n/a)",
+      "prose_or_verse": "VERSE (German rhymed couplets and Latin hymn stanzas) with Latin prose stage directions; drama",
+      "layout_stats": {
+        "head": 194,
+        "margin": 68,
+        "notes": 1164,
+        "numonly": 0,
+        "stray": 1,
+        "pages_used": 138,
+        "verse_lines": 3493,
+        "prose_lines": 647,
+        "pages_skipped": 15
+      },
+      "cleaning_steps": [
+        "parsed the ABBYY XML (line text + coordinates); scan pages 66-218 (Kummer pp. 5-167, the six plays)",
+        "skipped the editor's synopsis pages ('Inhaltsübersicht'), the play title pages and two pages that hold only apparatus ([174, 199]: manuscript additions quoted in the notes)",
+        "per page: dropped 'Digitized by Google', running heads (page number / verse range, top of page), marginal folio numbers (right margin), number-only lines and OCR specks without letters/digits; printed lines split by the OCR merged by row",
+        "cut off the editor's apparatus and commentary below the text: everything from the first line that follows a vertical gap > 58 px (top-to-top), when the following block starts like a note ('53)', 'a)', '858 Vgl. ...', 'Von 627-651 sind ...') or carries the notes' vocabulary (Vgl., Sp., S. 12, Hs., Anm., sigla of other plays) in its first line, or (if no verse-indented line follows) in >= 40 % of its lines",
+        "verse = lines indented > 120 px from the page's left text margin, lines starting with a verse number, sung lines marked '*' and verses with an inline speaker label ('Maria: * Du pist ...'): one verse per output line, verse numbers removed",
+        "other lines = Latin stage directions: joined into one paragraph per output line, line-end hyphens rejoined; short speaker cues ending in ':' ('Medicus dicit:') are their own line",
+        "removed footnote reference marks ('careret.a)', 'etc.*)', and digits OCR'd from superscript marks after punctuation: 'Gabriel.6', 'dicit:4'), the editor's '*' (sung lines) and '||' (manuscript line/page break) signs, parentheses, and manuscript folio references at line end ('8a.', '1 b.')",
+        "square brackets (the editor's marking of words he would delete) removed, the manuscript words kept",
+        "a stand-alone '0' before a word (OCR of the interjection 'O') -> 'O'",
+        "NFC; whitespace collapsed"
+      ],
+      "caveats": [
+        "UNCORRECTED OCR (ABBYY FineReader 11 on a Google scan): expect character errors, esp. umlauts/u with diacritics ('mftgen' for 'mügen', 'h&ls' for 'häls'), c/e, u/n, l/i confusions, 'Tune' for 'Tunc', digits inside words ('6eri' = fieri, 'paterno8ter') -- left as they are",
+        "apparatus removal is layout-based: a few commentary lines may survive on pages where the gap before the notes is small, and a few text lines may be lost where a large gap occurs inside the text (e.g. before a scene heading)",
+        "verse/prose decision by indentation; some Latin sung verses printed flush left are treated as prose lines",
+        "Kummer's text is a normalised critical text, not a diplomatic transcription: abbreviations of the Latin stage directions (and the few German ones) expanded; orthography normalised after Weizsäcker (initial cz -> z, j/v/w only consonantal, i/u only vocalic, y -> i), but superscript vowels and s/ss/ß/z as in the MS; modern punctuation and capitals; the Jews' chants and Lucifer's verses IV 132-137 printed diplomatically; the editor's supplements (printed in italics) cannot be told apart in the OCR and are included",
+        "the Latin share consists mostly of rubrics/stage directions and liturgical chant incipits; German dominates; genuine intra-line mixing occurs in places",
+        "the Jews' chants ('Schiroli kakma nedana ...', 'amyn dakado kados ...') are pseudo-Hebrew gibberish -- kept, as part of the text"
+      ],
+      "code": "lat_ger_mac",
+      "file": "data/corpora/lat_ger_mac.txt",
+      "retrieved": "2026-12-02",
+      "raw_files": {
+        "data/raw/corpora/lat_ger_mac/raw/bub_gb_uzkLAAAAQAAJ_abbyy.gz": "d1430649ce65d59f104eade3c05769d2e3a61417d7d9b65ced91a851d9e18ab6",
+        "data/raw/corpora/lat_ger_mac/raw/bub_gb_uzkLAAAAQAAJ_metadata.json": "93b000d4b8ce097f5c32ff50107bd7348c15f45aea5c8273df9926eb90c6c440"
+      },
+      "clean_sha256": "65e83126e216f9ca5efb6b148a5ad2a1c488b131c83a4c5ea753dea5620b0f5a",
+      "word_count": 22217,
+      "char_count": 123400
+    },
+    {
       "language": "Latin (medieval), with Middle English / Anglo-Norman vernacular synonyms inside entries",
       "title": "Sinonoma Bartholomei (medico-botanical synonym glossary), complete",
       "author": "anonymous compiler; attributed to John Mirfeld (d. 1407), Breviarium Bartholomei appendix",
@@ -1217,6 +1469,362 @@
       "clean_sha256": "16eb9171bb67f755a0b92018ca3e00de7d2ac86c693ea5311846a2bdaf643200",
       "word_count": 100322,
       "char_count": 513362
+    },
+    {
+      "language": "Old/early Western Yiddish (Judeo-German) in Hebrew script, unvocalised",
+      "title": "Chad Gadya (Yiddish version, 15th-c. manuscript) + Ayn sheyn purim shpil (Purim play, manuscript of 1697)",
+      "author": "anonymous (both)",
+      "date_composed": "Chad Gadya: 15th-c. manuscript; Purim play: manuscript dated 1697 (5457), written at Altdorf near Nuremberg",
+      "edition": "Yiddish Wikisource pages, each transcribed from Jerold C. Frakes (ed.), Early Yiddish Texts 1100-1750 (Oxford University Press 2004) ('רעדאַקציע פון דזשעראָלד פרייקס׳ן'); revisions חד גדיא כתב־יד פון 15טן י״ה = oldid 18823, איין שיין פורי׳ שפיל = oldid 18833",
+      "source_urls": [
+        "https://yi.wikisource.org/w/index.php?title=%D7%97%D7%93_%D7%92%D7%93%D7%99%D7%90_%D7%9B%D7%AA%D7%91%D6%BE%D7%99%D7%93_%D7%A4%D7%95%D7%9F_15%D7%98%D7%9F_%D7%99%D7%B4%D7%94&oldid=18823&action=raw",
+        "https://yi.wikisource.org/w/index.php?title=%D7%90%D7%99%D7%99%D7%9F_%D7%A9%D7%99%D7%99%D7%9F_%D7%A4%D7%95%D7%A8%D7%99%D7%B3_%D7%A9%D7%A4%D7%99%D7%9C&oldid=18833&action=raw",
+        "https://yi.wikisource.org/w/index.php?oldid=18823",
+        "https://yi.wikisource.org/w/index.php?oldid=18833"
+      ],
+      "licence": "Underlying texts public domain (15th c.; 1697). Wikisource pages under CC BY-SA 4.0 (Wikimedia terms) -- attribute yi.wikisource contributor (Alephreish, 2014). NB: the transcriptions follow Frakes' 2004 edition; Wikisource hosts them as public-domain texts, but the edition itself is a copyrighted publication -- research use only.",
+      "prose_or_verse": "mostly VERSE: the Purim play (rhymed couplets, ~95 % of the words); the Chad Gadya part is cumulative prose-like stanzas",
+      "niqqud": "The source has sporadic vowel points (patah, qamats, segol, tsere, dagesh, shuruk dot) and frequent rafe over פֿ/בֿ/כֿ as in the early prints/MSS; all were stripped (25 marks removed). Geresh ׳, gershayim ״ and maqaf ־ are kept.",
+      "part_stats": {
+        "chad_gadya": {
+          "aramaic_lines_dropped": 10,
+          "closing_hebrew_dropped": [
+            "חסל סידור פסח",
+            "כהלכתו"
+          ],
+          "vowel_points_removed": 12
+        },
+        "purim_shpil": {
+          "verse_lines": 1407,
+          "direction_only_lines": 3,
+          "marker_mismatches": [
+            [
+              1040,
+              1041
+            ],
+            [
+              1045,
+              1046
+            ],
+            [
+              1050,
+              1051
+            ],
+            [
+              1055,
+              1056
+            ],
+            [
+              1060,
+              1061
+            ],
+            [
+              1065,
+              1066
+            ],
+            [
+              1070,
+              1071
+            ],
+            [
+              1075,
+              1076
+            ],
+            [
+              1080,
+              1081
+            ],
+            [
+              1085,
+              1086
+            ],
+            [
+              1090,
+              1091
+            ],
+            [
+              1095,
+              1096
+            ],
+            [
+              1100,
+              1101
+            ],
+            [
+              1105,
+              1106
+            ],
+            [
+              1110,
+              1111
+            ],
+            [
+              1115,
+              1116
+            ],
+            [
+              1120,
+              1121
+            ],
+            [
+              1125,
+              1126
+            ],
+            [
+              1130,
+              1131
+            ],
+            [
+              1135,
+              1136
+            ],
+            [
+              1140,
+              1141
+            ],
+            [
+              1145,
+              1146
+            ],
+            [
+              1150,
+              1151
+            ],
+            [
+              1155,
+              1156
+            ],
+            [
+              1160,
+              1161
+            ],
+            [
+              1165,
+              1166
+            ],
+            [
+              1170,
+              1171
+            ],
+            [
+              1175,
+              1176
+            ],
+            [
+              1180,
+              1181
+            ],
+            [
+              1185,
+              1186
+            ],
+            [
+              1190,
+              1191
+            ],
+            [
+              1195,
+              1196
+            ],
+            [
+              1200,
+              1201
+            ],
+            [
+              1205,
+              1206
+            ],
+            [
+              1210,
+              1211
+            ],
+            [
+              1215,
+              1216
+            ],
+            [
+              1220,
+              1221
+            ],
+            [
+              1225,
+              1226
+            ],
+            [
+              1230,
+              1231
+            ],
+            [
+              1235,
+              1236
+            ],
+            [
+              1240,
+              1241
+            ],
+            [
+              1245,
+              1246
+            ],
+            [
+              1250,
+              1251
+            ],
+            [
+              1255,
+              1256
+            ],
+            [
+              1260,
+              1261
+            ],
+            [
+              1265,
+              1266
+            ],
+            [
+              1270,
+              1271
+            ],
+            [
+              1275,
+              1276
+            ],
+            [
+              1280,
+              1281
+            ],
+            [
+              1285,
+              1286
+            ],
+            [
+              1290,
+              1291
+            ],
+            [
+              1295,
+              1296
+            ],
+            [
+              1300,
+              1301
+            ],
+            [
+              1305,
+              1306
+            ],
+            [
+              1310,
+              1311
+            ],
+            [
+              1315,
+              1316
+            ],
+            [
+              1320,
+              1321
+            ],
+            [
+              1325,
+              1326
+            ],
+            [
+              1330,
+              1331
+            ],
+            [
+              1335,
+              1336
+            ],
+            [
+              1340,
+              1341
+            ],
+            [
+              1345,
+              1346
+            ],
+            [
+              1350,
+              1351
+            ],
+            [
+              1355,
+              1356
+            ],
+            [
+              1360,
+              1361
+            ],
+            [
+              1365,
+              1366
+            ],
+            [
+              1370,
+              1371
+            ],
+            [
+              1375,
+              1376
+            ],
+            [
+              1380,
+              1381
+            ],
+            [
+              1385,
+              1386
+            ],
+            [
+              1390,
+              1391
+            ],
+            [
+              1395,
+              1396
+            ],
+            [
+              1400,
+              1401
+            ],
+            [
+              1405,
+              1406
+            ]
+          ],
+          "scribal_reference_dropped": 1,
+          "source_lines": 1410,
+          "vowel_points_removed": 13
+        }
+      },
+      "cleaning_steps": [
+        "downloaded raw wikitext of the two pinned revisions (action=raw&oldid)",
+        "Chad Gadya: kept the 10 Yiddish stanzas (plain paragraphs, one per line); dropped the 10 bold Aramaic source stanzas, the editorial header (<small>), the title template and the Hebrew closing formula 'חסל סידור פסח / כהלכתו'; editor's angle-bracket supplements '<..>' unbracketed (letters kept)",
+        "Purim play: dropped everything before the play's title template (Hebrew title page, Hebrew colophon with date and scribe, Hebrew prose preface); kept the '::' verse lines, one verse per output line",
+        "removed verse-number templates {{שורה|n}}, bold speaker labels ('''המן''', '''<<סופר>>''') and bold Hebrew stage directions; lines left without letters (pure stage directions) dropped; one scribal cross-reference 'עיין לעיל דף ה׳' removed",
+        "stripped vowel points, rafe and cantillation marks (U+0591-05BD, 05BF, 05C1-05C2, 05C4-05C5, 05C7)",
+        "virgules '/' and other punctuation of the edition kept; NFC; whitespace collapsed"
+      ],
+      "caveats": [
+        "FAR from 1400-1450 for most of the text: the bulk (Purim play) is from 1697; only the short Chad Gadya (~0.5k words) is 15th c. No openly licensed machine-readable Hebrew-script text of Dukus Horant (1382), Bovo-Bukh (1507/1541), Shmuel-Bukh or Mayse-Bukh (1602) was found (checked yi/he Wikisource, Sefaria, archive.org, GitHub, Zenodo); Sefaria's Tze'enah u-Re'enah 'Hanau 1622' version covers only Esther ch. 1 (~1.8k words); the Bibliotheca Augustana Dukus Horant is a non-reversible Latin-letter transliteration",
+        "verse (rhymed, with dialogue), not prose; Franconian (southern Germany) Western Yiddish",
+        "the Purim play contains Hebrew/Aramaic words and phrases spoken by the characters (e.g. 'אמן', blessings); only the bold Hebrew stage directions were removed",
+        "verse-number markers {{שורה|n}} agree with the running count of source lines up to 1035; from 1040 on every marker is one lower (a verse seems split over two source lines near line 1037-1038; part_stats.marker_mismatches lists them); the output keeps the source line division",
+        "transcription depends on Frakes' edition as copied to Wikisource (not checked against the manuscripts)"
+      ],
+      "code": "yid_old",
+      "file": "data/corpora/yid_old.txt",
+      "retrieved": "2026-12-02",
+      "raw_files": {
+        "data/raw/corpora/yid_old/raw/chad_gadya.oldid18823.wikitext": "72634f716e1e45aa8ef073f15759e3390e668b8e6bcfd17463047ea99e7467e8",
+        "data/raw/corpora/yid_old/raw/purim_shpil.oldid18833.wikitext": "a8dd0cd76bcc79875a58ea4f3ca98eb8a263240355fe3f0dbbd96ede1dd1334d"
+      },
+      "clean_sha256": "30628c5954cbfada26a53c3f0e0371b184986abaac9fa9e3ba94747fe32a90d0",
+      "word_count": 10027,
+      "char_count": 51466
     }
   ]
 }

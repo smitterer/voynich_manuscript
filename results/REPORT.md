@@ -1,6 +1,6 @@
 # Voynich-Manuskript (Beinecke MS 408) – Abschlussbericht des Analyse-Frameworks
 
-Stand 2026-12-02, nach Iteration 4. Repository `~/dev/voynich`, nur lokal. Alle Zahlen sind reproduzierbar aus
+Stand 2026-12-02, nach Iteration 5. Repository `~/dev/voynich`, nur lokal. Alle Zahlen sind reproduzierbar aus
 `src/`. Die Hypothesen mit ihren Registrierungs-Commits und Ergebnissen stehen in `hypotheses.md`,
 die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `baseline_report.md`.
 
@@ -23,6 +23,15 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
   einem Vers pro Zeile zeigen sie ebenso (R = 0,04 gegen Voynich 0,06–0,08; H-081). Ein Ausschluss
   fortlaufender Prosa über R gelingt auf der Exploration, ist auf dem Holdout aber nicht bestätigt
   (H-080).
+- **Iteration 5 (Herkunft, Mischsprachen, Silben):**
+  - Regionale Sprachen und Mischsprachen aus dem Umfeld der vermuteten Herkunft fallen genauso über h2
+    wie die acht Prosasprachen: lateinisch-deutsch (Kärnten), Altjiddisch, Altvenezianisch und
+    Bairisch des frühen 15. Jh. (10,7–31,7σ, H-090).
+  - Zwei Silbennotationen scheitern (H-091, H-092): feste Glyphengruppe je Silbe, und eine Silbe pro
+    Voynich-Wort.
+  - Selbst wenn h2, Starrheit und Wortlängen über den Voynich-Wortschatz eingebaut sind, fehlt die
+    Wortgrenzen-Abhängigkeit vollständig (B_in 0,01–0,04 gegen 0,17, −15σ).
+  - Willkürliche Codes erzeugen sie auf keiner Ebene: Buchstabe, Silbe, Wort.
 - **Nicht ausgeschlossen:**
   - eine **unbekannte Sprache mit kleinem Lautinventar, in Vers- oder Eintragsform**, buchstaben- oder
     lautweise notiert. Kein getesteter Text trifft aber alle Kennzahlen zugleich; die Positionsstarrheit
@@ -64,8 +73,8 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
   - Opus liest blind 19 % Zeichen falsch, gegenüber 1–2 % zwischen menschlichen Transkribenten.
 - **Vergleichskorpora:** acht mittelalterliche Prosatexte, Latein mit Kräuter- und Medizinbezug, dazu
   ein lateinisches Korpus mit echten Handschrift-Abkürzungen. Dazu 15 synthetische Texte.
-- **Hypothesen:** 29 registriert (H-001/002, H-010…017, H-040…044, H-050/051, H-061…067, H-070,
-  H-072, H-073, R-1, R-2),
+- **Hypothesen:** 36 registriert (H-001/002, H-010…017, H-040…044, H-050/051, H-061…067, H-070,
+  H-072, H-073, H-080…083, H-090…092, R-1, R-2),
   jede vor ihrem Test committet. Ausschluss nur, wenn der Voynich-Wert in **allen 6
   Tokenisierungs- und Komma-Varianten** mehr als 3σ außerhalb der Familienhülle liegt, auf Exploration
   **und** Holdout.
@@ -81,6 +90,9 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
 | Naibbe (Greshko-Tabellen, 6 Klartexte, 2 Decks) | Wortgrenzen-MI B | Hülle ≤ 0,011 gegen Voynich 0,14–0,18: 14,5σ | 5,6σ |
 | Codebuch (Voynich-Wörter nach Rang) | B | Hülle ≤ 0,029: 12,7σ | 5,5σ |
 | Anagramm (zufällig/sortiert) | B | Hülle ≤ 0,063: 8,7σ | 4,0σ |
+| Regionale/Misch-Sprachen 15. Jh., buchstabenweise (4 Texte, H-090) | h2 | 2,98–3,24: 16,6–31,7σ | 10,7–18,2σ |
+| Silbennotation, Glyphengruppe je Silbe (10 Klartexte, H-091) | 5 Kennzahlen zugleich | bestes 56σ | – (Vorhersage schon auf Exploration falsch) |
+| Silbe = Voynich-Wort (10 Klartexte, H-092) | 5 Kennzahlen zugleich, tragend B_in | bestes 11,6σ | – |
 
 **Reichweite:**
 - Die Aussage gilt für die acht getesteten Sprachen und für Sprachen mit ähnlicher Buchstabenstatistik.
@@ -102,7 +114,8 @@ die Originalverfahren:
 | Familie | Stand | Warum offen |
 |---|---|---|
 | Abkürzungssystem | Wortgrenzen-MI in echten Handschriften bis 0,16, also innerhalb | Hinweise dagegen nicht registriert: h2 3,05–3,83 gegenüber 2,1–2,5; keine Zeilengebundenheit (H-073). Eine neue, blinde Prüfung bräuchte einen **zweiten, ungesehenen** Abkürzungskorpus |
-| Kunstsprache / syllabische Notation | nicht getestet | keine Generatorvorstellung mit wenigen Freiheitsgraden |
+| Kunstsprache | nicht getestet | keine Generatorvorstellung mit wenigen Freiheitsgraden |
+| Syllabische Notation | zwei einfache Varianten falsifiziert (H-091/092) | Varianten mit lautgetreuen Wortenden sind nicht getestet |
 | Zustandsbehaftete Chiffre | nicht getestet | – |
 | Bedeutungsloser Text anderer Bauart | nicht ausgeschlossen | getestete Generatoren zu einfach |
 | Mischform (Labels anders notiert) | **gestützt** durch H-040 | Mechanismus unbekannt |
@@ -131,10 +144,16 @@ die Originalverfahren:
    Notationssysteme, bei denen die Wortgrenze innerhalb der Zeile keine Sprachgrenze ist. Ein solcher
    Test muss die Zeilenrücksetzung **und** h2, Starrheit sowie sd_len zugleich treffen.
    *(Gegenprobe H-073 erledigt: Echte Handschriftzeilen zeigen keine Zeilengebundenheit.)*
-5. **F-05 und F-06** (Fable): Wortfolge-Asymmetrie gegen Vergleichskorpora und Zeilenumbruch ohne
+5. **Lautnahe Wortränder** *(neu, aus Iteration 5, noch nicht registriert)*:
+   - Alle Codes mit beliebiger Zuordnungstabelle verlieren die Wortgrenzen-Abhängigkeit.
+   - Unter den natürlichen Texten hat das Altvenezianische mit seinen vokalischen Auslauten das
+     höchste B_in (0,14).
+   - Prüfen ließe sich das mit Zuordnungen, die Wortanfang und Wortende lautgetreu lassen und nur das
+     Innere verschlüsseln. Dazu B_in, h2 und die Starrheit, gegen Zufallszuordnungen kalibriert.
+6. **F-05 und F-06** (Fable): Wortfolge-Asymmetrie gegen Vergleichskorpora und Zeilenumbruch ohne
    Wortumbruch-Logik, kalibriert an echten Handschriftzeilen.
-6. **Slot-erhaltendes Kopieren** (Nachfolger von H-050/H-051).
-7. **Mehr Holdout-Kraft:** Der Holdout ist für Teilfragen zu klein (H-002, H-043, Currier-A-Teile von
+7. **Slot-erhaltendes Kopieren** (Nachfolger von H-050/H-051).
+8. **Mehr Holdout-Kraft:** Der Holdout ist für Teilfragen zu klein (H-002, H-043, Currier-A-Teile von
    H-061). Weitere Validierung ist nur mit einer neuen, unabhängigen Transliteration möglich, oder mit
    dem Eingeständnis, dass manche Fragen nicht entscheidbar sind.
 
@@ -155,6 +174,7 @@ die Originalverfahren:
 | Holdout-Design v1 | – | hätte einzigartige Schichten (Rosetten) komplett entzogen; vor jeder Kennzahl korrigiert |
 | H-010 (Reichweite) | „natürliche Sprache ausgeschlossen“ über h2 | gilt nicht für Sprachen mit kleinem Lautinventar (Hawaiianisch h2 2,59, H-082) |
 | Iteration 3/4 | Zeilengebundenheit als Argument gegen Sprache | Verse zeigen sie ebenso (H-081) |
+| H-092 | Silbe = Wort trifft h2, Starrheit, Wortlänge fast (T2-Median 2,1 / 0,18 / 5,3) | eingebaut über den übernommenen Voynich-Wortschatz; der eine unabhängige Prüfwert B_in liegt −15σ daneben |
 
 **Muster:** Jeder große Effekt, der nur gegen ein naives Permutations-Nullmodell stand, ist bei einem
 strengeren Nullmodell oder auf dem Holdout geschrumpft oder verschwunden. Bestanden haben Kennzahlen
@@ -188,8 +208,12 @@ mit großen Abständen (h2, Längenstreuung) und Strukturbefunde mit z > 5 auf d
   der Transliterationsabhängigkeit.
 
 ### 5.5 Vergleichsbasis
-- **Sprachauswahl:** Nur acht Sprachen, alle Prosa. Zwei Texte sind Übersetzungen, drei liegen in
-  normalisierter Editionsschreibung vor, einer ist OCR mit Fehlern.
+- **Sprachauswahl:** acht Prosasprachen sowie Hawaiianisch, lateinische Verse und vier regionale bzw.
+  Mischtexte (Iteration 5).
+  - Zwei Texte sind Übersetzungen, drei liegen in normalisierter Editionsschreibung vor, zwei sind
+    OCR mit Fehlern.
+  - Das Altjiddische stammt überwiegend aus 1697, das lateinisch-deutsche Korpus ist ein Spiel und
+    kein Rezepttext.
 - **h2-Spanne:** Natürliche Sprachen mit sehr kleinem Alphabet oder sehr regelmäßiger Silbenstruktur
   könnten näher an 2,1–2,5 bit liegen. Eine Sprache dieser Art ist nicht getestet.
 - **Seitengrenzen:** Die Pseudo-Seiten der Vergleichstexte haben feste 30 Zeilen. Voynich-Seiten
@@ -207,5 +231,7 @@ mit großen Abständen (h2, Längenstreuung) und Strukturbefunde mit z > 5 auf d
 | Korpusbeschaffung Iteration 4 | Opus 5.5 (Subagent) | 0,25 Mio. | 1–2 US-$ |
 | Iteration 3 (H-070, H-072, H-073) | lokal | – | – |
 | Korpusbeschaffung, Recherche | Opus 5.5 (Subagenten) | 0,5 Mio. | 2–3 US-$ |
+| Korpusbeschaffung Iteration 5 (4 Texte) | Opus 5.5 (Subagent) | nicht genau erfasst, ca. 0,1–0,2 Mio. | ca. 1–2 US-$ |
+| Iteration 5 (H-090…092) | lokal | – | – |
 
 Rechenläufe (Permutationen, Bootstraps) liefen lokal.
