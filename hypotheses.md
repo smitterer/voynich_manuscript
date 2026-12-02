@@ -751,3 +751,22 @@ und Vorgängerformen. H-082 hat gezeigt, dass h2 einen **Sprachtyp** misst.
 - **Berichtet wird zusätzlich:** R für lat_verse in Silbennotation (echte Verszeilen).
 - **Freiheitsgrade:** Silbenregel (1), Gruppen-Inventar (1), Rangkopplung (1) sowie die Wahl des
   Klartexts (≥ 10).
+
+## H-092: „Silbe = Wort“ – jede Klartextsilbe wird ein Voynich-Wort (registriert vor der Berechnung)
+
+- **Anlass:** Die Starrheit verlangt schablonenhafte *Wörter*. H-091 klebt Gruppen zu Wörtern und
+  verliert sie, Naibbe (1–2 Buchstaben je Wort) behält sie. Eine **feste** Zuordnung Silbe → Wort
+  überträgt die starke Silbenabfolge innerhalb von Klartextwörtern auf benachbarte Chiffrewörter.
+  Das könnte die Wortgrenzen-Abhängigkeit (B) erzeugen, die Naibbe und Codebuch fehlt.
+- **Verfahren:** Silbenzerlegung wie H-091. Jede Silbe des Texts ergibt ein Chiffrewort, die
+  Klartext-Wortgrenzen entfallen. Chiffre-Wortschatz: Voynich-Wortformen des Explorationsteils.
+  - **T1:** Die häufigste Silbe wird das häufigste Voynich-Wort usw.
+  - **T2:** zufällige injektive Zuordnung, gewichtet nach Wortformhäufigkeit, 100 Seeds je Klartext.
+  - Länge: die ersten 28.566 Chiffrewörter.
+- **Klartexte, Kennzahlen und σ:** wie H-091.
+- **Vorhersage:** Mindestens eine T1-Instanz liegt auf allen 5 Kennzahlen innerhalb von 3σ.
+- **Falsifikation:** keine T1-Instanz.
+- **Wenn die Vorhersage hält:** Holdout-Prüfung und Vergleich mit T2 wie in H-091.
+- **Freiheitsgrade:** wie H-091, **zusätzlich die Übernahme des Voynich-Wortschatzes** (sehr groß;
+  Starrheit und Wortlängen sind dadurch weitgehend eingebaut). Aussagekräftig ist hier vor allem
+  **B_in** sowie der Vergleich T1 gegen T2.
