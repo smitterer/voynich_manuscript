@@ -1,6 +1,6 @@
 # Voynich-Manuskript (Beinecke MS 408) – Abschlussbericht des Analyse-Frameworks
 
-Stand 2026-12-02, nach Iteration 7. Repository `~/dev/voynich`, nur lokal. Alle Zahlen sind reproduzierbar aus
+Stand 2026-12-02, nach Iteration 8. Repository `~/dev/voynich`, nur lokal. Alle Zahlen sind reproduzierbar aus
 `src/`. Die Hypothesen mit ihren Registrierungs-Commits und Ergebnissen stehen in `hypotheses.md`,
 die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `baseline_report.md`.
 
@@ -50,6 +50,14 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
     klein (h1 3,87, Latein 4,02).
   - Das niedrige h2 kommt aus der **Reihenfolge im Wort**: Das Mischen der Glyphen im Wort hebt h2 um
     1,52 bit, in allen Sprachen nur um 0,42–0,96 (beschreibend).
+- **Iteration 8 (Silbenschrift in Slot-Ordnung, H-120):**
+  - Jede Silbe wird als Anlaut · Kern · Auslaut in Voynichs Slot-Zonen geschrieben. Das ist die erste
+    Konstruktion, die zugleich h2 (2,03–2,22), den Reihenfolge-Gewinn (1,37–1,50 bit) und eine
+    Wortgrenzen-Abhängigkeit bis 0,16 liefert (Italienisch; auch gegen den Holdout).
+  - Das Kriterium besteht sie nicht: Kein Klartext trifft alle fünf Kennzahlen (bestes 12,6σ), die
+    Wortlängen sind zu schmal.
+  - h2, Starrheit und Längen sind über die Voynich-Inventare teilweise eingebaut, und die
+    Rangzuordnung ist nicht besser als Zufall. Der Befund betrifft den Bauplan, keine Lesung.
 - **Nicht ausgeschlossen:**
   - eine **unbekannte Sprache mit kleinem Lautinventar, in Vers- oder Eintragsform**, buchstaben- oder
     lautweise notiert. Kein getesteter Text trifft aber alle Kennzahlen zugleich; die Positionsstarrheit
@@ -92,8 +100,8 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
   - Opus liest blind 19 % Zeichen falsch, gegenüber 1–2 % zwischen menschlichen Transkribenten.
 - **Vergleichskorpora:** acht mittelalterliche Prosatexte, Latein mit Kräuter- und Medizinbezug, dazu
   ein lateinisches Korpus mit echten Handschrift-Abkürzungen. Dazu 15 synthetische Texte.
-- **Hypothesen:** 40 registriert (H-001/002, H-010…017, H-040…044, H-050/051, H-061…067, H-070,
-  H-072, H-073, H-080…083, H-090…092, H-100…102, H-110, R-1, R-2),
+- **Hypothesen:** 41 registriert (H-001/002, H-010…017, H-040…044, H-050/051, H-061…067, H-070,
+  H-072, H-073, H-080…083, H-090…092, H-100…102, H-110, H-120, R-1, R-2),
   jede vor ihrem Test committet. Ausschluss nur, wenn der Voynich-Wert in **allen 6
   Tokenisierungs- und Komma-Varianten** mehr als 3σ außerhalb der Familienhülle liegt, auf Exploration
   **und** Holdout.
@@ -114,6 +122,7 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
 | Silbe = Voynich-Wort (10 Klartexte, H-092) | 5 Kennzahlen zugleich, tragend B_in | bestes 11,6σ | – |
 | Lautgetreue Ränder + Voynich-Inneres (14 Klartexte, H-100) | 5 Kennzahlen zugleich, tragend h2 | bestes 11,7σ | – |
 | Vergröberte Lautschrift + Positionsformen (14 Klartexte × 10 k, H-110) | h2 und Starrheit zugleich | bestes 33,7σ | – |
+| Silbenschrift in Slot-Ordnung, Rangzuordnung (11 Klartexte, H-120 P1) | 5 Kennzahlen zugleich, tragend sd_len | bestes 12,6σ | – |
 
 **Reichweite:**
 - Die Aussage gilt für die acht getesteten Sprachen und für Sprachen mit ähnlicher Buchstabenstatistik.
@@ -136,7 +145,7 @@ die Originalverfahren:
 |---|---|---|
 | Abkürzungssystem | Wortgrenzen-MI in echten Handschriften bis 0,16, also innerhalb | Hinweise dagegen nicht registriert: h2 3,05–3,83 gegenüber 2,1–2,5; keine Zeilengebundenheit (H-073). Eine neue, blinde Prüfung bräuchte einen **zweiten, ungesehenen** Abkürzungskorpus |
 | Kunstsprache | nicht getestet | keine Generatorvorstellung mit wenigen Freiheitsgraden |
-| Syllabische Notation | drei einfache Varianten falsifiziert (H-091/092/100) | erhält die Ränder (H-100), verfehlt h2 und Starrheit; keine Variante mit regelhaftem Wortinneren getestet |
+| Syllabische Notation | vier Varianten als Ganzes falsifiziert (H-091/092/100/120) | Die Slot-Variante H-120 trifft h2, Reihenfolge-Gewinn und teils B_in, verfehlt die Wortlängen. Der Bauplan bleibt offen, eine Zuordnung ist nicht gefunden |
 | Zustandsbehaftete Chiffre | nicht getestet | – |
 | Bedeutungsloser Text anderer Bauart | nicht ausgeschlossen | getestete Generatoren zu einfach |
 | Mischform (Labels anders notiert) | **gestützt** durch H-040 | Mechanismus unbekannt |
@@ -173,6 +182,11 @@ die Originalverfahren:
    verkleinern. Ein Beispiel wäre eine Silbe aus Anlaut, Kern und Auslaut, geschrieben in Slot-Ordnung
    mit Voynichs Slot-Inventaren. Dazu lautgetreue Ränder, gegen dieselben fünf Kennzahlen, mit
    Zufallskalibrierung.
+   *(Iteration 8, H-120)* Das trifft h2, Reihenfolge-Gewinn und teils B_in, verfehlt aber die
+   Wortlängen. **Nächster Schritt:** prüfen, ob der Treffer mehr ist als das eingebaute Inventar.
+   Dazu dieselbe Konstruktion mit einem Slot-Inventar aus dem **Explorationsteil** gegen Kennzahlen,
+   die nicht eingebaut sind: Zeilengebundenheit R mit Versen, Label-Grammatik, Ähnlichkeit zur Zeile
+   darüber. Außerdem Wortlängen über mehrsilbige Wörter (nicht jede Silbe ein Wort).
 6. **F-05 und F-06** (Fable): Wortfolge-Asymmetrie gegen Vergleichskorpora und Zeilenumbruch ohne
    Wortumbruch-Logik, kalibriert an echten Handschriftzeilen.
 7. **Slot-erhaltendes Kopieren** (Nachfolger von H-050/H-051).
@@ -260,5 +274,6 @@ mit großen Abständen (h2, Längenstreuung) und Strukturbefunde mit z > 5 auf d
 | Iteration 5 (H-090…092) | lokal | – | – |
 | Iteration 6 (Sanskrit-Download, H-100…102) | lokal | – | – |
 | Iteration 7 (H-110) | lokal | – | – |
+| Iteration 8 (H-120) | lokal | – | – |
 
 Rechenläufe (Permutationen, Bootstraps) liefen lokal.

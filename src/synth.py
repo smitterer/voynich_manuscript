@@ -615,3 +615,66 @@ def reduced_positional(words, k=None, mode="rank", seed=0):
         out.append([A[cls[w[0]] % len(A)]] + [Mi[cls[ch] % len(Mi)] for ch in w[1:-1]]
                    + [E[cls[w[-1]] % len(E)]])
     return out
+
+
+# ---------------------------------------------------------------- Iteration 8 (H-120, f85a957)
+
+SLOT_ZONES = re.compile(r"^([qsd]?[oy]?[lr]?[kptf]?[SC]?)([KPTF]?[eEB]?[sd]?[oa]?)([iJU]?[dlrmn]?y?)$")
+SLOT_TO_EVA = {"K": "ckh", "F": "cfh", "T": "cth", "P": "cph", "C": "ch", "S": "sh",
+               "B": "eee", "E": "ee", "U": "iii", "J": "ii"}
+SYL_VOWELS_EXT = SYL_VOWELS | set("āīūṛṝḷēō")
+
+
+@lru_cache(None)
+def _voynich_zones():
+    """Zone strings (slot alphabet -> EVA) of Voynich exploration words that fit Zattera's
+    slot model, by frequency; the empty string is removed from zone K."""
+    import voy_text
+    from metrics import to_slot_alphabet
+    t = voy_text.build("eva", comma_is_space=True)
+    cs = [Counter(), Counter(), Counter()]
+    for w in t.words:
+        s = to_slot_alphabet("".join(w))
+        m = SLOT_ZONES.match(s) if s else None
+        if not m:
+            continue
+        for c, g in zip(cs, m.groups()):
+            c["".join(SLOT_TO_EVA.get(ch, ch) for ch in g)] += 1
+    del cs[1][""]
+    out = []
+    for c in cs:
+        items = c.most_common()
+        out.append((tuple(x for x, _ in items), np.array([v for _, v in items], float)))
+    return tuple(out)
+
+
+def _syllable_parts(word: str):
+    """(onset, nucleus, coda) of every orthographic syllable (rule of syllabify, extended vowels)."""
+    w, nuclei, i = word, [], 0
+    while i < len(w):
+        if w[i] in SYL_VOWELS_EXT:
+            j = i
+            while j < len(w) and w[j] in SYL_VOWELS_EXT:
+                j += 1
+            nuclei.append((i, j))
+            i = j
+        else:
+            i += 1
+    if not nuclei:
+        return [(w, "", "")]
+    cuts = [0] + [b1 + max(a2 - b1 - 1, 0) for (_, b1), (a2, _) in zip(nuclei, nuclei[1:])] + [len(w)]
+    return [(w[s:a], w[a:b], w[b:e]) for (a, b), s, e in zip(nuclei, cuts, cuts[1:])]
+
+
+def slot_syllabary(words, mode="rank", seed=0, n_out=None):
+    """H-120: every plaintext syllable -> one word P(onset) + K(nucleus) + S(coda)."""
+    from voytok import units
+    parts = [p for w in words for p in _syllable_parts("".join(w))]
+    r = np.random.default_rng(seed)
+    tabs = []
+    for z, (inv, fr) in enumerate(_voynich_zones()):
+        keys = [x for x, _ in Counter(p[z] for p in parts).most_common()]
+        tabs.append(_table(keys, inv, fr, "rank" if mode == "rank" else "weighted", r))
+    if n_out:
+        parts = parts[:n_out]
+    return [list(units(tabs[0][o] + tabs[1][n] + tabs[2][c], "eva")) for o, n, c in parts]

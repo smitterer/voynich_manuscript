@@ -1136,3 +1136,40 @@ bleiben die Wortränder lautgetreu, weil Anlaut und Auslaut eigene Zeichen trage
     eingebaut. Unabhängig prüfen vor allem **B_in** und der Vergleich von T1 mit T2.
 - **Berichtet wird zusätzlich:** der Reihenfolge-Gewinn (h2 nach Mischen im Wort − h2) der besten
   Instanz je Klartext.
+
+## Ergebnisse Iteration 8 (2026-12-02; `src/test_slot.py`, `results/h120_instances.csv`, `results/h120.json`, `h120_holdout.csv`)
+
+### H-120 P1 – falsifiziert (keine T1-Instanz trifft alle fünf Kennzahlen)
+- T1 max|z|: 12,6 (lat_ger_mac) und 12,9 (gmh) im besten Fall, sonst 17–90.
+- T2: Das beste von 1.100 Zufalls-Seeds liegt bei 3,8σ (lat_verse); keines besteht. T1 ist nur bei
+  lat_ger_mac besser als 95 % von T2. Die Rangzuordnung zählt also nicht.
+- **Was trifft** (T1; Voynich in Klammern):
+  - h2: 2,03–2,22 bei 9 von 11 Klartexten (2,10). Innerhalb von 3σ liegen san_verse (−0,3),
+    pro (−1,1), ces_old (−1,3), lat_verse (−1,8) und bar_early (+2,9).
+  - Reihenfolge-Gewinn: 1,37–1,50 bit (1,52). Bei keiner früheren Familie lag er über 1,0.
+  - Starrheit: gmh 0,185 und lat_ger_mac 0,185 innerhalb von 3σ (0,187); sonst 0,20–0,25, zu hoch.
+- **Was nicht trifft:**
+  - Wortlängen: sd_len 1,19–1,72 (1,79), Ø Länge 4,4–5,0 (5,02). Die Chiffrewörter sind zu
+    einheitlich. Nur gmh liegt bei der Ø Länge richtig.
+  - Hawaiianisch fällt ganz heraus (h2 1,39, B_in 0,000): Ohne Auslaute bleibt Zone S konstant.
+- Diese Kennzahlen sind teilweise **eingebaut**, weil die Zonen-Inventare aus Voynich stammen
+  (wie registriert). Unabhängig ist B_in.
+
+### H-120 P2 – hält, auch gegen den Holdout; aber die Zuordnung zählt nicht
+- ita: B_in 0,163 (z −1,0); mit neuem Umbruch gegen den Holdout 0,161 (z −1,5).
+- Weitere T1-Werte: san_verse 0,123, ita_north 0,122, lat 0,108, lat_verse 0,104; die übrigen
+  0,04–0,06.
+- T2 erreicht dasselbe: Median 0,144 bei ita, 49 % der Zufallstabellen erfüllen P2. Höchstwerte
+  0,24 (ita), 0,20 (san_verse), 0,19 (ita_north).
+- B_in ist damit eine Eigenschaft des **Mechanismus** (Auslaut und nächster Anlaut tragen eigene
+  Zeichen), nicht der Rangzuordnung. Genau das sollte P2 prüfen.
+- Vergleich mit der Kontrolle H-092 (ganze Silbe → beliebiges Wort): dort 0,01–0,04.
+
+### Lesart
+- Die Slot-Silbenschrift ist die erste Konstruktion, die **zugleich** Voynichs h2, den
+  Reihenfolge-Gewinn und – je nach Klartext – eine Wortgrenzen-Abhängigkeit in Voynich-Stärke liefert.
+- Sie besteht das Kriterium trotzdem nicht: Kein Klartext trifft alle fünf, und die Wortlängen sind
+  durchweg zu schmal.
+- **Vorbehalt:** Drei der fünf Kennzahlen sind über die Voynich-Inventare eingebaut. Der Befund sagt
+  „dieser Bauplan ist mit den Daten verträglicher als alle bisherigen“, nicht „so wurde geschrieben“.
+  Eine Zuordnung Laut → Zeichen ist damit nicht gefunden; T1 ist nicht besser als Zufall.
