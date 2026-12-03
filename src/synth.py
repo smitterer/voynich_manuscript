@@ -666,13 +666,41 @@ def _syllable_parts(word: str):
     return [(w[s:a], w[a:b], w[b:e]) for (a, b), s, e in zip(nuclei, cuts, cuts[1:])]
 
 
-def slot_syllabary(words, mode="rank", seed=0, n_out=None):
-    """H-120: every plaintext syllable -> one word P(onset) + K(nucleus) + S(coda)."""
+SLOTS12 = re.compile(r"^([qsd]?)([oy]?)([lr]?)([kptf]?)([SC]?)([KPTF]?)([eEB]?)([sd]?)([oa]?)([iJU]?)([dlrmn]?)(y?)$")
+
+
+@lru_cache(None)
+def _voynich_zones_cut(cut):
+    """As _voynich_zones, but zones = slots [1..a], [a+1..b], [b+1..12] for cut = (a, b) (H-162)."""
+    import voy_text
+    from metrics import to_slot_alphabet
+    a, b = cut
+    t = voy_text.build("eva", comma_is_space=True)
+    cs = [Counter(), Counter(), Counter()]
+    for w in t.words:
+        s = to_slot_alphabet("".join(w))
+        m = SLOTS12.match(s) if s else None
+        if not m:
+            continue
+        g = m.groups()
+        for c, z in zip(cs, (g[:a], g[a:b], g[b:])):
+            c["".join(SLOT_TO_EVA.get(ch, ch) for ch in "".join(z))] += 1
+    del cs[1][""]
+    out = []
+    for c in cs:
+        items = c.most_common()
+        out.append((tuple(x for x, _ in items), np.array([v for _, v in items], float)))
+    return tuple(out)
+
+
+def slot_syllabary(words, mode="rank", seed=0, n_out=None, cut=None):
+    """H-120: every plaintext syllable -> one word P(onset) + K(nucleus) + S(coda).
+    cut=(a, b) uses the zone split of H-162 instead of the H-120 zones."""
     from voytok import units
     parts = [p for w in words for p in _syllable_parts("".join(w))]
     r = np.random.default_rng(seed)
     tabs = []
-    for z, (inv, fr) in enumerate(_voynich_zones()):
+    for z, (inv, fr) in enumerate(_voynich_zones_cut(cut) if cut else _voynich_zones()):
         keys = [x for x, _ in Counter(p[z] for p in parts).most_common()]
         tabs.append(_table(keys, inv, fr, "rank" if mode == "rank" else "weighted", r))
     if n_out:

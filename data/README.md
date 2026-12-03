@@ -78,6 +78,7 @@ Prüfsummen, Bereinigungsschritte, Vorbehalte) enthält `corpora/SOURCES.json`. 
 | san_verse | *Mahābhārata*, Bhīṣmaparvan (mit Bhagavadgītā), Pune-Edition, GRETIL IAST, Halbvers je Zeile | 3. Jh. v.–4. Jh. n. Chr. | 62.876 | E-Text © BORI 1999, nur Forschung |
 | lat_form | *Psalterium majus B. M. V.* (la.wikisource), ein Vers je Zeile | 13. Jh. | 9.405 | Text gemeinfrei; Transkription CC BY-SA |
 | ger_form | Liederbuch der Clara Hätzlerin, Auswahl (Haltaus 1840, Bibl. Augustana), ein Vers je Zeile | Augsburg 1471 | 15.503 | Text gemeinfrei; Transkription nur nicht-kommerziell |
+| ita_verse | Florentiner Cantari, Ottaverime (Levi, *Fiore di leggende*, 1914; it.wikisource), ein Vers je Zeile | 14. Jh. | 36.549 | Text gemeinfrei; Transkription CC BY-SA |
 
 **Vorbehalte:**
 - Italienisch und Okzitanisch sind Übersetzungen aus dem Französischen.

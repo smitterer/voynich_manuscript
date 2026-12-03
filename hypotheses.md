@@ -1455,3 +1455,42 @@ API-Äquivalent). Registrierung, Holdout-Regel und Commits gelten unverändert.
   mindestens eine der beiden Teilungen kleiner als bei H-120 (dort 29,3).
 - **Falsifikation:** je Vorhersage getrennt.
 - **Wenn P1 oder P2 hält:** Holdout-Prüfung wie in H-120.
+
+## Ergebnis H-162 (2026-12-03; `src/test_slot.py --cut=4,7` / `--cut=4,8`, `results/h162_*`)
+- **P1 falsifiziert:** keine T1-Instanz trifft alle fünf (bestes 19,5σ bei 4|7, 23,0σ bei 4|8).
+- **P2 hält**, auch gegen den Holdout: san_verse B_in 0,178 (4|7; Holdout 0,176, z −0,8) und 0,154
+  (4|8); ita 0,153 (4|8; Holdout 0,146, z −2,1). Wie bei H-120 erreichen Zufallstabellen dasselbe
+  (30–52 % bei ita, ita_north, san_verse).
+- **P3 falsifiziert:** Der Median von max|z| ist 32,6 (4|7) und 33,1 (4|8), schlechter als bei H-120
+  (29,3).
+- **Woran es liegt:** Mit den verträglichen Zonen wird h2 zu niedrig (1,55–1,96 gegen 2,10) und der
+  Reihenfolge-Gewinn zu groß (1,58–1,81 gegen 1,52). Die Wörter werden zu lang (Ø 5,1–6,2).
+- **Lesart:** Die Zonen, die sich in Voynich wie Silbenteile verhalten, ergeben als Schreibregel für
+  die getesteten Sprachen **keinen** besseren Voynich-Nachbau. Verträglichkeit des Profils (H-161)
+  und Nachbaubarkeit (H-162) fallen auseinander. Die Rangzuordnung nach Häufigkeit ist offenbar zu
+  grob: Sie legt häufige Silbenteile auf häufige Zeichenfolgen, ohne deren Kombinationsregeln zu
+  treffen.
+
+## Ergebnisse Iteration 11, H-150 (2026-12-03; `src/test_form.py ita_verse`, `results/h150.json`)
+
+**Korpus `ita_verse`:** neun Florentiner Cantari in Ottaverime, 14. Jh. (Levi, *Fiore di leggende*,
+1914; it.wikisource), 36.549 Wörter, 5.768 Verse, 14 Abschnitte. Abweichungen: normalisierte
+Editionsschreibung; erzählende Cantari statt Lauden; Abschnitte sehr lang (320–568 Zeilen).
+
+| Fassung | B_in | R | Zeile darüber: Effekt | z | identische Wörter zur Zeile darüber |
+|---|---:|---:|---:|---:|---:|
+| Klartext | 0,080 | 0,02 | −0,012 | −7,1 | 5,1 % |
+| Slot-Silbenschrift T1 | 0,138 | 0,00 | −0,007 | −7,9 | 11,6 % |
+| Voynich | 0,173 | 0,063 | −0,022 (Holdout) | −4,8 | 6,6 % |
+
+- **H-150 ist knapp falsifiziert:** R und Zeile-darüber-Effekt erfüllen die Bedingungen, B_in liegt mit
+  0,138 unter der Schwelle 0,144.
+- Das ist der zweite Grenzfall nach H-130 (0,142). Zusammen zeigen sie: Verse in vokalreichen Sprachen
+  kommen in der Silbenschrift auf B_in 0,14, also etwa 80 % des Voynich-Werts, und alle anderen
+  nicht eingebauten Befunde stimmen qualitativ.
+- **Vorbehalte:**
+  - Der Zeile-darüber-Effekt ist ein Drittel bis halb so groß wie bei Voynich.
+  - Das Nullmodell mischt Zeilen innerhalb ganzer Cantari (320+ Zeilen). Erzählerische Nähe (Namen,
+    Schauplätze) erzeugt dabei von selbst Ähnlichkeit benachbarter Zeilen. Bei Voynich sind die
+    Absätze kurz, das Nullmodell dort also strenger.
+  - Fünf Kennzahlen auf Pseudo-Zeilen: max|z| 36,4 (sd_len), wie bei H-120.

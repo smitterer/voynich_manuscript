@@ -21,6 +21,8 @@ import test_syllabic as TS  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 KEYS = TS.KEYS
+CUT = next((tuple(int(x) for x in a.split("=")[1].split(",")) for a in sys.argv if a.startswith("--cut=")), None)
+STEM = f"h162_{CUT[0]}_{CUT[1]}" if CUT else "h120"
 CODES = ["lat", "ita", "pro", "gmh", "ces_old", "lat_verse", "haw", "lat_ger_mac", "ita_north",
          "bar_early", "san_verse"]
 
@@ -28,7 +30,7 @@ CODES = ["lat", "ita", "pro", "gmh", "ces_old", "lat_verse", "haw", "lat_ger_mac
 def run(args):
     code, mode, seed, reflow_seed = args
     ws = [list(w) for w in synth.load_words(code)]
-    out = synth.slot_syllabary(ws, mode=mode, seed=seed, n_out=TE.n_voy())
+    out = synth.slot_syllabary(ws, mode=mode, seed=seed, n_out=TE.n_voy(), cut=CUT)
     res = dict(plaintext=code, table=mode, seed=seed, reflow_seed=reflow_seed, words=len(out),
                **TE.five(out, code, reflow_seed))
     if mode == "rank":
@@ -51,7 +53,7 @@ def main():
     jobs = [(c, "rank", 0, 0) for c in CODES] + [(c, "random", s, 0) for c in CODES for s in range(1, 101)]
     with ProcessPoolExecutor() as ex:
         df = zs(pd.DataFrame(list(ex.map(run, jobs, chunksize=4))), point, sigma)
-    df.to_csv(ROOT / "results/h120_instances.csv", index=False)
+    df.to_csv(ROOT / f"results/{STEM}_instances.csv", index=False)
     t1all = df[df.table == "rank"]
     summ = dict(P1_any=bool(t1all.P1.any()), P2_any=bool(t1all.P2.any()), per_plaintext={})
     for c, g in df.groupby("plaintext"):
@@ -69,10 +71,10 @@ def main():
         hp, hs = TR.voy_holdout_reference()
         with ProcessPoolExecutor() as ex:
             val = zs(pd.DataFrame(list(ex.map(run, [(r.plaintext, "rank", 0, 1) for r in cand.itertuples()]))), hp, hs)
-        val.to_csv(ROOT / "results/h120_holdout.csv", index=False)
+        val.to_csv(ROOT / f"results/{STEM}_holdout.csv", index=False)
         summ["holdout_reference"] = dict(point=hp, sigma=hs)
         summ["holdout"] = val[["plaintext", "B_in", "z_B_in", "max_abs_z", "P1", "P2"]].to_dict("records")
-    (ROOT / "results/h120.json").write_text(json.dumps(summ, indent=1))
+    (ROOT / f"results/{STEM}.json").write_text(json.dumps(summ, indent=1))
     print(json.dumps(summ, indent=1))
 
 

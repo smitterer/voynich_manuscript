@@ -1,0 +1,71 @@
+{
+ "texts": {
+  "ita_verse": {
+   "R": {
+    "plain": {
+     "plaintext": "ita_verse",
+     "table": "plain",
+     "seed": 0,
+     "B_in": 0.08031255004835255,
+     "B_lb": 0.001572271323891464,
+     "R": 0.019576907008243053,
+     "transitions": 5754
+    },
+    "rank": {
+     "plaintext": "ita_verse",
+     "table": "rank",
+     "seed": 0,
+     "B_in": 0.1378380915893583,
+     "B_lb": 0.0,
+     "R": 0.0,
+     "transitions": 5754
+    }
+   },
+   "line_above": {
+    "plain": {
+     "plaintext": "ita_verse",
+     "kind": "plain",
+     "lines": 3000,
+     "obs": 0.7050379203526735,
+     "null": 0.716607873895366,
+     "effect": -0.011569953542692413,
+     "z": -7.102049652343182,
+     "chapters": 8
+    },
+    "cipher": {
+     "plaintext": "ita_verse",
+     "kind": "cipher",
+     "lines": 3000,
+     "obs": 0.3938502617439088,
+     "null": 0.40071642579023226,
+     "effect": -0.006866164046323453,
+     "z": -7.871204088644206,
+     "chapters": 8
+    }
+   },
+   "five": {
+    "plaintext": "ita_verse",
+    "words": 28566,
+    "h2": 1.9583389339361381,
+    "rigidity": 0.2271656430499597,
+    "sd_len": 1.296494587712051,
+    "mean_len": 4.4569418189456,
+    "B_in": 0.13813196210083703,
+    "z": {
+     "h2": -9.838464432224502,
+     "rigidity": 24.429381182448093,
+     "sd_len": -36.40094132126436,
+     "mean_len": -20.709625273850605,
+     "B_in": -3.658324189931172
+    }
+   },
+   "identical_above": {
+    "plain": 0.05069086522645027,
+    "cipher": 0.11618226417899354
+   },
+   "holds": true
+  }
+ },
+ "voynich_identical_above": 0.06628529248938919,
+ "H140_holds": true
+}

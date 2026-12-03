@@ -21,7 +21,9 @@ import test_syllabic as TS  # noqa: E402
 import voy_text  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
-CODES = [c for c in ("lat_form", "ger_form") if (ROOT / f"data/corpora/{c}_pages.tsv").exists()]
+ARGS = [a for a in sys.argv[1:] if not a.startswith("--")]
+STEM = "h150" if ARGS else "h140"
+CODES = [c for c in (ARGS or ("lat_form", "ger_form")) if (ROOT / f"data/corpora/{c}_pages.tsv").exists()]
 for c in CODES:
     SL.H131_LINES[c] = 3000
 
@@ -66,7 +68,7 @@ def main():
         vp.setdefault(m["page"], []).append(tuple("".join(w) for w in ln))
     out["voynich_identical_above"] = identical_above(list(vp.values()))
     out["H140_holds"] = any(v["holds"] for v in out["texts"].values())
-    (ROOT / "results/h140.json").write_text(json.dumps(out, indent=1))
+    (ROOT / f"results/{STEM}.json").write_text(json.dumps(out, indent=1))
     print(json.dumps(out, indent=1))
 
 
