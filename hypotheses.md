@@ -1417,3 +1417,41 @@ API-Äquivalent). Registrierung, Holdout-Regel und Commits gelten unverändert.
 - **Wenn die Vorhersage hält:** jede verträgliche Kombination auf dem Holdout wiederholen; gewertet
   wird nur, was dort ebenfalls verträglich ist. Bei 330 Versuchen ist ein Zufallstreffer auf der
   Exploration möglich.
+
+## Ergebnis H-161 (2026-12-03; `src/test_zones_all.py`, `results/h161.json`) – Vorhersage hält
+- 4 der 55 Dreiteilungen sind auf der Exploration verträglich, 51 nicht.
+
+  | Schnitte nach Slot | Zuordnung (P, K, S) | Exploration | Holdout |
+  |---|---|---|---|
+  | 4 und 7 | Anlaut, Kern, Auslaut | verträglich | verträglich, gleiche Zuordnung |
+  | 4 und 8 | Anlaut, Kern, Auslaut | verträglich | verträglich, gleiche Zuordnung |
+  | 3 und 7 | Kern, Anlaut, Auslaut | verträglich | verträglich nur unter anderer Zuordnung |
+  | 3 und 8 | Kern, Anlaut, Auslaut | verträglich | verträglich nur unter anderer Zuordnung |
+
+- **Gewertet** werden nach der Regel nur 4|7 und 4|8 (gleiche Zuordnung auf dem Holdout). Für 3|7 und
+  3|8 hat das Skript auf dem Holdout nur die beste Zuordnung festgehalten; ob die ursprüngliche dort
+  besteht, ist nicht belegt.
+- **Die verträgliche Einteilung in der natürlichen Lesart:**
+  - Anlaut = Slots 1–4: `[qsd][oy][lr][kptf]` (z. B. `qok`, `ot`, `d`, `ol`)
+  - Kern = Slots 5–7 bzw. 5–8: `[ch/sh][ckh…][e/ee/eee]` (z. B. `che`, `ee`, `ckh`)
+  - Auslaut = Slots 8–12 bzw. 9–12: `[sd][oa][i/ii/iii][dlrmn]y` (z. B. `dy`, `aiin`, `ol`, `y`)
+- Profil bei 4|7: H(P) 4,07, H(K) 2,82, H(S) 4,02, I(P;K) 0,51, I(K;S) 0,62, I(P;S) 0,42,
+  I(S; nächstes P) 0,22 – alle in der Sprachen-Hülle.
+- **Einordnung:**
+  - Der Ausschluss aus H-160 hing an der Zonenwahl von H-120 und gilt nicht allgemein. „Ein Wort =
+    eine Silbe in Slot-Reihenfolge“ ist **nicht** ausgeschlossen.
+  - Das ist Verträglichkeit, kein Beleg: Die Hülle über 11 Sprachen ist weit (sie reicht durch
+    Hawaiianisch bis 0), und 330 Kombinationen wurden probiert. Für die Verträglichkeit spricht, dass
+    die zwei gewerteten Teilungen benachbart sind und auf dem Holdout halten.
+  - Ungewöhnlich für einen „Auslaut“: Zone S hat H = 4,0 bit und enthält die Vokalzeichen `o`, `a`,
+    `i`. Unter den Sprachen erreichen das nur die deutschen Texte (gmh 4,32, bar_early 4,08).
+
+## H-162: Slot-Silbenschrift mit den verträglichen Zonen (4|7 und 4|8) – registriert vor der Berechnung
+- **Verfahren:** `synth.slot_syllabary` wie H-120, aber mit den Zonen der Teilungen 4|7 und 4|8.
+  Sonst unverändert (T1, 100 T2 je Klartext, 11 Klartexte, fünf Kennzahlen, σ wie H-091).
+- **Vorhersage P1:** Mindestens eine T1-Instanz liegt auf allen 5 Kennzahlen innerhalb von 3σ.
+- **Vorhersage P2:** Mindestens eine T1-Instanz hat B_in ≥ 0,144.
+- **Vorhersage P3 (Vergleich mit H-120):** Der Median von max|z| über die 11 T1-Instanzen ist für
+  mindestens eine der beiden Teilungen kleiner als bei H-120 (dort 29,3).
+- **Falsifikation:** je Vorhersage getrennt.
+- **Wenn P1 oder P2 hält:** Holdout-Prüfung wie in H-120.
