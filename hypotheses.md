@@ -1584,3 +1584,42 @@ Editionsschreibung; erzählende Cantari statt Lauden; Abschnitte sehr lang (320�
 - **Wenn P1 hält:** Wiederholung gegen den Voynich-Holdout wie in H-090.
 - **Berichtet wird zusätzlich:** sd_len, Ø Länge, B_in; für `vie_verse` R und Zeile-darüber-Effekt auf
   den echten Verszeilen; die fünf Kennzahlen gegen den Voynich-Punkt.
+
+## Ergebnisse Iteration 13, H-180 (2026-12-03; `src/test_mono.py`, `results/h180.json`)
+
+**Korpora:** `vie_verse` (Truyện Kiều, 22.778 Silbenwörter, 3.254 Verse; Blöcke zu 30 Zeilen als
+Seiten) und `cmn_pinyin` (Sanguo yanyi Kap. 1–6 in Pinyin mit Tonziffer, 23.725 Silbenwörter;
+moderne Mandarin-Lesungen). Beide nur als Vergleich des Mechanismus.
+
+| Text / Einheiten | h1 | h2 | Reihenfolge-Gewinn | Starrheit | sd_len | Ø Länge | B_in |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Vietnamesisch, Buchstaben (NFC) | 4,75 | 3,03 | 1,24 | 0,13 | 0,93 | 3,41 | 0,013 |
+| Vietnamesisch, zerlegt (NFD) | 4,37 | 2,70 | 1,42 | 0,14 | 1,33 | 4,64 | 0,006 |
+| Mandarin, Pinyin + Tonziffer | 4,22 | **2,17** | **1,72** | **0,31** | 0,90 | 4,09 | 0,003 |
+| Voynich (EVA) | 3,87 | 2,10 | 1,52 | 0,19 | 1,79 | 5,02 | 0,173 |
+
+- **P1 hält, auch gegen den Holdout:** Pinyin ist nach der h2-Regel **nicht** ausgeschlossen. Sein h2
+  liegt sogar unter einigen Voynich-Varianten (Exploration −19,6σ, Holdout −11,2σ im Sinn der Regel;
+  negativ heißt: Voynich liegt nicht darunter). Vietnamesisch ist ausgeschlossen (8,0σ zerlegt,
+  22,3σ in Buchstaben).
+- **P2 hält:** Pinyin hat Starrheit 0,31, mehr als Voynich. Vietnamesisch bleibt mit 0,13–0,14 knapp
+  unter der Schwelle.
+- **P3 hält:** Reihenfolge-Gewinn 1,72 (Pinyin), 1,42 (Vietnamesisch zerlegt), 1,24 (Buchstaben).
+  Alle drei liegen über jedem bisherigen natürlichen Text (höchstens 0,96).
+- **Damit ist Weg 1 belegt:** Eine einsilbige Sprache in Lautschrift erreicht Voynichs h2 und seinen
+  Reihenfolge-Gewinn **ohne Chiffre**. Die Aussage „keine natürliche Sprache in Buchstabenschrift hat
+  h2 ≈ 2,1“ (H-010) gilt für diesen Sprachtyp nicht.
+- **Was fehlt, und zwar vollständig:**
+  - **Wortgrenzen-Abhängigkeit:** B_in 0,003–0,013 gegen 0,17 (−17σ). Zwischen aufeinanderfolgenden
+    Silbenwörtern einer einsilbigen Sprache gibt es keine Lautabhängigkeit, die die Schrift zeigt.
+  - **Wortlängen:** sd_len 0,90–1,33 gegen 1,79; die Silbenwörter sind viel zu einheitlich.
+  - **Verszeilen (Vietnamesisch):** kein Zeile-darüber-Effekt (z −1,1 / −1,6); R nicht bestimmbar,
+    weil B_in ≤ 0.
+- **Lesart (nicht registriert):** Die beiden Bausteine von Voynich kommen in natürlichen Texten
+  getrennt vor.
+  - Strenge Reihenfolge im Wort und niedriges h2: einsilbige Sprache in Lautschrift.
+  - Abhängigkeit zwischen Wortende und nächstem Wortanfang: mehrsilbige Sprache mit vokalischen
+    Auslauten oder Sandhi.
+  - Beides zugleich hat bisher nur die Konstruktion aus H-120/H-162 (Silben einer **mehrsilbigen**
+    Sprache als getrennte Wörter): Dort stammen die Wortgrenzen-Abhängigkeiten aus dem Wortinneren
+    des Klartexts. Das Kriterium auf allen fünf Kennzahlen besteht aber auch sie nicht.

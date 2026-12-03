@@ -79,6 +79,8 @@ Prüfsummen, Bereinigungsschritte, Vorbehalte) enthält `corpora/SOURCES.json`. 
 | lat_form | *Psalterium majus B. M. V.* (la.wikisource), ein Vers je Zeile | 13. Jh. | 9.405 | Text gemeinfrei; Transkription CC BY-SA |
 | ger_form | Liederbuch der Clara Hätzlerin, Auswahl (Haltaus 1840, Bibl. Augustana), ein Vers je Zeile | Augsburg 1471 | 15.503 | Text gemeinfrei; Transkription nur nicht-kommerziell |
 | ita_verse | Florentiner Cantari, Ottaverime (Levi, *Fiore di leggende*, 1914; it.wikisource), ein Vers je Zeile | 14. Jh. | 36.549 | Text gemeinfrei; Transkription CC BY-SA |
+| vie_verse | Nguyễn Du, *Truyện Kiều* (vi.wikisource), ein Vers je Zeile | um 1805–20 | 22.778 | Text gemeinfrei; Transkription CC BY-SA |
+| cmn_pinyin | *Sanguo yanyi* Kap. 1–6 (zh.wikisource), in Pinyin mit Tonziffer (pypinyin) | 14./17. Jh. | 23.725 | Text gemeinfrei; Transkription CC BY-SA |
 
 **Vorbehalte:**
 - Italienisch und Okzitanisch sind Übersetzungen aus dem Französischen.

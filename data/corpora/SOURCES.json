@@ -239,6 +239,47 @@
       "char_count": 479803
     },
     {
+      "language": "Mandarin Chinese (early vernacular/classical mix), pinyin with tone digit",
+      "title": "Sanguo yanyi (Romance of the Three Kingdoms), chapters 1-6",
+      "author": "Luo Guanzhong (attributed), 14th c.; Mao Zonggang recension, 17th c.",
+      "date_composed": "14th c. (text as transmitted in the 17th-c. recension)",
+      "edition": "Chinese Wikisource, pages 三國演義/第001回..第006回, revisions {\"三國演義/第001回\": 2583915, \"三國演義/第002回\": 8185068, \"三國演義/第003回\": 2567965, \"三國演義/第004回\": 2567966, \"三國演義/第005回\": 7910939, \"三國演義/第006回\": 2567969}",
+      "source_urls": [
+        "https://zh.wikisource.org/w/api.php?action=query&titles=%E4%B8%89%E5%9C%8B%E6%BC%94%E7%BE%A9/%E7%AC%AC001%E5%9B%9E&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&format=json&formatversion=2",
+        "https://zh.wikisource.org/w/api.php?action=query&titles=%E4%B8%89%E5%9C%8B%E6%BC%94%E7%BE%A9/%E7%AC%AC002%E5%9B%9E&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&format=json&formatversion=2",
+        "https://zh.wikisource.org/w/api.php?action=query&titles=%E4%B8%89%E5%9C%8B%E6%BC%94%E7%BE%A9/%E7%AC%AC003%E5%9B%9E&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&format=json&formatversion=2",
+        "https://zh.wikisource.org/w/api.php?action=query&titles=%E4%B8%89%E5%9C%8B%E6%BC%94%E7%BE%A9/%E7%AC%AC004%E5%9B%9E&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&format=json&formatversion=2",
+        "https://zh.wikisource.org/w/api.php?action=query&titles=%E4%B8%89%E5%9C%8B%E6%BC%94%E7%BE%A9/%E7%AC%AC005%E5%9B%9E&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&format=json&formatversion=2",
+        "https://zh.wikisource.org/w/api.php?action=query&titles=%E4%B8%89%E5%9C%8B%E6%BC%94%E7%BE%A9/%E7%AC%AC006%E5%9B%9E&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&format=json&formatversion=2"
+      ],
+      "licence": "Text public domain; Wikisource transcription CC BY-SA 4.0",
+      "prose_or_verse": "prose (with a few inserted poems)",
+      "cleaning_steps": [
+        "wikitext via API; header template and link lines dropped",
+        "only Han characters kept (punctuation, templates markup, Latin removed)",
+        "every character -> pinyin syllable with tone digit (pypinyin lazy_pinyin, TONE3, neutral tone 5); one syllable = one word; one source paragraph per line"
+      ],
+      "caveats": [
+        "modern Mandarin readings for a 14th/17th-c. text; polyphonic characters resolved by pypinyin's dictionary, errors possible",
+        "mechanism comparison only (monosyllabic language in phonetic script)",
+        "prose: no natural line unit, analysed on pseudo-lines only"
+      ],
+      "code": "cmn_pinyin",
+      "file": "data/corpora/cmn_pinyin.txt",
+      "retrieved": "2026-12-02",
+      "raw_files": {
+        "data/raw/corpora/cmn_pinyin/raw/sanguo_001.json": "e44c0cd3d8c0bf0ebd6d84be5bd8b8b61fc2267fcba420418017d6ce947c4f55",
+        "data/raw/corpora/cmn_pinyin/raw/sanguo_002.json": "a3a6c342d6e1b19805638af72ba811483d3f33fe6666b206be967a33201e526f",
+        "data/raw/corpora/cmn_pinyin/raw/sanguo_003.json": "be56b9c504b7b73821af63cf68385f0511169a065d41b804d66d2c8b4912df7b",
+        "data/raw/corpora/cmn_pinyin/raw/sanguo_004.json": "d8f27cc631ee2a2c4a483863ab26903ae5d52eeea84ea450fd9ebc44ccb8f363",
+        "data/raw/corpora/cmn_pinyin/raw/sanguo_005.json": "04a34a903e6dd71076b85d9df06855f296434927aedf0ac05c53307d7335c60d",
+        "data/raw/corpora/cmn_pinyin/raw/sanguo_006.json": "330178c5dc3bc0c3a6d99f6920021f585e9dcc1ddf20d6297a48d049cbefd635"
+      },
+      "clean_sha256": "a7f9e1a36feb7ec28b7ff9c574c9a233a4db890c2471c0a06d67d3902e76a61b",
+      "word_count": 23725,
+      "char_count": 120742
+    },
+    {
       "language": "Old French (13th c., Picard-tinged scripta), graphematic transcription with scribal abbreviations",
       "title": "Li Seint Confessor (prose saints' lives) - CREMMA Medieval, BnF fr. 412",
       "author": "Wauchier de Denain",
@@ -2042,6 +2083,42 @@
       "clean_sha256": "1df11c78bd7bcb8ca23fd636f2b94ddfa50fc8e6ad5ee20031959bbb55668d3a",
       "word_count": 62876,
       "char_count": 520000
+    },
+    {
+      "language": "Vietnamese (quoc ngu Latin script), monosyllabic words with tone marks",
+      "title": "Truyen Kieu (Doan truong tan thanh), complete",
+      "author": "Nguyen Du (1766-1820)",
+      "date_composed": "c. 1805-1820 (original in chu Nom; quoc ngu transcription modern)",
+      "edition": "Vietnamese Wikisource page 'Truyện Kiều', revision 206607 (quality 75%)",
+      "source_urls": [
+        "https://vi.wikisource.org/w/index.php?title=Truy%E1%BB%87n_Ki%E1%BB%81u&oldid=206607&action=raw"
+      ],
+      "licence": "Text public domain; Wikisource transcription CC BY-SA 4.0",
+      "prose_or_verse": "verse (luc bat: alternating 6- and 8-syllable lines)",
+      "line_unit": "one verse per output line",
+      "pages_file": "data/corpora/vie_verse_pages.tsv",
+      "page_id_meaning": "no sections in the source: consecutive blocks of 30 verses",
+      "page_count": 109,
+      "line_count": 3254,
+      "cleaning_steps": [
+        "raw wikitext of a pinned revision; text between <poem> and </poem>",
+        "verse-number templates {{số|n}} and any other templates/tags removed",
+        "NFC, whitespace collapsed; punctuation kept (dropped by synth.normalise_word)"
+      ],
+      "caveats": [
+        "early 19th-c. text in a modern romanisation; mechanism comparison only (monosyllabic language in phonetic script), no claim about the origin of MS 408",
+        "every written word is one syllable; tone and vowel quality are diacritics (analysed both precomposed and decomposed)",
+        "even metre (6/8 syllables per line)"
+      ],
+      "code": "vie_verse",
+      "file": "data/corpora/vie_verse.txt",
+      "retrieved": "2026-12-02",
+      "raw_files": {
+        "data/raw/corpora/vie_verse/raw/Truyen_Kieu.oldid206607.wikitext": "67e5564a96c5d8e63a8d616903bf28f2d4e8a65c6dd0b23cd43eec2b8c42bdfd"
+      },
+      "clean_sha256": "75cceb4768cc0a01ab6a3226a9c202101452ecbe640864208d5eee88e0efbc64",
+      "word_count": 22778,
+      "char_count": 104204
     },
     {
       "language": "Old/early Western Yiddish (Judeo-German) in Hebrew script, unvocalised",
