@@ -1531,3 +1531,56 @@ Editionsschreibung; erzählende Cantari statt Lauden; Abschnitte sehr lang (320�
     zusätzlich **innerhalb** des größten einheitlichen Abschnitts gerechnet (10 Blöcke, Vergleichstexte
     auf dieselbe Länge gekürzt); dieser Teil ist nur berichtet.
   - Die Seitenreihenfolge ist durch Fehlbindung gestört (H-001). Das senkt ΔI eher, als es zu heben.
+
+## Ergebnis H-170 (2026-12-03; `src/test_burst.py`, `results/h170.json`) – nicht entscheidbar
+| Blöcke | Voynich ΔI | Wort-Hülle | Silben-Hülle | in Silben-Hülle (± 3σ) | in Wort-Hülle |
+|---:|---:|---:|---:|---|---|
+| 30 | 0,419 | 0,181–0,456 | 0,044–0,334 | nein (knapp: Grenze 0,416) | ja |
+| 15 | 0,375 | 0,140–0,442 | 0,033–0,297 | ja | ja |
+| 60 | 0,419 | 0,201–0,458 | 0,048–0,352 | ja | ja |
+
+(σ aus dem Jackknife: 0,027.)
+
+- Nach der registrierten Regel zählt nur, was bei allen drei Blockzahlen gleich ausfällt. Das ist hier
+  **weder** für das Bestehen **noch** für die Falsifikation der Fall. H-170 bleibt unentschieden.
+- Beschreibend: Voynichs Ballung liegt über **jedem** Silbenwert und im oberen Bereich der Wortwerte.
+  Die Hüllen überlappen aber stark (deutsche Silben 0,32–0,33, weil dort Silbe und Wort oft
+  zusammenfallen), und die Toleranz von 3σ schließt die Lücke.
+- Innerhalb des Abschnitts Rezepte/Currier B (9.416 Wörter, 10 Blöcke): Voynich 0,224, Wörter
+  0,06–0,32, Silben 0,02–0,30. Kein Unterschied.
+- **Folge:** Diese Kennzahl trennt Silben- und Wortlesart mit den vorhandenen Texten nicht. Der
+  Anteil des Sammelcharakters der Handschrift an ΔI ist nicht abtrennbar.
+
+---
+
+# Iteration 13 (registriert 2026-12-03, vor Beschaffung der Korpora und vor jeder Berechnung)
+
+## H-180: Eine einsilbige Tonsprache in Lautschrift ist nicht über h2 ausgeschlossen und zeigt hohe Starrheit und hohen Reihenfolge-Gewinn
+- **Anlass:** Die Voraussetzung von Iteration 7 nennt als Weg 1 einen Klartext, der schon in seinen
+  eigenen Einheiten ein niedriges h2 hat. In einsilbigen Sprachen mit Lautschrift ist **jedes
+  geschriebene Wort eine Silbe** mit fester innerer Ordnung (Anlaut · Kern · Auslaut · Ton). Das ist
+  die Silbenlesart ohne jede Chiffre (bekannt als Vorschlag von J. Stolfi). h2, Starrheit und
+  Reihenfolge-Gewinn sind unter Umbenennung invariant und lassen sich deshalb direkt am Klartext
+  messen. Wie Hawaiianisch und Sanskrit ist das ein Vergleich des Mechanismus, keine
+  Herkunftsbehauptung.
+- **Korpora:**
+  - `vie_verse`: Nguyễn Du, *Truyện Kiều* (Vietnamesisch in Lateinschrift, ein Vers je Zeile), von
+    vi.wikisource;
+  - `cmn_pinyin`: ein klassischer chinesischer Prosatext (zh.wikisource), mit `pypinyin` in Pinyin mit
+    Tonziffer umgeschrieben, ein Wort je Schriftzeichen. Mindestens 10.000 Silben je Text.
+- **Einheiten (zwei Varianten je Text, beide werden gewertet):**
+  - (a) Buchstaben, wie sie stehen (Vietnamesisch: vorgefertigte Zeichen, NFC; Pinyin: Buchstaben
+    plus Tonziffer);
+  - (b) zerlegt: Grundbuchstabe, Vokalzeichen und Tonzeichen als eigene Einheiten in dieser
+    Reihenfolge (Vietnamesisch: NFD; Pinyin: wie (a), dort fällt (b) mit (a) zusammen).
+- **Vorhersage P1 (h2):** Mindestens eine Text-Variante ist nach der Regel von H-010 **nicht**
+  ausgeschlossen, d. h. Voynich liegt nicht in allen 6 Varianten mehr als 3σ unter ihrem h2
+  (gleiche Wortzahl, wie H-090).
+- **Vorhersage P2 (Starrheit):** Mindestens eine Text-Variante hat Starrheit ≥ 0,15 (bisheriger
+  Höchstwert natürlicher Texte: 0,14).
+- **Vorhersage P3 (Reihenfolge):** Mindestens eine Text-Variante hat einen Reihenfolge-Gewinn
+  ≥ 1,2 bit (Voynich 1,52; bisheriger Höchstwert 0,96).
+- **Falsifikation:** je Vorhersage getrennt.
+- **Wenn P1 hält:** Wiederholung gegen den Voynich-Holdout wie in H-090.
+- **Berichtet wird zusätzlich:** sd_len, Ø Länge, B_in; für `vie_verse` R und Zeile-darüber-Effekt auf
+  den echten Verszeilen; die fünf Kennzahlen gegen den Voynich-Punkt.

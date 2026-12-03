@@ -1,0 +1,816 @@
+{
+ "N": 28566,
+ "main": {
+  "30": {
+   "voynich": 0.41926507189028867,
+   "voynich_types": 419,
+   "voynich_coverage": 0.6673317930406777,
+   "sigma_jackknife": 0.027492105471458854,
+   "texts": [
+    {
+     "code": "lat",
+     "unit": "word",
+     "n": 28566,
+     "blocks": 30,
+     "delta_i": 0.18125887240490257,
+     "types": 423,
+     "coverage": 0.7153959252257929
+    },
+    {
+     "code": "ita",
+     "unit": "word",
+     "n": 28566,
+     "blocks": 30,
+     "delta_i": 0.31461064265560074,
+     "types": 377,
+     "coverage": 0.7613946649863474
+    },
+    {
+     "code": "pro",
+     "unit": "word",
+     "n": 28566,
+     "blocks": 30,
+     "delta_i": 0.2852498049681795,
+     "types": 346,
+     "coverage": 0.7556185675278303
+    },
+    {
+     "code": "gmh",
+     "unit": "word",
+     "n": 28566,
+     "blocks": 30,
+     "delta_i": 0.3638741525304274,
+     "types": 371,
+     "coverage": 0.761849751452776
+    },
+    {
+     "code": "ces_old",
+     "unit": "word",
+     "n": 28566,
+     "blocks": 30,
+     "delta_i": 0.2671225553003906,
+     "types": 414,
+     "coverage": 0.6167471819645732
+    },
+    {
+     "code": "bar_early",
+     "unit": "word",
+     "n": 28566,
+     "blocks": 30,
+     "delta_i": 0.3475220573546009,
+     "types": 325,
+     "coverage": 0.7635650773646993
+    },
+    {
+     "code": "san_verse",
+     "unit": "word",
+     "n": 28566,
+     "blocks": 30,
+     "delta_i": 0.4558611260200436,
+     "types": 300,
+     "coverage": 0.33165301407267384
+    },
+    {
+     "code": "ita_verse",
+     "unit": "word",
+     "n": 28566,
+     "blocks": 30,
+     "delta_i": 0.23076375107853275,
+     "types": 413,
+     "coverage": 0.6681369460197437
+    },
+    {
+     "code": "lat",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 30,
+     "delta_i": 0.1367165241549834,
+     "types": 354,
+     "coverage": 0.9214800812154309
+    },
+    {
+     "code": "ita",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 30,
+     "delta_i": 0.1925784564801445,
+     "types": 301,
+     "coverage": 0.9446194777007632
+    },
+    {
+     "code": "pro",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 30,
+     "delta_i": 0.23299446730743328,
+     "types": 413,
+     "coverage": 0.910558006021144
+    },
+    {
+     "code": "gmh",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 30,
+     "delta_i": 0.3334651518398988,
+     "types": 433,
+     "coverage": 0.8436602954561366
+    },
+    {
+     "code": "ces_old",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 30,
+     "delta_i": 0.20809844561480295,
+     "types": 400,
+     "coverage": 0.8582580690331163
+    },
+    {
+     "code": "bar_early",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 30,
+     "delta_i": 0.32212034190766387,
+     "types": 384,
+     "coverage": 0.8588181754533362
+    },
+    {
+     "code": "san_verse",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 30,
+     "delta_i": 0.1971661368572595,
+     "types": 455,
+     "coverage": 0.8301827347195967
+    },
+    {
+     "code": "ita_verse",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 30,
+     "delta_i": 0.14337142452784774,
+     "types": 366,
+     "coverage": 0.9230553805222992
+    },
+    {
+     "code": "lat_verse",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 30,
+     "delta_i": 0.043883869947348594,
+     "types": 410,
+     "coverage": 0.9258559126233984
+    },
+    {
+     "code": "haw",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 30,
+     "delta_i": 0.17468019959296194,
+     "types": 135,
+     "coverage": 0.9814814814814815
+    },
+    {
+     "code": "lat_ger_mac",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 30,
+     "delta_i": 0.2556713927159176,
+     "types": 453,
+     "coverage": 0.7984317020233844
+    }
+   ]
+  },
+  "15": {
+   "voynich": 0.374767670700096,
+   "voynich_types": 419,
+   "voynich_coverage": 0.6673317930406777,
+   "sigma_jackknife": null,
+   "texts": [
+    {
+     "code": "lat",
+     "unit": "word",
+     "n": 28566,
+     "blocks": 15,
+     "delta_i": 0.14000472249572404,
+     "types": 423,
+     "coverage": 0.7153959252257929
+    },
+    {
+     "code": "ita",
+     "unit": "word",
+     "n": 28566,
+     "blocks": 15,
+     "delta_i": 0.2524492454788622,
+     "types": 377,
+     "coverage": 0.7613946649863474
+    },
+    {
+     "code": "pro",
+     "unit": "word",
+     "n": 28566,
+     "blocks": 15,
+     "delta_i": 0.2518076469303187,
+     "types": 346,
+     "coverage": 0.7556185675278303
+    },
+    {
+     "code": "gmh",
+     "unit": "word",
+     "n": 28566,
+     "blocks": 15,
+     "delta_i": 0.31143021188929154,
+     "types": 371,
+     "coverage": 0.761849751452776
+    },
+    {
+     "code": "ces_old",
+     "unit": "word",
+     "n": 28566,
+     "blocks": 15,
+     "delta_i": 0.21508544230951204,
+     "types": 414,
+     "coverage": 0.6167471819645732
+    },
+    {
+     "code": "bar_early",
+     "unit": "word",
+     "n": 28566,
+     "blocks": 15,
+     "delta_i": 0.3096190339022335,
+     "types": 325,
+     "coverage": 0.7635650773646993
+    },
+    {
+     "code": "san_verse",
+     "unit": "word",
+     "n": 28566,
+     "blocks": 15,
+     "delta_i": 0.4416339682970154,
+     "types": 300,
+     "coverage": 0.33165301407267384
+    },
+    {
+     "code": "ita_verse",
+     "unit": "word",
+     "n": 28566,
+     "blocks": 15,
+     "delta_i": 0.20630821319698642,
+     "types": 413,
+     "coverage": 0.6681369460197437
+    },
+    {
+     "code": "lat",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 15,
+     "delta_i": 0.09976392461977718,
+     "types": 354,
+     "coverage": 0.9214800812154309
+    },
+    {
+     "code": "ita",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 15,
+     "delta_i": 0.147556062999989,
+     "types": 301,
+     "coverage": 0.9446194777007632
+    },
+    {
+     "code": "pro",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 15,
+     "delta_i": 0.19191138851352824,
+     "types": 413,
+     "coverage": 0.910558006021144
+    },
+    {
+     "code": "gmh",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 15,
+     "delta_i": 0.29740636135511456,
+     "types": 433,
+     "coverage": 0.8436602954561366
+    },
+    {
+     "code": "ces_old",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 15,
+     "delta_i": 0.16804249232320778,
+     "types": 400,
+     "coverage": 0.8582580690331163
+    },
+    {
+     "code": "bar_early",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 15,
+     "delta_i": 0.281027115621536,
+     "types": 384,
+     "coverage": 0.8588181754533362
+    },
+    {
+     "code": "san_verse",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 15,
+     "delta_i": 0.17014778097632435,
+     "types": 455,
+     "coverage": 0.8301827347195967
+    },
+    {
+     "code": "ita_verse",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 15,
+     "delta_i": 0.11622233964749284,
+     "types": 366,
+     "coverage": 0.9230553805222992
+    },
+    {
+     "code": "lat_verse",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 15,
+     "delta_i": 0.03311417422085822,
+     "types": 410,
+     "coverage": 0.9258559126233984
+    },
+    {
+     "code": "haw",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 15,
+     "delta_i": 0.13349948924013583,
+     "types": 135,
+     "coverage": 0.9814814814814815
+    },
+    {
+     "code": "lat_ger_mac",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 15,
+     "delta_i": 0.21385963318468384,
+     "types": 453,
+     "coverage": 0.7984317020233844
+    }
+   ]
+  },
+  "60": {
+   "voynich": 0.41846039989476463,
+   "voynich_types": 419,
+   "voynich_coverage": 0.6673317930406777,
+   "sigma_jackknife": null,
+   "texts": [
+    {
+     "code": "lat",
+     "unit": "word",
+     "n": 28566,
+     "blocks": 60,
+     "delta_i": 0.2013928743822176,
+     "types": 423,
+     "coverage": 0.7153959252257929
+    },
+    {
+     "code": "ita",
+     "unit": "word",
+     "n": 28566,
+     "blocks": 60,
+     "delta_i": 0.3436805464538529,
+     "types": 377,
+     "coverage": 0.7613946649863474
+    },
+    {
+     "code": "pro",
+     "unit": "word",
+     "n": 28566,
+     "blocks": 60,
+     "delta_i": 0.29436881464850834,
+     "types": 346,
+     "coverage": 0.7556185675278303
+    },
+    {
+     "code": "gmh",
+     "unit": "word",
+     "n": 28566,
+     "blocks": 60,
+     "delta_i": 0.37294171533786225,
+     "types": 371,
+     "coverage": 0.761849751452776
+    },
+    {
+     "code": "ces_old",
+     "unit": "word",
+     "n": 28566,
+     "blocks": 60,
+     "delta_i": 0.2940418394607173,
+     "types": 414,
+     "coverage": 0.6167471819645732
+    },
+    {
+     "code": "bar_early",
+     "unit": "word",
+     "n": 28566,
+     "blocks": 60,
+     "delta_i": 0.3730773942020866,
+     "types": 325,
+     "coverage": 0.7635650773646993
+    },
+    {
+     "code": "san_verse",
+     "unit": "word",
+     "n": 28566,
+     "blocks": 60,
+     "delta_i": 0.4576102804276798,
+     "types": 300,
+     "coverage": 0.33165301407267384
+    },
+    {
+     "code": "ita_verse",
+     "unit": "word",
+     "n": 28566,
+     "blocks": 60,
+     "delta_i": 0.22523853245792866,
+     "types": 413,
+     "coverage": 0.6681369460197437
+    },
+    {
+     "code": "lat",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 60,
+     "delta_i": 0.15616942554605795,
+     "types": 354,
+     "coverage": 0.9214800812154309
+    },
+    {
+     "code": "ita",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 60,
+     "delta_i": 0.21859771220004293,
+     "types": 301,
+     "coverage": 0.9446194777007632
+    },
+    {
+     "code": "pro",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 60,
+     "delta_i": 0.25061590050696275,
+     "types": 413,
+     "coverage": 0.910558006021144
+    },
+    {
+     "code": "gmh",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 60,
+     "delta_i": 0.3517225313268523,
+     "types": 433,
+     "coverage": 0.8436602954561366
+    },
+    {
+     "code": "ces_old",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 60,
+     "delta_i": 0.25006276985184905,
+     "types": 400,
+     "coverage": 0.8582580690331163
+    },
+    {
+     "code": "bar_early",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 60,
+     "delta_i": 0.3389233624309611,
+     "types": 384,
+     "coverage": 0.8588181754533362
+    },
+    {
+     "code": "san_verse",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 60,
+     "delta_i": 0.20329181107292602,
+     "types": 455,
+     "coverage": 0.8301827347195967
+    },
+    {
+     "code": "ita_verse",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 60,
+     "delta_i": 0.15330342761291976,
+     "types": 366,
+     "coverage": 0.9230553805222992
+    },
+    {
+     "code": "lat_verse",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 60,
+     "delta_i": 0.048449163444143246,
+     "types": 410,
+     "coverage": 0.9258559126233984
+    },
+    {
+     "code": "haw",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 60,
+     "delta_i": 0.20012294618217197,
+     "types": 135,
+     "coverage": 0.9814814814814815
+    },
+    {
+     "code": "lat_ger_mac",
+     "unit": "syl",
+     "n": 28566,
+     "blocks": 60,
+     "delta_i": 0.2758946115179556,
+     "types": 453,
+     "coverage": 0.7984317020233844
+    }
+   ]
+  }
+ },
+ "section": {
+  "name": "Rezepte / Currier B",
+  "N": 9416,
+  "voynich": 0.22361084445561552,
+  "voynich_types": 160,
+  "texts": [
+   {
+    "code": "lat",
+    "unit": "word",
+    "n": 9416,
+    "blocks": 10,
+    "delta_i": 0.12357037832799127,
+    "types": 138,
+    "coverage": 0.5715802888700084
+   },
+   {
+    "code": "ita",
+    "unit": "word",
+    "n": 9416,
+    "blocks": 10,
+    "delta_i": 0.22174098764081276,
+    "types": 152,
+    "coverage": 0.6414613423959218
+   },
+   {
+    "code": "pro",
+    "unit": "word",
+    "n": 9416,
+    "blocks": 10,
+    "delta_i": 0.24629389782002828,
+    "types": 156,
+    "coverage": 0.6762956669498725
+   },
+   {
+    "code": "gmh",
+    "unit": "word",
+    "n": 9416,
+    "blocks": 10,
+    "delta_i": 0.1533989930759098,
+    "types": 133,
+    "coverage": 0.6720475785896347
+   },
+   {
+    "code": "ces_old",
+    "unit": "word",
+    "n": 9416,
+    "blocks": 10,
+    "delta_i": 0.19438616658062524,
+    "types": 141,
+    "coverage": 0.48332625318606626
+   },
+   {
+    "code": "bar_early",
+    "unit": "word",
+    "n": 9416,
+    "blocks": 10,
+    "delta_i": 0.15718450260541408,
+    "types": 134,
+    "coverage": 0.7244052676295667
+   },
+   {
+    "code": "san_verse",
+    "unit": "word",
+    "n": 9416,
+    "blocks": 10,
+    "delta_i": 0.3158411967815571,
+    "types": 68,
+    "coverage": 0.21686491079014444
+   },
+   {
+    "code": "ita_verse",
+    "unit": "word",
+    "n": 9416,
+    "blocks": 10,
+    "delta_i": 0.17306570837256227,
+    "types": 149,
+    "coverage": 0.5588360237892949
+   },
+   {
+    "code": "lat_verse",
+    "unit": "word",
+    "n": 9416,
+    "blocks": 10,
+    "delta_i": 0.060071151539313736,
+    "types": 167,
+    "coverage": 0.4410577740016992
+   },
+   {
+    "code": "ita_north",
+    "unit": "word",
+    "n": 9416,
+    "blocks": 10,
+    "delta_i": 0.12834866361867514,
+    "types": 150,
+    "coverage": 0.711873406966865
+   },
+   {
+    "code": "ger_form",
+    "unit": "word",
+    "n": 9416,
+    "blocks": 10,
+    "delta_i": 0.29791225818188566,
+    "types": 130,
+    "coverage": 0.5626593033135089
+   },
+   {
+    "code": "lat_ger_mac",
+    "unit": "word",
+    "n": 9416,
+    "blocks": 10,
+    "delta_i": 0.18882620587598928,
+    "types": 138,
+    "coverage": 0.5385514018691588
+   },
+   {
+    "code": "lat",
+    "unit": "syl",
+    "n": 9416,
+    "blocks": 10,
+    "delta_i": 0.14983574168749575,
+    "types": 207,
+    "coverage": 0.8534409515717927
+   },
+   {
+    "code": "ita",
+    "unit": "syl",
+    "n": 9416,
+    "blocks": 10,
+    "delta_i": 0.10349353268460786,
+    "types": 165,
+    "coverage": 0.8736193712829227
+   },
+   {
+    "code": "pro",
+    "unit": "syl",
+    "n": 9416,
+    "blocks": 10,
+    "delta_i": 0.2218389709123167,
+    "types": 199,
+    "coverage": 0.8131903143585386
+   },
+   {
+    "code": "gmh",
+    "unit": "syl",
+    "n": 9416,
+    "blocks": 10,
+    "delta_i": 0.12906809915622108,
+    "types": 165,
+    "coverage": 0.72589209855565
+   },
+   {
+    "code": "ces_old",
+    "unit": "syl",
+    "n": 9416,
+    "blocks": 10,
+    "delta_i": 0.1351670685777366,
+    "types": 205,
+    "coverage": 0.7666737468139337
+   },
+   {
+    "code": "bar_early",
+    "unit": "syl",
+    "n": 9416,
+    "blocks": 10,
+    "delta_i": 0.1255267622070831,
+    "types": 163,
+    "coverage": 0.7867459643160578
+   },
+   {
+    "code": "san_verse",
+    "unit": "syl",
+    "n": 9416,
+    "blocks": 10,
+    "delta_i": 0.08957631339251931,
+    "types": 175,
+    "coverage": 0.6872344944774851
+   },
+   {
+    "code": "ita_verse",
+    "unit": "syl",
+    "n": 9416,
+    "blocks": 10,
+    "delta_i": 0.07321614762947282,
+    "types": 183,
+    "coverage": 0.8280586236193713
+   },
+   {
+    "code": "lat_verse",
+    "unit": "syl",
+    "n": 9416,
+    "blocks": 10,
+    "delta_i": 0.020820350620442695,
+    "types": 215,
+    "coverage": 0.8241291418861513
+   },
+   {
+    "code": "haw",
+    "unit": "syl",
+    "n": 9416,
+    "blocks": 10,
+    "delta_i": 0.1464205035225392,
+    "types": 84,
+    "coverage": 0.9598555649957519
+   },
+   {
+    "code": "lat_ger_mac",
+    "unit": "syl",
+    "n": 9416,
+    "blocks": 10,
+    "delta_i": 0.2565150798223718,
+    "types": 196,
+    "coverage": 0.6640824129141886
+   },
+   {
+    "code": "ita_north",
+    "unit": "syl",
+    "n": 9416,
+    "blocks": 10,
+    "delta_i": 0.07167811618186763,
+    "types": 148,
+    "coverage": 0.9015505522514868
+   },
+   {
+    "code": "ger_form",
+    "unit": "syl",
+    "n": 9416,
+    "blocks": 10,
+    "delta_i": 0.3015781778015169,
+    "types": 172,
+    "coverage": 0.6664188615123194
+   }
+  ]
+ },
+ "verdict": {
+  "30": {
+   "voynich": 0.41926507189028867,
+   "word_env": [
+    0.18125887240490257,
+    0.4558611260200436
+   ],
+   "syl_env": [
+    0.043883869947348594,
+    0.3334651518398988
+   ],
+   "in_syl": false,
+   "in_word": true
+  },
+  "15": {
+   "voynich": 0.374767670700096,
+   "word_env": [
+    0.14000472249572404,
+    0.4416339682970154
+   ],
+   "syl_env": [
+    0.03311417422085822,
+    0.29740636135511456
+   ],
+   "in_syl": true,
+   "in_word": true
+  },
+  "60": {
+   "voynich": 0.41846039989476463,
+   "word_env": [
+    0.2013928743822176,
+    0.4576102804276798
+   ],
+   "syl_env": [
+    0.048449163444143246,
+    0.3517225313268523
+   ],
+   "in_syl": true,
+   "in_word": true
+  }
+ }
+}
