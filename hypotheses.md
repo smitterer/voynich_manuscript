@@ -2052,3 +2052,28 @@ Begründung (mit Stephan abgestimmt):
   zeigten, passt zu Punkt 3; die `q`-Wahl ist etwas Eigenes.
 - **Offen:** ob die Lücken überhaupt Wortgrenzen sind. Wenn nicht, sind alle wortbezogenen Kennzahlen
   (Wortlängen, Wortballung, Label-Vergleiche) neu zu bewerten.
+
+---
+
+## Literaturabgleich (2026-12-03; `results/literature_check.md`)
+- Die Rand-Kopplung, ihr Schwerpunkt auf `y`→`q`, der Unterschied A/B, die gewöhnliche h1 bei strenger
+  Ordnung im Wort, die Nähe zu tonalen Sprachen in Lateinschrift und das Versagen des Timm-Generators
+  bei der Rand-Kopplung sind **publiziert** (Currier 1976; Smith & Ponzi 2019; Lindemann & Bowern
+  2020; Rozanova & Temerev 2026). Dieses Projekt hat sie unabhängig repliziert, nicht entdeckt.
+- Als offen gelten dort unter anderem zwei Fragen, die hier direkt prüfbar sind (H-232, H-233).
+
+## H-232: Die `q`-Wahl nach `-y` endet am Zeilenumbruch (registriert vor der Berechnung)
+- **Kennzahl:** für die 69 Stämme aus H-230: Anteil der `q`-Form beim **ersten Wort einer Zeile**,
+  getrennt danach, ob das letzte Wort der Zeile darüber (gleicher Absatz) auf `y` endet.
+- **Vorhersage:** Die Differenz der Anteile (nach `-y` minus sonst) ist am Zeilenanfang kleiner als
+  0,10, auf Exploration und Holdout zusammen (gepoolt, wegen kleiner Fallzahl), bei mindestens 150
+  Fällen. Zum Vergleich: innerhalb der Zeile 0,38 (Exploration) und 0,46 (Holdout).
+- **Falsifikation:** Differenz ≥ 0,10. Dann wirkt die Kopplung über den Zeilenumbruch.
+- **Berichtet:** Exploration und Holdout einzeln, mit 95-%-Intervall der Differenz (Bootstrap).
+
+## H-233: Die Rand-Kopplung übersteht ein Nullmodell, das die Lage in der Zeile festhält (Holdout)
+- **Kennzahl:** B_in (EVA) auf dem Holdout unter zwei Nullmodellen: Mischen innerhalb der Zeile, und
+  Mischen unter Paaren gleicher Position in der Zeile auf derselben Seite (`anatomy_boundary.excess`).
+- **Vorhersage:** B unter dem lage-erhaltenden Nullmodell ≥ 0,10 und ≥ 80 % des Werts unter dem
+  Zeilen-Nullmodell.
+- **Falsifikation:** eine der beiden Bedingungen verfehlt.
