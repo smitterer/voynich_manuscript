@@ -31,6 +31,15 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
     Differenz 0,07 statt 0,38–0,46 in der Zeile). Der Zeilenanfang verhält sich dabei wie ein
     Vorgänger auf `-y` (`q`-Form in 55–62 % der Fälle).
   - Die `q`-Wahl bei gleichem Wortrest und die Kennzahl C mit Eichung an Sprachen (H-230, H-231).
+  - **Die Lücken sind instabil (H-240, Holdout):** Dieselbe Zeichenfolge steht in Voynich in 26–33 %
+    der Fälle einmal mit und einmal ohne Lücke, in echten lateinischen Handschriften in 14 %, in
+    edierten Texten in 3–7 %. Der Timm-Text ist ebenso instabil; die Kennzahl trennt also Voynich von
+    natürlicher Sprache, entscheidet aber nicht zwischen unzuverlässiger Trennung und zusammensetzbarem
+    Wortschatz.
+  - **Explorativ, je Schreiberhand:** Alle Effekte treten bei den Händen 1–3 einzeln auf. Die Stärke
+    der Rand-Kopplung folgt dem Schreiber, nicht dem Abschnitt (Kräuter: Hand 1 0,10, Hand 2 0,21).
+  - **Bewusst kein Test:** Die Ähnlichkeit zum Wort direkt darüber zeigen natürliche Verse ebenso;
+    sie taugt nicht als Beleg für ein Kopierverfahren.
 
 - **Ausgeschlossen**, bestätigt auf Exploration und Holdout:
   - ein natürlicher Text in einer der acht geprüften mittelalterlichen Sprachen, buchstabenweise notiert
@@ -174,8 +183,8 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
   - Opus liest blind 19 % Zeichen falsch, gegenüber 1–2 % zwischen menschlichen Transkribenten.
 - **Vergleichskorpora:** acht mittelalterliche Prosatexte, Latein mit Kräuter- und Medizinbezug, dazu
   ein lateinisches Korpus mit echten Handschrift-Abkürzungen. Dazu 15 synthetische Texte.
-- **Hypothesen:** 61 registriert (H-001/002, H-010…017, H-040…044, H-050/051, H-061…067, H-070,
-  H-072, H-073, H-080…083, H-090…092, H-100…102, H-110, H-120, H-130, H-131, H-140, H-150, H-160…162, H-170, H-180, H-190, H-200, H-210…212, H-220, H-221, H-230…233, R-1, R-2),
+- **Hypothesen:** 62 registriert (H-001/002, H-010…017, H-040…044, H-050/051, H-061…067, H-070,
+  H-072, H-073, H-080…083, H-090…092, H-100…102, H-110, H-120, H-130, H-131, H-140, H-150, H-160…162, H-170, H-180, H-190, H-200, H-210…212, H-220, H-221, H-230…233, H-240, R-1, R-2),
   jede vor ihrem Test committet. Ausschluss nur, wenn der Voynich-Wert in **allen 6
   Tokenisierungs- und Komma-Varianten** mehr als 3σ außerhalb der Familienhülle liegt, auf Exploration
   **und** Holdout.

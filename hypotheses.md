@@ -2199,3 +2199,20 @@ Begründung (mit Stephan abgestimmt):
 - **Was ein Bestehen bedeutet:** Die Lücken trennen keine festen lexikalischen Einheiten in der Art
   natürlicher Texte. Ob das an unzuverlässiger Trennung oder an einem zusammensetzbaren Wortschatz
   liegt, entscheidet die Kennzahl nicht (siehe Timm-Text).
+
+## Ergebnis H-240 (2026-12-03; `results/h240.json`) – Vorhersage hält auf dem Holdout
+Alle Texte auf 6.297 Wörter gekürzt.
+
+| Text | instabile Fugen |
+|---|---:|
+| Voynich Holdout, EVA / GLYPH_V1 | 33,4 % / 25,6 % |
+| lat_abbr (echte Handschriften) | 13,6 % |
+| natürliche Texte (6 Sprachen) | 3,1–7,0 % |
+
+- Voynich liegt in beiden Zeichendefinitionen um mehr als den Faktor 1,5 über den Handschriften
+  (Faktor 1,9–2,4) und über allen edierten Texten (Faktor 3,6–4,8).
+- **Befund:** Dieselbe Zeichenfolge wird in Voynich viel häufiger einmal mit und einmal ohne Lücke
+  geschrieben als in natürlichen Texten, auch als in echten mittelalterlichen Handschriften. Die
+  Lücken trennen keine festen lexikalischen Einheiten nach Art natürlicher Texte.
+- Offen bleibt die Ursache: unzuverlässige Trennung oder ein Wortschatz, in dem Teile frei
+  zusammentreten (der Timm-Text zeigt, dass Letzteres dieselbe Kennzahl erzeugt).
