@@ -2100,3 +2100,61 @@ Begründung (mit Stephan abgestimmt):
   festgehaltener Lage in der Zeile (Verhältnis 1,05).
 - Die Rand-Kopplung ist damit keine Folge von Lagevorlieben in der Zeile. Das beantwortet die in der
   Literatur offene Frage (Feaster 2022; Rozanova & Temerev 2026) für diese Transliteration.
+
+## Explorativ nach dem Literaturabgleich (2026-12-03; nur Explorationsteil; `src/anatomy_line.py`, `results/anatomy_line*.json`, `results/anatomy_scribes.json`)
+
+### Ist der Zeilenanfang derselbe Kontext wie „nach `-y`“? – nur teilweise
+- Verglichen wird die Verteilung der Anfangszeichen: erstes Wort einer Folgezeile gegen Wörter nach
+  einem bestimmten Endzeichen. Maß ist die Jensen-Shannon-Divergenz bei gleicher Stichprobengröße
+  (200, 300 Wiederholungen); der Boden für zwei Stichproben aus derselben Verteilung ist 0,027.
+
+  | Kontext | alle | Currier A | Currier B |
+  |---|---:|---:|---:|
+  | nach `-y` | 0,174 | 0,141 | 0,218 |
+  | nächstbester (`-m` / `-l` / `-d`) | 0,207 | 0,167 | 0,272 |
+  | nach `-r` | 0,325 | 0,233 | 0,419 |
+  | nach `-s` | 0,391 | 0,308 | 0,475 |
+
+- „Nach `-y`“ ist dem Zeilenanfang in A, B und insgesamt am ähnlichsten. Der Abstand zum Boden ist
+  aber groß (0,17 gegen 0,03). Der Zeilenanfang ist ein **eigener** Kontext; der Nebenbefund aus H-232
+  gilt für die `q`-Wahl, nicht allgemein. Kein Holdout-Test, weil die Aussage zu schwach ist.
+
+### Ähnlichkeit zum Wort **direkt darüber** – Kennzahl trennt nicht, kein Test
+- Kennzahl: mittlere Editierdistanz zum Wort gleicher Position in der Zeile darüber, minus derselbe
+  Wert bei gemischter Wortfolge der Zeile darüber.
+
+  | Text | vom Zeilenanfang gezählt (z) | vom Zeilenende gezählt (z) |
+  |---|---:|---:|
+  | Voynich | −0,012 (−8,9) | −0,010 (−8,4) |
+  | Timm-Text | −0,014 (−6,4) | −0,012 (−5,4) |
+  | ger_form (Reimverse) | −0,021 (−14,8) | −0,037 (−25,9) |
+  | vie_verse | −0,028 (−25,1) | −0,012 (−11,1) |
+  | ita_verse | −0,010 (−12,4) | −0,015 (−15,9) |
+  | san_verse | −0,005 (−10,2) | −0,010 (−25,2) |
+  | lat_verse | −0,003 (−2,8) | −0,007 (−5,7) |
+
+- Voynich und der Timm-Text zeigen den Effekt, natürliche Verse aber ebenso und teils stärker (Reim,
+  Metrum). Nach der neuen Regel („erst eichen“) ist die Kennzahl **ungeeignet**, Kopieren von
+  Sprache zu unterscheiden. Sie wird nicht als Test verwendet. Timms Hauptargument (senkrechte
+  Ähnlichkeit) ist damit für sich genommen kein Beleg für ein Kopierverfahren.
+
+### Schreiberhände (Davis) einzeln
+| Hand / Abschnitt | Wörter | h2 | Reihenfolge-Gewinn | B_in | `q` nach `-y` / sonst | C |
+|---|---:|---:|---:|---:|---:|---:|
+| Hand 1 (= Currier A) | 8.253 | 2,12 | 1,43 | 0,10 | 54 % / 27 % | 0,60 |
+| Hand 2 | 8.894 | 1,94 | 1,62 | 0,22 | 65 % / 22 % | 0,42 |
+| Hand 3 | 10.614 | 2,02 | 1,60 | 0,23 | 63 % / 26 % | 0,38 |
+| Hand 1, Kräuter | 6.466 | 2,11 | 1,44 | 0,10 | 56 % / 28 % | 0,58 |
+| Hand 2, Kräuter | 1.860 | 2,08 | 1,47 | 0,21 | 42 % / 18 % | 0,28 |
+| Hand 2, Bäder | 5.250 | 1,79 | 1,72 | 0,23 | 71 % / 22 % | 0,34 |
+| Hand 3, Rezepte | 10.037 | 2,02 | 1,60 | 0,23 | 64 % / 27 % | 0,41 |
+
+(Hände 4 und 5 haben im Explorationsteil zu wenig Absatztext.)
+
+- Alle bestätigten Effekte treten bei den Händen 1, 2 und 3 einzeln auf.
+- **Die Stärke der Rand-Kopplung folgt dem Schreiber, nicht dem Abschnitt:** Im selben Abschnitt
+  (Kräuter) hat Hand 1 B_in 0,10 und Hand 2 0,21. Hand und Currier-Sprache sind allerdings nicht
+  trennbar (Hand 1 schreibt A, die übrigen B).
+- h2 und Reihenfolge-Gewinn schwanken zwischen Händen und Abschnitten stärker (1,79–2,12) als das
+  frühere σ von 0,014. Das bestätigt, dass ein Vergleich gegen einen einzigen Voynich-Punkt
+  ungeeignet war.
