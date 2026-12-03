@@ -1728,3 +1728,52 @@ moderne Mandarin-Lesungen). Beide nur als Vergleich des Mechanismus.
 - Nicht getestet: eine Lautschrift, die **mehrsilbige** Wörter in fester Zeichenordnung je Wort
   schreibt (z. B. erst alle Konsonantenzeichen, dann Vokalzeichen, dann Endzeichen), sowie
   bedeutungslose Verfahren mit Slot-Tabelle **und** zeilenweisem Zustand.
+
+---
+
+# Iteration 16 (registriert 2026-12-03, vor jeder Berechnung)
+
+Geprüft werden die drei Kandidaten aus dem Gesamtbild nach Iteration 15. Gemeinsames Kriterium
+(„Dreifachbedingung“), wo nichts anderes steht: h2 nach der Regel von H-010 nicht ausgeschlossen,
+Reihenfolge-Gewinn ≥ 1,2 bit und B_in ≥ 0,144, gemessen wie in H-200 auf den ersten 28.566 Wörtern.
+
+## H-210: Geordnete Lautschrift für mehrsilbige Wörter
+- **Verfahren:** Die Buchstaben jedes Klartext-Worts werden nach einer festen Regel umgestellt; es
+  gibt keine Tabelle und keine Voynich-Zutat.
+  - `cv`: erst alle Konsonanten in ihrer Reihenfolge, dann alle Vokale in ihrer Reihenfolge;
+  - `rand_cv`: erster und letzter Buchstabe bleiben, im Inneren erst Konsonanten, dann Vokale;
+  - `rand_sort`: erster und letzter Buchstabe bleiben, das Innere wird nach einer festen
+    Buchstabenfolge sortiert (Häufigkeitsrang im Text).
+- **Klartexte:** die 13 Texte aus H-200.
+- **Vorhersage:** Mindestens eine Kombination aus Text und Regel erfüllt die Dreifachbedingung.
+- **Falsifikation:** keine der 39 Kombinationen.
+- **Wenn die Vorhersage hält:** h2-Regel und B_in-Schwelle gegen den Holdout.
+
+## H-211: Bedeutungsloses Kettenverfahren mit Zeilenzustand
+- **Verfahren** (`synth.chain_lines`): Wörter entstehen durch Abwandeln vorhandener Wörter.
+  - Das erste Wort einer Zeile ist eine Abwandlung des ersten Worts der Zeile darüber (am
+    Seitenanfang: ein zufälliges Startwort).
+  - Jedes weitere Wort ist mit Wahrscheinlichkeit q eine Abwandlung des **vorigen Worts derselben
+    Zeile**, sonst eine Abwandlung eines zufälligen Worts der Zeile darüber (am Seitenanfang: eines
+    Startworts).
+  - Abwandlung: `synth.mutate` mit Rate μ auf Glyphen-Einheiten. Startwörter: Voynich-Wortformen des
+    Explorationsteils, nach Häufigkeit gezogen. Zeilenlängen wie Voynich, Seiten zu 30 Zeilen.
+- **Raster:** q ∈ {0,25; 0,5; 0,75} × μ ∈ {0,5; 1,0}, je 3 Seeds.
+- **Vorhersage:** Mindestens ein Rasterpunkt erfüllt in allen 3 Seeds zugleich B_in ≥ 0,144,
+  R ≤ 0,30 und einen Zeile-darüber-Effekt mit z ≤ −3.
+- **Falsifikation:** kein Rasterpunkt.
+- **Berichtet wird zusätzlich:** die fünf Kennzahlen; die Ähnlichkeit direkt benachbarter Wörter
+  gegen ein Nullmodell, das Wörter gleicher Länge innerhalb der Seite mischt (bei Voynich ist dieser
+  Effekt nach R-2 nicht belegt; ein Kettenverfahren müsste ihn erzeugen und wäre daran prüfbar).
+- **Hinweis:** Startwörter stammen aus Voynich. h2, Starrheit und Wortlängen sind deshalb nicht
+  aussagekräftig; gewertet werden nur die drei Größen der Vorhersage.
+
+## H-212: Tonsprache in Lautschrift mit geschriebenem Ton-Sandhi
+- **Verfahren:** `cmn_pinyin` neu erzeugt mit geschriebenem Ton-Sandhi (`pypinyin`,
+  `tone_sandhi=True`), in zwei Schreibweisen: Tonziffer am Silbenende und Tonziffer am Silbenanfang.
+- **Vorhersage:** Mindestens eine Schreibweise erfüllt die Dreifachbedingung.
+- **Falsifikation:** keine.
+- **Erwartung vorab:** B_in misst nur letztes Zeichen → erstes Zeichen des nächsten Worts. Ton-Sandhi
+  koppelt Ton an Ton. Eine Wirkung ist deshalb nur zu erwarten, wenn der Ton am Wortrand steht und der
+  Nachbarton am gegenüberliegenden Rand; das ist bei keiner der beiden Schreibweisen der Fall. Die
+  Vorhersage ist voraussichtlich falsch.
