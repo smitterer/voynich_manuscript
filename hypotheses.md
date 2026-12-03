@@ -2239,3 +2239,33 @@ Alle Texte auf 6.297 Wörter gekürzt.
 - **Falsifikation:** eine der acht Zahlen darunter. Dann trägt Transkriptionsunsicherheit wesentlich
   zur Instabilität bei.
 - **Berichtet:** dieselben Anteile für die anderen Klassen und für die unsicheren ZL-Lücken (`,`).
+
+## Ergebnis H-241 (2026-12-03; `src/test_h241.py`, `results/h241.json`) – formal falsifiziert, in der Sache überwiegend bestätigt
+Übereinstimmung mit ZL an den 36 wahlweisen Fugentypen:
+
+| Lesung, Teil | E1: sichere ZL-Lücke auch dort | E2: keine ZL-Lücke, auch dort keine | unsichere ZL-Lücke (`,`) auch dort |
+|---|---:|---:|---:|
+| IT, Exploration | 99,3 % (7.920) | 96,8 % (7.860) | 65,1 % |
+| IT, Holdout | 99,2 % (1.725) | 96,2 % (1.816) | 73,5 % |
+| GC, Exploration | 99,8 % (7.925) | **89,0 %** (7.834) | 90,1 % |
+| GC, Holdout | 99,5 % (1.731) | **87,9 %** (1.822) | 85,9 % |
+
+- **Formal falsifiziert:** GC liegt bei E2 mit 88–89 % unter der Schwelle von 90 %. Claston setzt an
+  wahlweisen Fugen in etwa 11 % der Fälle eine Lücke, wo ZL keine hat.
+- **In der Sache:** Wo ZL eine sichere Lücke liest, lesen beide anderen sie zu über 99 % ebenfalls. Wo
+  ZL keine liest, stimmt Takahashi zu 96–97 % zu. Die Schwankung an diesen Fugen ist also weit
+  überwiegend auf der Seite vorhanden und kein Erzeugnis des Transkribierens.
+- Leseunsicherheit gibt es, sie ist aber begrenzt: 3–12 % der Fugen ohne Lücke und die als unsicher
+  markierten Lücken.
+
+### Gegenprobe (explorativ; `src/anatomy_consensus.py`, `results/anatomy_consensus.json`)
+- Die Kennzahl aus H-240 reagiert empfindlich auf Lesefehler: Schon wenige Prozent Fehler je Fuge machen
+  viele mehrfach belegte Folgen „gemischt“. Deshalb neu gerechnet nur mit Fugen, an denen ZL, IT und GC
+  **übereinstimmen** (92,8 % aller Fugen); Folgen mit einer strittigen Fuge fallen weg.
+- Instabilität: 46,5 % mit allen ZL-Fugen, **29,7 %** nur mit übereinstimmenden Fugen (Explorationsteil,
+  zeilenweise aufbereitet wie in H-241).
+- Etwa ein Drittel der gemessenen Instabilität geht also auf Leseunsicherheit zurück. Zwei Drittel
+  bleiben und liegen weiter deutlich über echten Handschriften (16 %) und Editionen (5–9 %).
+- **Stand:** Der Schreiber hat dieselbe Zeichenfolge tatsächlich einmal mit und einmal ohne Lücke
+  geschrieben, und zwar häufiger, als es Worttrennung in natürlichen Texten tut. Ob das Gewohnheit beim
+  Setzen der Lücken ist oder ein Wortschatz aus frei zusammentretenden Teilen, bleibt offen.

@@ -1,0 +1,14 @@
+{
+ "junctions": 140620,
+ "consensus_share": 0.9277343194424691,
+ "zl_all": {
+  "repeated": 13076,
+  "sites": 17151,
+  "unstable_share": 0.4645793248207102
+ },
+ "consensus_only": {
+  "repeated": 10061,
+  "sites": 11605,
+  "unstable_share": 0.2968548039638087
+ }
+}

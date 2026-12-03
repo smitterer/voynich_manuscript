@@ -36,6 +36,10 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
     edierten Texten in 3–7 %. Der Timm-Text ist ebenso instabil; die Kennzahl trennt also Voynich von
     natürlicher Sprache, entscheidet aber nicht zwischen unzuverlässiger Trennung und zusammensetzbarem
     Wortschatz.
+  - **Die Schwankung steht auf der Seite (H-241, formal knapp falsifiziert):** Wo ZL an einer wahlweisen
+    Fuge eine sichere Lücke liest, lesen Takahashi und Claston sie zu über 99 % ebenfalls. Rechnet man
+    die Instabilität nur mit Fugen, an denen alle drei übereinstimmen, bleiben 30 % (statt 46 %). Etwa
+    ein Drittel ist Leseunsicherheit, zwei Drittel sind echt geschrieben.
   - **Explorativ, je Schreiberhand:** Alle Effekte treten bei den Händen 1–3 einzeln auf. Die Stärke
     der Rand-Kopplung folgt dem Schreiber, nicht dem Abschnitt (Kräuter: Hand 1 0,10, Hand 2 0,21).
   - **Bewusst kein Test:** Die Ähnlichkeit zum Wort direkt darüber zeigen natürliche Verse ebenso;
@@ -183,8 +187,8 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
   - Opus liest blind 19 % Zeichen falsch, gegenüber 1–2 % zwischen menschlichen Transkribenten.
 - **Vergleichskorpora:** acht mittelalterliche Prosatexte, Latein mit Kräuter- und Medizinbezug, dazu
   ein lateinisches Korpus mit echten Handschrift-Abkürzungen. Dazu 15 synthetische Texte.
-- **Hypothesen:** 62 registriert (H-001/002, H-010…017, H-040…044, H-050/051, H-061…067, H-070,
-  H-072, H-073, H-080…083, H-090…092, H-100…102, H-110, H-120, H-130, H-131, H-140, H-150, H-160…162, H-170, H-180, H-190, H-200, H-210…212, H-220, H-221, H-230…233, H-240, R-1, R-2),
+- **Hypothesen:** 63 registriert (H-001/002, H-010…017, H-040…044, H-050/051, H-061…067, H-070,
+  H-072, H-073, H-080…083, H-090…092, H-100…102, H-110, H-120, H-130, H-131, H-140, H-150, H-160…162, H-170, H-180, H-190, H-200, H-210…212, H-220, H-221, H-230…233, H-240, H-241, R-1, R-2),
   jede vor ihrem Test committet. Ausschluss nur, wenn der Voynich-Wert in **allen 6
   Tokenisierungs- und Komma-Varianten** mehr als 3σ außerhalb der Familienhülle liegt, auf Exploration
   **und** Holdout.
