@@ -2077,3 +2077,26 @@ Begründung (mit Stephan abgestimmt):
 - **Vorhersage:** B unter dem lage-erhaltenden Nullmodell ≥ 0,10 und ≥ 80 % des Werts unter dem
   Zeilen-Nullmodell.
 - **Falsifikation:** eine der beiden Bedingungen verfehlt.
+
+## Ergebnisse H-232 und H-233 (2026-12-03; `src/test_h232.py`, `results/h232.json`, `results/h233.json`)
+
+### H-232 – Vorhersage hält
+| Teil | Fälle | `q`-Form, Zeile darüber endet auf `-y` | `q`-Form sonst | Differenz (95-%-Intervall) |
+|---|---:|---:|---:|---:|
+| Exploration | 515 | 60,9 % | 54,7 % | 0,06 (−0,03 bis 0,15) |
+| Holdout | 108 | 64,0 % | 55,2 % | 0,09 (−0,09 bis 0,27) |
+| Zusammen | 623 | 61,5 % | 54,8 % | **0,07** (−0,01 bis 0,15) |
+| Zum Vergleich: innerhalb der Zeile | | 63–67 % | 21–25 % | 0,38–0,46 |
+
+- Am Zeilenanfang hängt die `q`-Wahl kaum noch vom letzten Wort der Zeile darüber ab. Die Kopplung
+  ist dort höchstens ein Drittel so stark wie in der Zeile; null ist im Intervall enthalten, 0,15
+  aber auch. „Viel schwächer“ ist belegt, „verschwunden“ nicht.
+- **Nebenbefund (nicht registriert):** Am Zeilenanfang steht die `q`-Form in 55–62 % der Fälle, ganz
+  gleich wie die Zeile darüber endet. Das ist der Wert, den sie in der Zeile nur **nach `-y`**
+  erreicht. Der Zeilenanfang wirkt also wie ein Vorgänger auf `-y`, nicht wie ein neutraler Kontext.
+
+### H-233 – Vorhersage hält
+- Holdout, 4.055 Paare: B_in 0,194 unter dem Zeilen-Nullmodell, 0,204 unter dem Nullmodell mit
+  festgehaltener Lage in der Zeile (Verhältnis 1,05).
+- Die Rand-Kopplung ist damit keine Folge von Lagevorlieben in der Zeile. Das beantwortet die in der
+  Literatur offene Frage (Feaster 2022; Rozanova & Temerev 2026) für diese Transliteration.

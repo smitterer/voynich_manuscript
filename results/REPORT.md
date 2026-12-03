@@ -20,6 +20,17 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
     Wortgrenzen sind.
   - Das frühere Kriterium „alle fünf Kennzahlen innerhalb von 3σ“ wird nicht mehr verwendet: Es lehnt
     auch Voynichs eigene Teile gegeneinander ab.
+- **Literaturabgleich (`results/literature_check.md`):** Die Rand-Kopplung mit Schwerpunkt `y`→`q`, der
+  Unterschied A/B, die gewöhnliche h1 bei strenger Ordnung im Wort, die Nähe zu tonalen Sprachen in
+  Lateinschrift und das Versagen des Timm-Generators bei der Rand-Kopplung sind publiziert (Currier
+  1976; Smith & Ponzi 2019; Lindemann & Bowern 2020; Rozanova & Temerev 2026). Dieses Projekt hat sie
+  unabhängig repliziert. Eigene Beiträge zu dort offenen Fragen:
+  - **Die Rand-Kopplung übersteht ein Nullmodell mit festgehaltener Lage in der Zeile** (H-233,
+    Holdout: 0,204 gegen 0,194). Sie ist keine Folge von Lagevorlieben.
+  - **Die `q`-Wahl ist am Zeilenanfang kaum noch vom Ende der Zeile darüber abhängig** (H-232:
+    Differenz 0,07 statt 0,38–0,46 in der Zeile). Der Zeilenanfang verhält sich dabei wie ein
+    Vorgänger auf `-y` (`q`-Form in 55–62 % der Fälle).
+  - Die `q`-Wahl bei gleichem Wortrest und die Kennzahl C mit Eichung an Sprachen (H-230, H-231).
 
 - **Ausgeschlossen**, bestätigt auf Exploration und Holdout:
   - ein natürlicher Text in einer der acht geprüften mittelalterlichen Sprachen, buchstabenweise notiert
@@ -163,8 +174,8 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
   - Opus liest blind 19 % Zeichen falsch, gegenüber 1–2 % zwischen menschlichen Transkribenten.
 - **Vergleichskorpora:** acht mittelalterliche Prosatexte, Latein mit Kräuter- und Medizinbezug, dazu
   ein lateinisches Korpus mit echten Handschrift-Abkürzungen. Dazu 15 synthetische Texte.
-- **Hypothesen:** 59 registriert (H-001/002, H-010…017, H-040…044, H-050/051, H-061…067, H-070,
-  H-072, H-073, H-080…083, H-090…092, H-100…102, H-110, H-120, H-130, H-131, H-140, H-150, H-160…162, H-170, H-180, H-190, H-200, H-210…212, H-220, H-221, H-230, H-231, R-1, R-2),
+- **Hypothesen:** 61 registriert (H-001/002, H-010…017, H-040…044, H-050/051, H-061…067, H-070,
+  H-072, H-073, H-080…083, H-090…092, H-100…102, H-110, H-120, H-130, H-131, H-140, H-150, H-160…162, H-170, H-180, H-190, H-200, H-210…212, H-220, H-221, H-230…233, R-1, R-2),
   jede vor ihrem Test committet. Ausschluss nur, wenn der Voynich-Wert in **allen 6
   Tokenisierungs- und Komma-Varianten** mehr als 3σ außerhalb der Familienhülle liegt, auf Exploration
   **und** Holdout.
@@ -376,6 +387,7 @@ mit großen Abständen (h2, Längenstreuung) und Strukturbefunde mit z > 5 auf d
 | Iteration 9 (H-130, H-131) | lokal | – | – |
 | Korpusbeschaffung Iteration 10 (2 Texte) | Opus 5.5 (Subagent) | 0,2 Mio. | ca. 2–3 US-$ |
 | Korpusbeschaffung Iteration 11 (italienische Verse) | Opus 5.5 (Subagent) | 0,13 Mio. | ca. 1,5–2 US-$ |
+| Literaturabgleich | Opus 5.5 (Subagent) | 0,17 Mio. | ca. 2–3 US-$ |
 | Iterationen 11–15 (H-150…H-200), Vietnamesisch/Pinyin selbst geholt | lokal | – | – |
 
 Rechenläufe (Permutationen, Bootstraps) liefen lokal.
