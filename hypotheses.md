@@ -1964,3 +1964,64 @@ Begründung (mit Stephan abgestimmt):
 - **Was ein Bestehen bedeutet:** Die Wahl zwischen zwei Wortformen hängt vom Nachbarwort ab. Das kennen
   Sprachen (Anlautwechsel, Sandhi, „a/an“) und Schreibgewohnheiten gleichermaßen; es ist ein
   Mechanismus, keine Entscheidung zwischen Sprache und Nicht-Sprache.
+
+## Ergebnis H-230 (2026-12-03; `results/h230.json`) – Vorhersage hält auf dem Holdout
+| Teil | `q`-Form nach `-y` | `q`-Form sonst | Differenz | Stämme in gleicher Richtung |
+|---|---:|---:|---:|---:|
+| Holdout gesamt | 66,8 % (486 von 728) | 21,0 % (133 von 634) | 0,46 | 27 von 29 |
+| Holdout, Currier B | 70,9 % (438 von 618) | 21,8 % (101 von 464) | 0,49 | 21 von 22 |
+| Holdout, Currier A (nur berichtet) | 44,3 % (47 von 106) | 20,5 % (32 von 156) | 0,24 | 3 von 4 |
+| Exploration (Fundstelle) | 62,7 % | 24,6 % | 0,38 | 39 von 40 |
+
+- Alle drei Bedingungen sind erfüllt. Die Stammliste stammt aus dem Explorationsteil und wurde nicht
+  verändert.
+- **Befund:** Ob ein `o`-anlautendes Wort mit oder ohne `q` geschrieben wird, hängt stark davon ab, ob
+  das Wort davor auf `y` endet. Das gilt in beiden Currier-Sprachen, in B stärker.
+- **Gegenprobe am Timm-Text (nur berichtet, `results/anatomy_q_timm.json`):** siehe Zeile unten.
+  - Timm & Schinners Beispieltext (37 Stämme mit beiden Formen): `q`-Form nach `-y` 31,5 % (45 von
+    143), sonst 34,8 % (219 von 629). Dort gibt es den Zusammenhang **nicht**. Die Wahl der `q`-Form
+    nach dem Vorgängerwort unterscheidet Voynich also vom veröffentlichten Kopierverfahren.
+
+## Explorativ: weitere nachbarabhängige Formwechsel und „Grammatik über die Lücke“ (`src/anatomy_alternations.py`, `src/anatomy_leak.py`)
+
+- **`q-` ist nicht der einzige Fall.** Bei gleichem Wortrest hängen viele Ein-Zeichen-Wechsel vom
+  Nachbarwort ab (bedingte Transinformation über dem Nullmodell, alle z > 5):
+  - Anlaut `d` (z. B. `aiin`/`daiin`): 30 % nach `-y`, 3 % nach `-s`.
+  - Auslaut `l` gegen `r` (z. B. `ol`/`or`): vor `k-` zu 91 % `l`, vor `a-` nur zu 15 %.
+  - Auslaut mit oder ohne `r`: vor `a-` 86 %, vor `k-` 8 %.
+  - Anlaut `a` (z. B. `iin`/`aiin`): nach `-s` 79 %, nach `-y` 7 %.
+- **Eichung einer neuen Kennzahl C:** gewichtete Korrelation zwischen der Vorliebe eines Zeichenpaars
+  **über** die Wortlücke und der Vorliebe desselben Paars **im** Wort.
+
+  | Text | C bei echten Wörtern | C bei Silben als Wörtern |
+  |---|---:|---:|
+  | lat | 0,06 | 0,36 |
+  | ita | 0,02 | 0,27 |
+  | gmh | 0,12 | 0,40 |
+  | ces_old | 0,05 | 0,35 |
+  | bar_early | 0,12 | 0,38 |
+  | ita_north | −0,04 | 0,08 |
+  | pro | 0,37 | 0,48 |
+  | san_verse (Sandhi) | 0,50 | 0,52 |
+  | Timm-Text | 0,08 | – |
+  | **Voynich** (EVA / GLYPH_V1) | **0,48 / 0,45** | |
+  | Voynich A / B (EVA) | 0,56 / 0,41 | |
+
+  - Bei sechs von acht Sprachen liegt C für echte Wortgrenzen bei höchstens 0,12 und für Trennstellen
+    im Wort bei mindestens 0,27. Zwei Ausnahmen: Okzitanisch liegt schon als Wort hoch, Venezianisch
+    als Silbe niedrig. Sanskrit mit Sandhi liegt wie erwartet hoch. Die Eichung ist brauchbar, aber
+    nicht sauber.
+  - Voynich liegt mit 0,41–0,56 im Bereich „Trennstelle im Wort oder Sandhi“, der Timm-Text mit 0,08
+    im Bereich echter Wortgrenzen.
+- **Lesart (explorativ):** Die Lücken in Voynich verhalten sich nicht wie gewöhnliche Wortgrenzen.
+  Die Zeichenregeln des Wortinneren gelten über die Lücke weiter. Ausnahme ist `-y q-`, das im
+  Wortinneren nicht vorkommt und ein eigenes Grenzmuster ist.
+
+## H-231: Die Zeichenregeln des Wortinneren gelten über die Wortlücke weiter (registriert vor der Holdout-Rechnung)
+- **Kennzahl:** C wie oben (`anatomy_leak.leak`, Paare mit erwarteter Häufigkeit ≥ 5 in beiden Lagen).
+- **Vorhersage (Holdout):** C ≥ 0,27 in EVA **und** in GLYPH_V1 (0,27 ist der kleinste Wert der sieben
+  Silben-Texte ohne den Ausreißer; die höchsten Werte gewöhnlicher Wortgrenzen sind 0,12).
+- **Falsifikation:** C < 0,27 in einer der beiden Zeichendefinitionen.
+- **Berichtet:** A und B getrennt; Zahl der Paare (der Holdout ist klein).
+- **Vorbehalt:** Die Eichung hat zwei Ausnahmen (pro, ita_north). Ein Bestehen heißt: Voynichs Lücken
+  ähneln Trennstellen im Wort oder Sandhi-Fugen mehr als gewöhnlichen Wortgrenzen.

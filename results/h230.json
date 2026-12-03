@@ -1,0 +1,121 @@
+{
+ "stems": [
+  "o",
+  "oaiin",
+  "odaiin",
+  "odain",
+  "odar",
+  "ody",
+  "oeedy",
+  "oiin",
+  "okaiin",
+  "okain",
+  "okair",
+  "okal",
+  "okaly",
+  "okam",
+  "okar",
+  "okchdy",
+  "okchedy",
+  "okchey",
+  "okchol",
+  "okchy",
+  "okedy",
+  "okeedy",
+  "okeeey",
+  "okeeo",
+  "okeeody",
+  "okeey",
+  "okeody",
+  "okeol",
+  "okeor",
+  "okey",
+  "okol",
+  "okor",
+  "oky",
+  "ol",
+  "olaiin",
+  "olchedy",
+  "olchey",
+  "olkaiin",
+  "olkain",
+  "olkedy",
+  "olkeedy",
+  "olkeey",
+  "oly",
+  "opchdy",
+  "opchedy",
+  "opchey",
+  "or",
+  "oraiin",
+  "ot",
+  "otaiin",
+  "otain",
+  "otair",
+  "otal",
+  "otam",
+  "otar",
+  "otchdy",
+  "otchedy",
+  "otchey",
+  "otchol",
+  "otchy",
+  "otedy",
+  "oteedy",
+  "oteey",
+  "oteody",
+  "oteol",
+  "otey",
+  "otol",
+  "otor",
+  "oty"
+ ],
+ "holdout": {
+  "None": {
+   "after_y": [
+    486,
+    728
+   ],
+   "after_other": [
+    133,
+    634
+   ],
+   "rate_y": 0.6675824175824175,
+   "rate_other": 0.20977917981072555,
+   "diff": 0.45780323777169196,
+   "stems_tested": 29,
+   "stems_same_direction": 27
+  },
+  "A": {
+   "after_y": [
+    47,
+    106
+   ],
+   "after_other": [
+    32,
+    156
+   ],
+   "rate_y": 0.44339622641509435,
+   "rate_other": 0.20512820512820512,
+   "diff": 0.23826802128688923,
+   "stems_tested": 4,
+   "stems_same_direction": 3
+  },
+  "B": {
+   "after_y": [
+    438,
+    618
+   ],
+   "after_other": [
+    101,
+    464
+   ],
+   "rate_y": 0.7087378640776699,
+   "rate_other": 0.21767241379310345,
+   "diff": 0.4910654502845665,
+   "stems_tested": 22,
+   "stems_same_direction": 21
+  },
+  "H230_holds": true
+ }
+}
