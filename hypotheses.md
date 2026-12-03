@@ -1623,3 +1623,22 @@ moderne Mandarin-Lesungen). Beide nur als Vergleich des Mechanismus.
   - Beides zugleich hat bisher nur die Konstruktion aus H-120/H-162 (Silben einer **mehrsilbigen**
     Sprache als getrennte Wörter): Dort stammen die Wortgrenzen-Abhängigkeiten aus dem Wortinneren
     des Klartexts. Das Kriterium auf allen fünf Kennzahlen besteht aber auch sie nicht.
+
+---
+
+# Iteration 14 (registriert 2026-12-03, vor jeder Berechnung)
+
+## H-190: Die tragenden Voynich-Kennzahlen hängen nicht an der Transliteration ZL
+- **Anlass:** Alle Tests liefen auf ZL (Bericht 5.4). Geprüft wird, ob die Befunde, auf denen die
+  Iterationen 3–13 aufbauen, in zwei unabhängigen Transliterationen bestehen.
+- **Texte:** Takahashi (IT) und Glen Claston (GC, v101 nach EVA umgerechnet), aus
+  `data/lines.parquet`, nur Absatztext, ohne Holdout-Blätter; zum Vergleich ZL aus derselben Quelle
+  und mit derselben Aufbereitung. Einheiten: EVA-Zeichen. Wörter mit nicht umrechenbaren oder
+  unlesbaren Zeichen bleiben im Text, die Zeichen werden als `?` gezählt.
+- **Vorhersage (alle Bedingungen in beiden Transliterationen):**
+  - h2 ≤ 2,40 (unter jedem mehrsilbigen natürlichen Text: Minimum 2,44);
+  - Reihenfolge-Gewinn ≥ 1,30 bit;
+  - Starrheit ≥ 0,15;
+  - B_in ≥ 0,10 und R ≤ 0,30.
+- **Falsifikation:** eine Bedingung in einer der beiden Transliterationen verfehlt.
+- **Berichtet wird zusätzlich:** sd_len, Ø Länge, Wortzahl; die Abweichung von ZL je Kennzahl.
