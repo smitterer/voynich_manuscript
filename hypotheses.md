@@ -1913,3 +1913,54 @@ Voynich auf dieselbe Wortzahl gekürzt.
 - Beschreibend bleibt: Voynich verhält sich in dieser Zerlegung wie Sanskrit (kleiner bedingter
   Anteil) und anders als die vier europäischen Texte. Daraus folgt nichts, solange die Kennzahl
   nicht geeicht ist.
+
+---
+
+# Kurswechsel (2026-12-03): Anatomie vor Kandidaten
+
+Begründung (mit Stephan abgestimmt):
+- Das Kriterium „alle fünf Kennzahlen innerhalb von 3σ“ lehnt praktisch alles ab; Voynichs eigene
+  Teile (Exploration/Holdout, Currier A/B) bestünden es gegeneinander kaum.
+- Die Iterationen 5–17 haben Systeme geraten, statt die gesicherten Auffälligkeiten zu zerlegen.
+- Kennzahlen wurden nicht vorab an bekannten Texten geeicht (H-170, H-221).
+- Ab hier: (1) erst explorative Zerlegung auf dem Explorationsteil, klar als solche markiert;
+  (2) daraus **wenige, konkrete** Hypothesen, die am Holdout bestätigt werden; (3) A und B getrennt
+  berichten; (4) Kennzahlen, die zwischen Sprache und Kopierverfahren unterscheiden sollen, zuerst an
+  natürlichen Texten und am Timm-Text eichen.
+
+## Explorative Anatomie der Wortgrenzen-Abhängigkeit (kein Test; `src/anatomy_boundary.py`, `src/anatomy_q.py`, `results/anatomy_*.json`)
+
+- **Lage in der Zeile ist keine Störgröße:** B_in bleibt bei 0,18, wenn das Nullmodell die Position in
+  der Zeile erhält (gleiche Position, gleiche Seite: 0,182; vom Zeilenende gezählt: 0,182; Zeilen-Null:
+  0,174).
+- **Streng benachbart:** Abstand 1: 0,174; Abstand 2: −0,002; Abstand 3: −0,003.
+- **A und B verschieden stark:** Currier A 0,107, Currier B 0,220. Hand 1: 0,102; Hände 2 und 3: 0,22.
+  Das Muster der Zeichenpaare ist ähnlich (Korrelation der log-Verhältnisse 0,75 über 60 Paare).
+- **Ein Paar trägt den größten Teil:** `-y` gefolgt von `q-` liefert 0,095 von 0,228 bit (Plug-in, GLYPH_V1),
+  die zehn stärksten Paare zusammen 55 %. `q-` wird nach `-l`, `-r`, `-aiin` gemieden.
+- **Gleicher Wortrest, andere Form:** Für 69 Wortstämme, die mit und ohne `q` vorkommen (`okedy`/`qokedy`
+  usw.), steht die `q`-Form nach `-y` in 62,7 % der Fälle (2.132 von 3.402), sonst in 24,6 % (743 von
+  3.025). Bei 39 von 40 Stämmen mit genug Belegen ist die Richtung gleich.
+- **Anteil an B_in:** Ohne das Anfangs-`q` sinkt B_in von 0,173 auf 0,135 (A: 0,107 → 0,094; B: 0,220 →
+  0,170). Unsichere Wortgrenzen (Komma) tragen weitere 0,035 (aus `linebreak_voynich.csv`: 0,138 ohne
+  Komma-Trennung). Paare wie `s`→`aiin` (10,5-fach), `o`→`l`, `r`→`a` sehen nach getrennt
+  geschriebenen Wörtern aus.
+- Nicht an wenigen häufigen Wörtern gebunden: ohne die 20 häufigsten Wörter 0,121; über verschiedene
+  Wortpaare (jedes einmal gezählt) 0,149.
+- Methodischer Hinweis: Die Vergleiche „erstes→erstes“ und „letztes→letztes“ sind mit dem
+  Zeilen-Nullmodell nicht deutbar (beim Mischen trifft ein Wort auf sich selbst).
+
+## H-230: `q-` ist eine vom Vorgängerwort abhängige Variante `o`-anlautender Wörter (registriert vor der Holdout-Rechnung)
+- **Stämme:** die 69 auf dem Explorationsteil bestimmten Wortformen W mit `o`-Anlaut, für die W und
+  `q`+W vorkommen (zusammen ≥ 20 Belege). Die Liste wird nicht mehr geändert.
+- **Kennzahl (Holdout, Absatztext, GLYPH_V1):** Anteil der `q`-Form unter allen Vorkommen dieser
+  Stämme, getrennt danach, ob das Vorgängerwort derselben Zeile auf `y` endet.
+- **Vorhersage:**
+  - gepoolt: Anteil nach `-y` minus Anteil sonst ≥ 0,20;
+  - unter den Stämmen mit mindestens 5 Belegen in beiden Kontexten gehen mindestens 80 % in dieselbe
+    Richtung;
+  - in Currier B allein ebenfalls Differenz ≥ 0,20.
+- **Falsifikation:** eine Bedingung verfehlt. Currier A wird nur berichtet (wenig Material).
+- **Was ein Bestehen bedeutet:** Die Wahl zwischen zwei Wortformen hängt vom Nachbarwort ab. Das kennen
+  Sprachen (Anlautwechsel, Sandhi, „a/an“) und Schreibgewohnheiten gleichermaßen; es ist ein
+  Mechanismus, keine Entscheidung zwischen Sprache und Nicht-Sprache.
