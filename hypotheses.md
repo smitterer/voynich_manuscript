@@ -1865,3 +1865,51 @@ Reihenfolge-Gewinn ≥ 1,2 bit und B_in ≥ 0,144, gemessen wie in H-200 auf den
 - **Falsifikation:** max(a_end, a_start) < 0,5 auf Exploration oder Holdout.
 - **Berichtet wird zusätzlich:** dieselben Größen für ita_north, ita_verse, gmh, lat und für den
   Timm-Text.
+
+## Ergebnisse Iteration 17 (2026-12-03; `src/test_iter17.py`, `results/h220.json`, `results/h221.json`)
+
+### H-220 – falsifiziert (für den veröffentlichten Beispieltext)
+Timm-Text: 10.832 Wörter, 1.200 Zeilen, Seiten zu 29 Zeilen (Parameter der Autoren, MIT-Lizenz).
+Voynich auf dieselbe Wortzahl gekürzt.
+
+| Kennzahl | Timm-Text | Voynich (gleiches N) | Bedingung |
+|---|---:|---:|---|
+| B_in | **0,011** | 0,132 | ≥ 0,101: **verfehlt** |
+| R | nicht bestimmbar (B_in < 0,02) | 0,10 | **verfehlt** |
+| Zeile darüber, Effekt (z) | −0,023 (−8,1) | −0,024 (−8,8) | erfüllt |
+| Ähnlichkeit direkter Nachbarn (z) | −0,017 (−6,9) | −0,008 (−3,2) | nur berichtet |
+| h2 | 2,02 | 2,16 | nur berichtet |
+| Reihenfolge-Gewinn | 1,48 | 1,45 | nur berichtet |
+| Starrheit | 0,167 | 0,185 | nur berichtet |
+| Wortlänge Ø / Streuung | 4,70 / 1,56 | 4,82 / 1,76 | nur berichtet |
+
+- Der Text der Autoren trifft die Ähnlichkeit zur Zeile darüber fast exakt und liegt bei h2,
+  Reihenfolge-Gewinn und Starrheit nahe an Voynich. Das Verfahren arbeitet mit Voynichs Glyphenregeln,
+  diese Nähe ist also zu erwarten.
+- **Ihm fehlt die Wortgrenzen-Abhängigkeit fast vollständig** (0,011 gegen 0,132; die Schwelle liegt
+  bei 0,101). Benachbarte Wörter sind dafür doppelt so ähnlich wie bei Voynich.
+- Damit bestätigt der Originaltext, was H-211 für die eigene Vereinfachung zeigte: Kopieren und
+  Abwandeln erzeugt Ähnlichkeit, aber keine Abhängigkeit zwischen Wortende und nächstem Wortanfang.
+- **Vorbehalt:** ein Beispieltext mit einer Parametrisierung. Das Verfahren hat eine Option
+  `method.canFollow`, die Folgeregeln zwischen Wörtern steuert; mit anderen Einstellungen könnte B_in
+  höher ausfallen. Das ist nicht geprüft.
+
+### H-221 – nicht aussagekräftig (Eichung verfehlt)
+| Text | B_tot | B_end | B_start | a_end | a_start |
+|---|---:|---:|---:|---:|---:|
+| san_verse | 0,702 | 0,187 | 0,065 | 0,27 | 0,09 |
+| lat | 0,049 | 0,043 | 0,033 | 0,88 | 0,66 |
+| ita_north | 0,170 | 0,103 | 0,111 | 0,61 | 0,66 |
+| ita_verse | 0,080 | 0,098 | 0,078 | 1,22 | 0,97 |
+| gmh | 0,067 | 0,067 | 0,037 | 0,99 | 0,55 |
+| Voynich (Exploration) | 0,173 | 0,059 | 0,033 | 0,34 | 0,19 |
+
+- Die Eichbedingung ist verfehlt: Sanskrit, der Text mit echtem Sandhi, hat a_end = 0,27 und liegt
+  **unter** Latein (0,88). Die Kennzahl misst also nicht „Rand-Anpassung“. Nach der registrierten
+  Regel wird H-221 nicht gewertet; der Holdout wurde nicht gerechnet.
+- Vermutete Ursachen (nicht geprüft): Die Anteile vergleichen zwei verschiedene Nullmodelle (Zeile
+  gegen Stammgruppe), deshalb sind Werte über 1 möglich. Und im Sanskrit ändert Sandhi oft mehr als
+  das letzte Zeichen, sodass der „Stamm“ nicht gleich bleibt.
+- Beschreibend bleibt: Voynich verhält sich in dieser Zerlegung wie Sanskrit (kleiner bedingter
+  Anteil) und anders als die vier europäischen Texte. Daraus folgt nichts, solange die Kennzahl
+  nicht geeicht ist.

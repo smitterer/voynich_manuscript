@@ -96,3 +96,5 @@ Prüfsummen, Bereinigungsschritte, Vorbehalte) enthält `corpora/SOURCES.json`. 
   MUFI-Private-Use-Zeichen und ⁊.
 - **Nutzung nur für Forschung.** Die NC- und SA-Lizenzen (ara, gmh, heb) verbieten eine
   kommerzielle Weitergabe.
+
+- `raw/timm/sample/generated_text.txt`: von Timm & Schinner veröffentlichter Beispieltext ihres Selbstzitat-Verfahrens (Repository `TorstenTimm/SelfCitationTextgenerator`, MIT-Lizenz), abgerufen 2026-12-03; nur als Daten verwendet (H-220).

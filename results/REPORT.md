@@ -1,6 +1,6 @@
 # Voynich-Manuskript (Beinecke MS 408) – Abschlussbericht des Analyse-Frameworks
 
-Stand 2026-12-03, nach Iteration 16. Repository `~/dev/voynich`, nur lokal. Alle Zahlen sind reproduzierbar aus
+Stand 2026-12-03, nach Iteration 17. Repository `~/dev/voynich`, nur lokal. Alle Zahlen sind reproduzierbar aus
 `src/`. Die Hypothesen mit ihren Registrierungs-Commits und Ergebnissen stehen in `hypotheses.md`,
 die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `baseline_report.md`.
 
@@ -97,6 +97,12 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
       (0,00), dafür zehnmal zu ähnliche Nachbarn. Voynichs Abhängigkeit hängt an der Wortfolge, nicht
       an gleichförmigen Zeilen.
     - Geschriebenes Ton-Sandhi (H-212): keine Wirkung.
+  - **Iteration 17 – Timms eigener Beispieltext (H-220):** Der von Timm & Schinner veröffentlichte
+    Text trifft die Ähnlichkeit zur Zeile darüber fast exakt (−0,023 gegen −0,024) und liegt bei h2,
+    Reihenfolge-Gewinn und Starrheit nahe an Voynich. Die Wortgrenzen-Abhängigkeit fehlt ihm aber
+    (0,011 gegen 0,132 bei gleicher Wortzahl), und Nachbarwörter sind doppelt so ähnlich. Geprüft ist
+    ein Text mit einer Parametrisierung. Ein Versuch, Rand-Anpassung von Wortwahl zu trennen (H-221),
+    scheiterte an der eigenen Eichung und zählt nicht.
   - **Gesamtbild:** Voynich verbindet strenge Ordnung im Wort (sonst nur Tonsprache in Lautschrift)
     mit Abhängigkeit über die Wortgrenze (sonst nur mehrsilbige Sprachen). Kein getesteter Text und
     keine getestete Notation hat beides.
@@ -142,8 +148,8 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
   - Opus liest blind 19 % Zeichen falsch, gegenüber 1–2 % zwischen menschlichen Transkribenten.
 - **Vergleichskorpora:** acht mittelalterliche Prosatexte, Latein mit Kräuter- und Medizinbezug, dazu
   ein lateinisches Korpus mit echten Handschrift-Abkürzungen. Dazu 15 synthetische Texte.
-- **Hypothesen:** 55 registriert (H-001/002, H-010…017, H-040…044, H-050/051, H-061…067, H-070,
-  H-072, H-073, H-080…083, H-090…092, H-100…102, H-110, H-120, H-130, H-131, H-140, H-150, H-160…162, H-170, H-180, H-190, H-200, H-210…212, R-1, R-2),
+- **Hypothesen:** 57 registriert (H-001/002, H-010…017, H-040…044, H-050/051, H-061…067, H-070,
+  H-072, H-073, H-080…083, H-090…092, H-100…102, H-110, H-120, H-130, H-131, H-140, H-150, H-160…162, H-170, H-180, H-190, H-200, H-210…212, H-220, H-221, R-1, R-2),
   jede vor ihrem Test committet. Ausschluss nur, wenn der Voynich-Wert in **allen 6
   Tokenisierungs- und Komma-Varianten** mehr als 3σ außerhalb der Familienhülle liegt, auf Exploration
   **und** Holdout.
@@ -167,6 +173,7 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
 | Silbenschrift in Slot-Ordnung, Rangzuordnung (11 Klartexte, H-120 P1) | 5 Kennzahlen zugleich, tragend sd_len | bestes 12,6σ | – |
 | Dieselbe mit profil-verträglichen Zonen 4\|7, 4\|8 (H-162 P1) | 5 Kennzahlen zugleich, tragend h2 | bestes 19,5σ | – |
 | Buchstaben in fester Ordnung umgestellt, 3 Regeln × 13 Klartexte (H-210) | h2-Regel, Reihenfolge-Gewinn ≥ 1,2, B_in ≥ 0,144 zugleich | keine Kombination; Gewinn höchstens 1,01 | – |
+| Selbstzitat-Verfahren, veröffentlichter Beispieltext der Autoren (H-220) | B_in ≥ 0,101 bei gleichem N, R ≤ 0,30, Zeile darüber | B_in 0,011; Zeile darüber erfüllt | – (ein Text, eine Parametrisierung) |
 | Kettenverfahren mit Zeilenzustand, eigene einfache Form (H-211) | B_in ≥ 0,144, R ≤ 0,30, Zeile darüber | B_in ≤ 0,008 in allen 18 Läufen | – |
 | Silben als Wörter in eigenen Buchstaben (13 Klartexte, H-200) | h2-Regel, Reihenfolge-Gewinn ≥ 1,2, B_in ≥ 0,144 zugleich | kein Text; Gewinn höchstens 0,70 | – |
 | Zonen P/K/S aus H-120 als Anlaut/Kern/Auslaut (H-160) | Profil in der Hülle von 11 Sprachen | I(K;S) 33,7σ außerhalb | – |
@@ -232,7 +239,9 @@ die Originalverfahren:
    3. breiter streuende Wortlängen als Silbenwörter;
    4. kaum erhöhte Ähnlichkeit direkter Nachbarn.
    Noch ungetestet:
-   - Timms Originalverfahren (statt der eigenen Vereinfachung) gegen die Punkte 2 und 4;
+   - *(teilweise erledigt, H-220)* Timms veröffentlichter Beispieltext verfehlt Punkt 2 und Punkt 4.
+     Offen: das Verfahren mit anderen Einstellungen der Folgeregel (`method.canFollow`); dazu müsste
+     das Java-Programm der Autoren ausgeführt werden;
    - eine Lautschrift mit Positionszeichen für **zwei- bis dreisilbige** Einheiten;
    - ein Verfahren, bei dem das Wortende vom **folgenden** Wort abhängt (Schreiber sieht voraus),
      z. B. Abkürzung oder Endzeichen nach Platz und Nachbar.
