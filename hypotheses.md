@@ -1494,3 +1494,40 @@ Editionsschreibung; erzählende Cantari statt Lauden; Abschnitte sehr lang (320�
     Schauplätze) erzeugt dabei von selbst Ähnlichkeit benachbarter Zeilen. Bei Voynich sind die
     Absätze kurz, das Nullmodell dort also strenger.
   - Fünf Kennzahlen auf Pseudo-Zeilen: max|z| 36,4 (sd_len), wie bei H-120.
+
+---
+
+# Iteration 12 (registriert 2026-12-03, vor jeder Berechnung)
+
+## H-170: Voynich-Wörter häufen sich im Text wie Silben, nicht wie Wörter
+- **Anlass:** Die Lesart „ein Voynich-Wort = eine Silbe“ (H-120, H-161) lässt sich an einer Größe
+  prüfen, die von keiner Zuordnung abhängt: der **Ballung** von Typen im Textverlauf. Inhaltswörter
+  ballen sich dort, wo ihr Thema behandelt wird. Silben verteilen sich gleichmäßiger, weil sie in
+  vielen Wörtern vorkommen. Jede umkehrbare Zuordnung Silbe → Chiffrewort erhält diese Verteilung.
+- **Kennzahl (nach Montemurro & Zanette):**
+  - Der Text aus N Tokens wird in 30 gleich große, aufeinanderfolgende Blöcke geteilt.
+  - Für jeden Typ w mit Häufigkeit ≥ 10: H(w) = Entropie seiner Verteilung über die Blöcke.
+  - ΔI = Σ_w p(w) · [H_gemischt(w) − H(w)], wobei H_gemischt der Mittelwert über 10 zufällige
+    Permutationen aller Tokens ist. p(w) ist der Anteil des Typs an allen gewerteten Tokens.
+  - ΔI ist in bit je Token und 0 für einen thematisch strukturlosen Text.
+- **Texte:**
+  - Voynich: Explorationsteil, EVA, Komma als Wortgrenze, Seiten in Folio-Reihenfolge, N = 28.566.
+  - Sprachen als **Wörter** und als **Silben** (`synth._syllable_parts`, Silbe als Typ), je die
+    ersten N Einheiten. Texte mit Vokalschrift und genug Umfang: lat, ita, pro, gmh, ces_old,
+    bar_early, san_verse, ita_verse (Wörter); für Silben zusätzlich lat_verse, haw, lat_ger_mac,
+    ita_north, ger_form, sofern sie N Silben erreichen.
+- **σ:** Jackknife über die 30 Blöcke (jeweils einen Block weglassen) für den Voynich-Wert.
+- **Vorhersage:** Voynichs ΔI liegt in der Silben-Hülle [min − 3σ, max + 3σ].
+- **Falsifikation:** Voynich liegt außerhalb der Silben-Hülle. Liegt es zugleich in der Wort-Hülle,
+  dann verhalten sich Voynich-Wörter in ihrer Verteilung wie Wörter, und die Silbenlesart ist auf
+  einer nicht eingebauten Größe ausgeschlossen.
+- **Wenn die Vorhersage hält:** Wiederholung auf dem Holdout ist hier nicht sinnvoll, weil der Holdout
+  aus verstreuten Blättern besteht und keinen Textverlauf hat. Stattdessen wird die Robustheit über
+  15 und 60 Blöcke berichtet; gewertet wird nur ein Ergebnis, das bei allen drei Blockzahlen gleich
+  ausfällt. Dasselbe gilt für eine Falsifikation.
+- **Vorbehalte vorab:**
+  - Voynich ist eine Sammlung mehrerer Abschnitte (Kräuter, Sterne, Bäder, Rezepte) und zwei
+    „Sprachen“ (Currier A/B). Das erhöht ΔI gegenüber einem einheitlichen Werk. Deshalb wird
+    zusätzlich **innerhalb** des größten einheitlichen Abschnitts gerechnet (10 Blöcke, Vergleichstexte
+    auf dieselbe Länge gekürzt); dieser Teil ist nur berichtet.
+  - Die Seitenreihenfolge ist durch Fehlbindung gestört (H-001). Das senkt ΔI eher, als es zu heben.
