@@ -1642,3 +1642,43 @@ moderne Mandarin-Lesungen). Beide nur als Vergleich des Mechanismus.
   - B_in ≥ 0,10 und R ≤ 0,30.
 - **Falsifikation:** eine Bedingung in einer der beiden Transliterationen verfehlt.
 - **Berichtet wird zusätzlich:** sd_len, Ø Länge, Wortzahl; die Abweichung von ZL je Kennzahl.
+
+## Ergebnis H-190 (2026-12-03; `src/test_translit.py`, `results/h190.json`) – Vorhersage hält
+| Transliteration | Wörter | h2 | Reihenfolge-Gewinn | Starrheit | sd_len | Ø Länge | B_in | R |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| ZL (Referenz) | 28.734 | 2,108 | 1,521 | 0,186 | 1,80 | 5,02 | 0,174 | 0,067 |
+| IT (Takahashi) | 28.229 | 2,107 | 1,525 | 0,186 | 1,71 | 5,10 | 0,159 | 0,047 |
+| GC (Claston) | 30.059 | 2,117 | 1,483 | 0,187 | 1,82 | 4,79 | 0,207 | 0,045 |
+
+- Alle Bedingungen sind in beiden Transliterationen erfüllt. h2, Reihenfolge-Gewinn und Starrheit
+  weichen um höchstens 0,04 bit bzw. 0,001 von ZL ab.
+- **Empfindlich ist B_in:** 0,159 (IT) bis 0,207 (GC). Die Transkribenten setzen Wortgrenzen
+  verschieden, und B_in hängt daran. Diese Spanne ist größer als das Bootstrap-σ von 0,0097.
+- **Folge für frühere Grenzfälle:** Die Schwelle 0,144 stammt aus ZL. Die „knapp falsifizierten“
+  Vorhersagen H-130 P2 (0,142) und H-150 (0,138) lägen gegen IT innerhalb von 3σ. Sie bleiben nach
+  der registrierten Regel falsifiziert, sind aber von der Wahl der Transliteration nicht zu trennen.
+  Für B_in ist die Transliterations-Unsicherheit die größere Fehlerquelle als die Stichprobe.
+
+---
+
+# Iteration 15 (registriert 2026-12-03, vor jeder Berechnung)
+
+## H-200: Silben einer mehrsilbigen Sprache als getrennte Wörter, in ihren eigenen Buchstaben
+- **Anlass:** H-180 zeigt: strenge Ordnung im Wort und niedriges h2 entstehen, wenn jede Silbe ein
+  geschriebenes Wort ist. H-120 zeigt: Die Wortgrenzen-Abhängigkeit entsteht, wenn diese Silben aus
+  mehrsilbigen Wörtern stammen. H-120 übernahm aber Voynichs Zeichenfolgen. Hier wird dasselbe
+  **ohne jede Voynich-Zutat** geprüft: Der Klartext wird nur an den Silbengrenzen getrennt, die
+  Buchstaben bleiben. Alle Kennzahlen sind unter Umbenennung invariant; es gibt keine Tabelle und
+  keinen freien Parameter außer der Silbenregel.
+- **Verfahren:** Jede Silbe (`synth._syllable_parts`) wird ein Wort aus ihren Buchstaben.
+  Pseudo-Zeilen wie bisher; die ersten 28.566 Silbenwörter.
+- **Klartexte:** lat, ita, pro, gmh, ces_old, lat_verse, haw, lat_ger_mac, ita_north, bar_early,
+  san_verse, ita_verse, ger_form.
+- **Vorhersage:** Mindestens ein Text erfüllt zugleich
+  - h2 nicht ausgeschlossen nach der Regel von H-010 (Voynich nicht in allen 6 Varianten mehr als
+    3σ darunter),
+  - Reihenfolge-Gewinn ≥ 1,2 bit,
+  - B_in ≥ 0,144.
+- **Falsifikation:** kein Text erfüllt alle drei.
+- **Wenn die Vorhersage hält:** h2-Regel und B_in-Schwelle gegen den Holdout.
+- **Berichtet wird zusätzlich:** Starrheit, sd_len, Ø Länge, die fünf z-Werte gegen den Voynich-Punkt.
