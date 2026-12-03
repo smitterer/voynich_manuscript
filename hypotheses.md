@@ -1375,3 +1375,45 @@ API-Äquivalent). Registrierung, Holdout-Regel und Commits gelten unverändert.
 - **Freiheitsgrade:** Zoneneinteilung (fest, aus H-120), Silbenregel (fest), 6 Zuordnungen,
   11 Sprachen als Hülle. Eine Hülle über 11 Sprachen ist großzügig; ein Ausschluss ist deshalb
   aussagekräftiger als ein Bestehen.
+
+## Ergebnis H-160 (2026-12-03; `src/test_zones.py`, `results/h160.json`) – falsifiziert
+- Für **keine** der 6 Zuordnungen liegt Voynich in der Hülle der 11 Sprachen. Die Holdout-Prüfung
+  entfällt deshalb.
+- Natürliche Zuordnung (P = Anlaut, K = Kern, S = Auslaut), Voynich gegen Hülle:
+
+  | Größe | Voynich | Sprachen (min–max) | Abstand |
+  |---|---:|---:|---:|
+  | H(P) | 5,04 | 2,98–4,84 | 7,2σ |
+  | H(K) | 3,61 | 2,73–3,52 | 2,8σ |
+  | H(S) | 2,88 | 0,00–4,32 | innerhalb |
+  | I(P;K) | 0,77 | 0,24–0,81 | innerhalb |
+  | **I(K;S)** | **1,20** | 0,00–0,83 | **33,7σ** |
+  | I(P;S) | 0,40 | 0,00–0,88 | innerhalb |
+  | I(S; nächstes P) | 0,19 | 0,00–0,62 | innerhalb |
+
+- Die anderen Zuordnungen scheitern noch deutlicher (schlechteste Größe 29–54σ).
+- **Woran es liegt:** Zone K und Zone S hängen in Voynich mit 1,20 bit zusammen. Das ist weit mehr, als
+  Kern und Auslaut einer Silbe in irgendeiner der Sprachen zusammenhängen (höchstens 0,83, im
+  Mittelhochdeutschen). Außerdem ist Zone K in 15,5 % der Wörter leer; ein Silbenkern fehlt in
+  Sprachen praktisch nie (0–2,8 %).
+- **Folge:** Die Lesart aus H-120 – ein Voynich-Wort ist eine Silbe aus Anlaut · Kern · Auslaut in
+  dieser Zoneneinteilung – ist für Sprachen dieses Typs ausgeschlossen. Die Treffer von H-120 bei h2
+  und Reihenfolge-Gewinn kamen aus den übernommenen Inventaren, wie dort als Vorbehalt notiert.
+- Bemerkenswert: I(S; nächstes P) liegt mit 0,19 **innerhalb** der Sprachen-Hülle, am unteren Rand.
+  Die Wortgrenzen-Abhängigkeit ist für Silbenfolgen eher schwach als stark.
+- Anmerkung: ita_north hat nur 23.431 Silben statt N = 23.568.
+
+## H-161: Irgendeine Dreiteilung der Slot-Folge verhält sich wie Silbenteile (registriert nach H-160, vor der Berechnung)
+- **Anlass:** Die Zonengrenzen von H-120/H-160 (nach Slot 5 und Slot 9) waren eine feste Wahl. Der
+  Ausschluss könnte an dieser Wahl hängen.
+- **Verfahren:** Alle 55 Dreiteilungen der 12 Slots durch zwei Schnitte (nach Slot a und Slot b,
+  1 ≤ a < b ≤ 11). Für jede Teilung das Profil aus H-160 und der Vergleich mit der Sprachen-Hülle
+  unter allen 6 Zuordnungen. Sprachen-Profile und σ-Verfahren wie H-160; σ je Teilung aus 30
+  Bootstraps.
+- **Vorhersage:** Mindestens eine Teilung ist unter mindestens einer Zuordnung verträglich (alle
+  7 Größen innerhalb der Hülle ± 3σ).
+- **Falsifikation:** keine der 330 Kombinationen. Dann ist „Voynich-Wort = eine Silbe, in
+  Slot-Reihenfolge geschrieben“ unabhängig von der Zonenwahl ausgeschlossen (für Sprachen dieses Typs).
+- **Wenn die Vorhersage hält:** jede verträgliche Kombination auf dem Holdout wiederholen; gewertet
+  wird nur, was dort ebenfalls verträglich ist. Bei 330 Versuchen ist ein Zufallstreffer auf der
+  Exploration möglich.
