@@ -2025,3 +2025,30 @@ Begründung (mit Stephan abgestimmt):
 - **Berichtet:** A und B getrennt; Zahl der Paare (der Holdout ist klein).
 - **Vorbehalt:** Die Eichung hat zwei Ausnahmen (pro, ita_north). Ein Bestehen heißt: Voynichs Lücken
   ähneln Trennstellen im Wort oder Sandhi-Fugen mehr als gewöhnlichen Wortgrenzen.
+
+## Ergebnis H-231 (2026-12-03; `src/test_h231.py`, `results/h231.json`) – Vorhersage hält auf dem Holdout
+| Teil | C (EVA) | C (GLYPH_V1) | Paare |
+|---|---:|---:|---:|
+| Holdout gesamt | 0,50 | 0,44 | 48 / 47 |
+| Holdout, Currier A | 0,49 | 0,52 | 22 |
+| Holdout, Currier B | 0,56 | 0,44 | 35 / 33 |
+| Exploration (Fundstelle) | 0,48 | 0,45 | 80 / 101 |
+
+- C liegt in beiden Zeichendefinitionen und in beiden Currier-Sprachen deutlich über 0,27.
+- **Befund:** Die Vorlieben von Zeichenpaaren über die Wortlücke folgen den Vorlieben im Wortinneren.
+  Voynichs Lücken verhalten sich wie Trennstellen innerhalb größerer Einheiten oder wie Sandhi-Fugen,
+  nicht wie gewöhnliche Wortgrenzen (dort C ≤ 0,12 bei sechs von acht Sprachen) und nicht wie im
+  Timm-Text (0,08).
+
+## Zwischenstand nach dem Kurswechsel
+- Die Wortgrenzen-Abhängigkeit (B_in 0,17), auf der die Iterationen 3–17 aufbauten, besteht aus
+  mindestens drei Teilen:
+  1. der Wahl der `q`-Form nach `-y` (bestätigt, H-230; etwa 0,04 von 0,17);
+  2. unsicheren Wortgrenzen der Transliteration (etwa 0,035);
+  3. Zeichenregeln des Wortinneren, die über die Lücke weitergelten (bestätigt, H-231).
+- Beide bestätigten Muster fehlen im veröffentlichten Text des Kopierverfahrens.
+- **Folge für frühere Arbeit:** Die Vergleiche mit Sprachen über die Summenzahl B_in (H-070 bis H-200)
+  haben verschiedene Erscheinungen zusammengeworfen. Dass Sanskrit und Silbentrennung hohe Werte
+  zeigten, passt zu Punkt 3; die `q`-Wahl ist etwas Eigenes.
+- **Offen:** ob die Lücken überhaupt Wortgrenzen sind. Wenn nicht, sind alle wortbezogenen Kennzahlen
+  (Wortlängen, Wortballung, Label-Vergleiche) neu zu bewerten.

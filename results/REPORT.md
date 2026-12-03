@@ -1,10 +1,25 @@
 # Voynich-Manuskript (Beinecke MS 408) – Abschlussbericht des Analyse-Frameworks
 
-Stand 2026-12-03, nach Iteration 17. Repository `~/dev/voynich`, nur lokal. Alle Zahlen sind reproduzierbar aus
+Stand 2026-12-03, nach Iteration 17 und dem Kurswechsel „Anatomie vor Kandidaten“. Repository `~/dev/voynich`, nur lokal. Alle Zahlen sind reproduzierbar aus
 `src/`. Die Hypothesen mit ihren Registrierungs-Commits und Ergebnissen stehen in `hypotheses.md`,
 die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `baseline_report.md`.
 
 ## Kurzfassung
+
+- **Neu (Kurswechsel, 2026-12-03) – zwei am Holdout bestätigte Befunde aus der Zerlegung der
+  Wortgrenzen-Abhängigkeit:**
+  - **Die `q`-Form hängt vom Vorgängerwort ab (H-230).** Bei gleichem Wortrest (`okedy`/`qokedy` usw.,
+    69 Stämme) steht die `q`-Form nach einem Wort auf `-y` in 67 % der Fälle, sonst in 21 % (Holdout;
+    27 von 29 Stämmen gleichgerichtet; Currier B 71 % gegen 22 %, A 44 % gegen 21 %).
+  - **Die Zeichenregeln des Wortinneren gelten über die Wortlücke weiter (H-231).** Die Kennzahl C
+    liegt auf dem Holdout bei 0,44–0,50; gewöhnliche Wortgrenzen liegen bei ≤ 0,12, Trennstellen im
+    Wort und Sandhi-Fugen bei 0,27–0,52.
+  - Beide Muster fehlen im veröffentlichten Text von Timm & Schinners Kopierverfahren.
+  - Die Summenzahl B_in = 0,17, mit der die Iterationen 3–17 arbeiteten, mischt diese Erscheinungen
+    mit unsicheren Wortgrenzen der Transliteration. Offen ist, ob Voynichs Lücken überhaupt
+    Wortgrenzen sind.
+  - Das frühere Kriterium „alle fünf Kennzahlen innerhalb von 3σ“ wird nicht mehr verwendet: Es lehnt
+    auch Voynichs eigene Teile gegeneinander ab.
 
 - **Ausgeschlossen**, bestätigt auf Exploration und Holdout:
   - ein natürlicher Text in einer der acht geprüften mittelalterlichen Sprachen, buchstabenweise notiert
@@ -148,8 +163,8 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
   - Opus liest blind 19 % Zeichen falsch, gegenüber 1–2 % zwischen menschlichen Transkribenten.
 - **Vergleichskorpora:** acht mittelalterliche Prosatexte, Latein mit Kräuter- und Medizinbezug, dazu
   ein lateinisches Korpus mit echten Handschrift-Abkürzungen. Dazu 15 synthetische Texte.
-- **Hypothesen:** 57 registriert (H-001/002, H-010…017, H-040…044, H-050/051, H-061…067, H-070,
-  H-072, H-073, H-080…083, H-090…092, H-100…102, H-110, H-120, H-130, H-131, H-140, H-150, H-160…162, H-170, H-180, H-190, H-200, H-210…212, H-220, H-221, R-1, R-2),
+- **Hypothesen:** 59 registriert (H-001/002, H-010…017, H-040…044, H-050/051, H-061…067, H-070,
+  H-072, H-073, H-080…083, H-090…092, H-100…102, H-110, H-120, H-130, H-131, H-140, H-150, H-160…162, H-170, H-180, H-190, H-200, H-210…212, H-220, H-221, H-230, H-231, R-1, R-2),
   jede vor ihrem Test committet. Ausschluss nur, wenn der Voynich-Wert in **allen 6
   Tokenisierungs- und Komma-Varianten** mehr als 3σ außerhalb der Familienhülle liegt, auf Exploration
   **und** Holdout.

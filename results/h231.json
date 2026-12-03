@@ -1,0 +1,33 @@
+{
+ "eva|None": {
+  "C": 0.4962009359075811,
+  "pairs": 48,
+  "cross_pairs": 4055
+ },
+ "eva|A": {
+  "C": 0.48639326059216365,
+  "pairs": 22,
+  "cross_pairs": 1343
+ },
+ "eva|B": {
+  "C": 0.5604362633722226,
+  "pairs": 35,
+  "cross_pairs": 2641
+ },
+ "glyph|None": {
+  "C": 0.44169363083051166,
+  "pairs": 47,
+  "cross_pairs": 4055
+ },
+ "glyph|A": {
+  "C": 0.5227590153766403,
+  "pairs": 22,
+  "cross_pairs": 1343
+ },
+ "glyph|B": {
+  "C": 0.4376334743174453,
+  "pairs": 33,
+  "cross_pairs": 2641
+ },
+ "H231_holds": true
+}
