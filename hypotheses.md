@@ -2216,3 +2216,26 @@ Alle Texte auf 6.297 Wörter gekürzt.
   Lücken trennen keine festen lexikalischen Einheiten nach Art natürlicher Texte.
 - Offen bleibt die Ursache: unzuverlässige Trennung oder ein Wortschatz, in dem Teile frei
   zusammentreten (der Timm-Text zeigt, dass Letzteres dieselbe Kennzahl erzeugt).
+
+---
+
+## H-241: Die schwankenden Lücken stehen wirklich auf der Seite (registriert vor der Berechnung)
+- **Verworfen vor der Rechnung:** die zunächst geplante Prüfung über Lage in der Zeile und Schreiber.
+  Wortformen hängen in Voynich ohnehin von der Lage ab (H-065); beide Erklärungen der
+  Lücken-Instabilität sagten deshalb eine Lageabhängigkeit vorher. Die Messung hätte nichts entschieden.
+- **Stattdessen:** Drei Erklärungen der Instabilität (H-240) sind zu trennen:
+  (a) die Lücken sind auf der Seite uneindeutig, und die Schwankung entsteht beim Transkribieren;
+  (b) der Schreiber hat wirklich einmal mit und einmal ohne Lücke geschrieben.
+  Unter (a) müssten unabhängige Transkribenten genau an den schwankenden Fugen uneinig sein.
+- **Daten:** ZL als Bezug, Takahashi (IT) und Claston (GC) als unabhängige Lesungen; Absatztext,
+  zeichenweise ausgerichtet wie in `src/concordance.py`; nur Fugen, deren beide Nachbarzeichen in
+  beiden Lesungen gleich ausgerichtet sind.
+- **Fugenklassen** (aus ZL, Explorationsteil, EVA-Zeichenpaar x|y mit mindestens 50 Vorkommen):
+  „fast immer Lücke“ (Lückenrate ≥ 0,9), „wahlweise“ (0,1–0,9), „fast nie“ (< 0,1).
+- **Kennzahlen:** für die wahlweisen Fugen
+  - E1: Anteil der sicheren ZL-Lücken (`.`), an denen auch die andere Lesung eine Lücke hat;
+  - E2: Anteil der ZL-Fugen ohne Lücke, an denen auch die andere Lesung keine hat.
+- **Vorhersage (Erklärung b):** E1 ≥ 0,85 und E2 ≥ 0,90, für IT und für GC, auf Exploration und Holdout.
+- **Falsifikation:** eine der acht Zahlen darunter. Dann trägt Transkriptionsunsicherheit wesentlich
+  zur Instabilität bei.
+- **Berichtet:** dieselben Anteile für die anderen Klassen und für die unsicheren ZL-Lücken (`,`).
