@@ -1,6 +1,6 @@
 # Voynich-Manuskript (Beinecke MS 408) – Abschlussbericht des Analyse-Frameworks
 
-Stand 2026-12-02, nach Iteration 9. Repository `~/dev/voynich`, nur lokal. Alle Zahlen sind reproduzierbar aus
+Stand 2026-12-03, nach Iteration 10. Repository `~/dev/voynich`, nur lokal. Alle Zahlen sind reproduzierbar aus
 `src/`. Die Hypothesen mit ihren Registrierungs-Commits und Ergebnissen stehen in `hypotheses.md`,
 die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `baseline_report.md`.
 
@@ -67,6 +67,12 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
   - **Stand:** Formelhafter Verstext in einer Silbenschrift mit fester Zeichenreihenfolge ist mit vier
     Voynich-Befunden zugleich verträglich. Wortlängen, Starrheit und Label-Grammatik passen nicht
     oder sind ungeprüft. Eine Zuordnung Laut → Zeichen gibt es nicht.
+- **Iteration 10 (europäischer Formeltext, H-140):**
+  - Ein deutscher Verstext von 1471 (Liederbuch der Hätzlerin) zeigt in der Slot-Silbenschrift die
+    Ähnlichkeit zur Zeile darüber (z = −5,6) bei einem Voynich-ähnlichen Anteil identischer Wörter
+    (7,5 % gegen 6,6 %). Der Befund ist also nicht an Sanskrit gebunden.
+  - Seine Wortgrenzen-Abhängigkeit ist aber schwach (0,03 gegen 0,17), der Effekt nur ein Drittel so
+    groß. Kein europäischer Text zeigt bisher alle Bausteine zugleich.
 - **Nicht ausgeschlossen:**
   - eine **unbekannte Sprache mit kleinem Lautinventar, in Vers- oder Eintragsform**, buchstaben- oder
     lautweise notiert. Kein getesteter Text trifft aber alle Kennzahlen zugleich; die Positionsstarrheit
@@ -109,8 +115,8 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
   - Opus liest blind 19 % Zeichen falsch, gegenüber 1–2 % zwischen menschlichen Transkribenten.
 - **Vergleichskorpora:** acht mittelalterliche Prosatexte, Latein mit Kräuter- und Medizinbezug, dazu
   ein lateinisches Korpus mit echten Handschrift-Abkürzungen. Dazu 15 synthetische Texte.
-- **Hypothesen:** 43 registriert (H-001/002, H-010…017, H-040…044, H-050/051, H-061…067, H-070,
-  H-072, H-073, H-080…083, H-090…092, H-100…102, H-110, H-120, H-130, H-131, R-1, R-2),
+- **Hypothesen:** 44 registriert (H-001/002, H-010…017, H-040…044, H-050/051, H-061…067, H-070,
+  H-072, H-073, H-080…083, H-090…092, H-100…102, H-110, H-120, H-130, H-131, H-140, R-1, R-2),
   jede vor ihrem Test committet. Ausschluss nur, wenn der Voynich-Wert in **allen 6
   Tokenisierungs- und Komma-Varianten** mehr als 3σ außerhalb der Familienhülle liegt, auf Exploration
   **und** Holdout.
@@ -199,8 +205,9 @@ die Originalverfahren:
    *(Iteration 9, H-130/H-131)* Zeilengebundenheit und Ähnlichkeit zur Zeile darüber sind mit
    formelhaftem Verstext verträglich. **Nächste Schritte:**
    - Label-Grammatik (H-040) am selben Bauplan prüfen;
-   - einen europäischen formelhaften Text des 15. Jh. beschaffen (Litanei, Segen, Rezeptformeln),
-     statt Sanskrit;
+   - *(erledigt, H-140)* europäischer Formeltext: deutsche Reimverse zeigen die Zeile-darüber-
+     Ähnlichkeit, aber kaum Wortgrenzen-Abhängigkeit. Offen: **italienische Reimverse des 14./15. Jh.**
+     (vokalische Auslaute plus Reim), die beides verbinden könnten;
    - eine Wortlängen-Regel nur testen, wenn sie ohne freie Stellgröße auskommt.
 6. **F-05 und F-06** (Fable): Wortfolge-Asymmetrie gegen Vergleichskorpora und Zeilenumbruch ohne
    Wortumbruch-Logik, kalibriert an echten Handschriftzeilen.
@@ -291,5 +298,6 @@ mit großen Abständen (h2, Längenstreuung) und Strukturbefunde mit z > 5 auf d
 | Iteration 7 (H-110) | lokal | – | – |
 | Iteration 8 (H-120) | lokal | – | – |
 | Iteration 9 (H-130, H-131) | lokal | – | – |
+| Korpusbeschaffung Iteration 10 (2 Texte) | Opus 5.5 (Subagent) | 0,2 Mio. | ca. 2–3 US-$ |
 
 Rechenläufe (Permutationen, Bootstraps) liefen lokal.

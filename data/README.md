@@ -76,6 +76,8 @@ Prüfsummen, Bereinigungsschritte, Vorbehalte) enthält `corpora/SOURCES.json`. 
 | ita_north | *Libro per cuoco*, altvenezianisch (Frati 1899, Gloning) | spätes 14./15. Jh. | 13.215 | Text gemeinfrei; Digitalfassung nur nicht-kommerziell |
 | bar_early | Hans Schiltberger, *Reisebuch* (Langmantel 1885, de.wikisource) | um 1427–30 | 37.297 | Text gemeinfrei; Transkription CC BY-SA |
 | san_verse | *Mahābhārata*, Bhīṣmaparvan (mit Bhagavadgītā), Pune-Edition, GRETIL IAST, Halbvers je Zeile | 3. Jh. v.–4. Jh. n. Chr. | 62.876 | E-Text © BORI 1999, nur Forschung |
+| lat_form | *Psalterium majus B. M. V.* (la.wikisource), ein Vers je Zeile | 13. Jh. | 9.405 | Text gemeinfrei; Transkription CC BY-SA |
+| ger_form | Liederbuch der Clara Hätzlerin, Auswahl (Haltaus 1840, Bibl. Augustana), ein Vers je Zeile | Augsburg 1471 | 15.503 | Text gemeinfrei; Transkription nur nicht-kommerziell |
 
 **Vorbehalte:**
 - Italienisch und Okzitanisch sind Übersetzungen aus dem Französischen.

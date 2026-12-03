@@ -1293,3 +1293,37 @@ zeigt.
   starker Effekt dort zeigt Verträglichkeit mit einer Textsorte, nicht mehr. Die Wiederholungsrate
   identischer Wörter wird deshalb mitberichtet und mit Voynich verglichen (Voynich-Wert aus dem
   Explorationsteil).
+
+## Ergebnisse Iteration 10 (2026-12-03; `src/test_form.py`, `results/h140.json`)
+
+**Korpora und Abweichungen** (vor der Berechnung bekannt, Details in `data/corpora/SOURCES.json`):
+- `lat_form`: *Psalterium majus B. M. V.* (Bonaventura zugeschrieben), 13. Jh. statt 14.–15. Jh.,
+  Herkunft ungesichert; Gebetsverse in Psalterform, keine Litanei. 9.405 Wörter, 804 Zeilen,
+  150 Abschnitte zu 5–6 Zeilen.
+- `ger_form`: Liederbuch der Clara Hätzlerin (Augsburg 1471, Auswahl der Bibliotheca Augustana),
+  Lieder, Reimpaarreden und Spruchlisten statt Segen. 15.503 Wörter, 2.912 Verse, 74 Abschnitte.
+
+### H-140 – Vorhersage hält (über `ger_form`), mit deutlichen Einschränkungen
+| Text | Fassung | B_in | R | Zeile darüber: Effekt | z | identische Wörter zur Zeile darüber |
+|---|---|---:|---:|---:|---:|---:|
+| ger_form | Klartext | 0,035 | 0,28 | −0,011 | −4,8 | 6,2 % |
+| ger_form | Slot-Silbenschrift T1 | 0,034 | 0,24 | −0,008 | −5,6 | 7,5 % |
+| lat_form | Klartext | 0,039 | (B_lb negativ) | −0,021 | −3,1 | 11,4 % |
+| lat_form | Slot-Silbenschrift T1 | 0,054 | 0,00 | −0,007 | −1,5 | 19,1 % |
+| Voynich | | 0,173 | 0,063 | −0,022 (Holdout) | −4,8 | 6,6 % |
+
+- **ger_form erfüllt beide Bedingungen** (R ≤ 0,30 bei B_in ≥ 0,02; z ≤ −3). Die Ähnlichkeit zur
+  Zeile darüber ist damit nicht an Sanskrit gebunden. Sie tritt auch in einem deutschen
+  Verstext von 1471 aus Augsburg auf, vermutlich über den Paarreim (nicht getrennt geprüft).
+- Der Anteil identischer Wörter zur Zeile darüber liegt bei ger_form (6,2–7,5 %) nahe am
+  Voynich-Wert (6,6 %). Der Effekt beruht dort also nicht auf litaneiartiger Wortwiederholung.
+- **Einschränkungen:**
+  - Die Wortgrenzen-Abhängigkeit ist bei beiden Texten schwach (0,03–0,05 gegen 0,17). Mit so
+    kleinem B_in ist R = 0,24 wenig aussagekräftig und weit von Voynichs 0,06 entfernt.
+  - Der Effekt zur Zeile darüber ist bei ger_form nur ein Drittel so groß wie bei Voynich.
+  - lat_form ist für die Zeile-darüber-Prüfung **nicht aussagekräftig**: Nur 4 der 150 Abschnitte
+    sind lang genug für die Metrik.
+  - Fünf Kennzahlen auf Pseudo-Zeilen (T1): ger_form max|z| 14,2 (B_in), lat_form 28,1 (sd_len).
+- **Lesart:** Kein einzelner europäischer Text zeigt alles zugleich. Die Bausteine verteilen sich:
+  Zeile-darüber-Ähnlichkeit bei Reimversen (ger_form), Wortgrenzen-Abhängigkeit in Voynich-Stärke bei
+  vokalisch auslautenden Sprachen (ita, ita_north), beides zusammen bisher nur bei Sanskrit.
