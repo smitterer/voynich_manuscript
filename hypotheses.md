@@ -1261,3 +1261,35 @@ wäre Anpassung an sd_len, kein Test.
   als Vergleich des Mechanismus. Der Befund lautet: **Die Voynich-Signaturen sind mit formelhaftem
   Verstext in einer Silbenschrift mit fester Zeichenreihenfolge verträglich.** Ein Beleg dafür, dass
   es so ist, ist das nicht.
+
+---
+
+# Iteration 10 (registriert 2026-12-03, vor Beschaffung der Korpora und vor jeder Berechnung)
+
+**Anlass:** H-131 hält bisher nur für Sanskrit-Epik. Geprüft wird, ob ein **europäischer formelhafter
+Text** aus dem zeitlichen und räumlichen Umfeld der Handschrift dieselben nicht eingebauten Befunde
+zeigt.
+
+## H-140: Europäischer formelhafter Text in Slot-Silbenschrift zeigt Zeilengebundenheit und Ähnlichkeit zur Zeile darüber
+- **Korpora** (neu zu beschaffen, je mindestens 8.000 Wörter, möglichst 14.–15. Jh., Latein oder
+  Volkssprache aus dem Raum Süddeutschland / Alpen / Norditalien):
+  - `lat_form`: lateinischer formelhafter Text mit einer Einheit je Zeile (Litanei, Benediktionen,
+    Segens- oder Beschwörungsformeln, Hymnen- oder Sequenzverse);
+  - `ger_form`: deutscher formelhafter Text mit einer Einheit je Zeile (Segen, Reimgebete,
+    gereimte Rezepte oder Merkverse).
+  - Eine Zeile ist die Einheit, die die Edition setzt (Vers, Anrufung, Eintrag). Abschnitte der
+    Edition bilden die Seiten; gibt es keine, Blöcke zu 30 Zeilen.
+  - Fortlaufende Prosa, die erst künstlich umbrochen werden müsste, ist nicht zulässig.
+- **Verfahren:** `synth.slot_syllabary`, T1, wie H-130; dazu der Klartext in Buchstaben.
+- **Kennzahlen:**
+  - R = B_lb / B_in (wie H-130);
+  - Ähnlichkeit zur Zeile darüber, D = 1 (wie H-131, 50 Permutationen, höchstens 3.000 Zeilen).
+- **Vorhersage:** Mindestens ein Text zeigt in der Silbenschrift **zugleich** R ≤ 0,30 (bei
+  B_in ≥ 0,02) und einen Zeile-darüber-Effekt mit z ≤ −3.
+- **Falsifikation:** kein Text erfüllt beides.
+- **Berichtet wird zusätzlich:** B_in gegen die Schwelle 0,144; die fünf Kennzahlen aus H-120 auf
+  Pseudo-Zeilen; dieselben Größen für den Klartext.
+- **Vorbehalt vorab:** Litaneien wiederholen ganze Wörter von Zeile zu Zeile („ora pro nobis“). Ein
+  starker Effekt dort zeigt Verträglichkeit mit einer Textsorte, nicht mehr. Die Wiederholungsrate
+  identischer Wörter wird deshalb mitberichtet und mit Voynich verglichen (Voynich-Wert aus dem
+  Explorationsteil).
