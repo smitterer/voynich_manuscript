@@ -12,7 +12,8 @@ set -eu
 WORK="$1"; REMOTE="$2"
 SRC="$(cd "$(dirname "$0")/.." && pwd)"
 rm -rf "$WORK"; git clone -q --no-local "$SRC" "$WORK"; cd "$WORK"
-printf '%s\n' '.==>.' '~==>~' > ../replace.txt
+printf '%s\n' '.==>.' '~==>~' \
+  "regex:/private/tmp/claude-[0-9]+/[^/'\"]+/[^/'\"]+/scratchpad==>/tmp/scratchpad" > ../replace.txt
 uvx git-filter-repo --force \
   --invert-paths --path data/raw --path-glob 'data/corpora/*.txt' --path-glob 'data/corpora/*_pages.tsv' \
   --replace-text ../replace.txt \
