@@ -1,6 +1,6 @@
 # Voynich-Manuskript (Beinecke MS 408) – Abschlussbericht des Analyse-Frameworks
 
-Stand 2026-12-03, nach Iteration 10. Repository `~/dev/voynich`, nur lokal. Alle Zahlen sind reproduzierbar aus
+Stand 2026-12-03, nach Iteration 15. Repository `~/dev/voynich`, nur lokal. Alle Zahlen sind reproduzierbar aus
 `src/`. Die Hypothesen mit ihren Registrierungs-Commits und Ergebnissen stehen in `hypotheses.md`,
 die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `baseline_report.md`.
 
@@ -73,6 +73,26 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
     (7,5 % gegen 6,6 %). Der Befund ist also nicht an Sanskrit gebunden.
   - Seine Wortgrenzen-Abhängigkeit ist aber schwach (0,03 gegen 0,17), der Effekt nur ein Drittel so
     groß. Kein europäischer Text zeigt bisher alle Bausteine zugleich.
+- **Iterationen 11–15 (selbstständig, 2026-12-03):**
+  - **Robustheit (H-190):** h2, Reihenfolge-Gewinn, Starrheit und Zeilengebundenheit bestehen auf zwei
+    weiteren Transliterationen (Takahashi, Claston). Nur die Wortgrenzen-Abhängigkeit schwankt
+    (0,159–0,207), weil sie an den Wortgrenzen der Transkribenten hängt. Knappe Fehlschläge an der
+    Schwelle 0,144 (H-130 P2, H-150) sind davon nicht zu trennen.
+  - **Einsilbige Tonsprache in Lautschrift (H-180):** Mandarin in Pinyin erreicht Voynichs h2 (2,17)
+    und übertrifft den Reihenfolge-Gewinn (1,72), ohne Chiffre. H-010 gilt für diesen Sprachtyp nicht.
+    Es fehlt aber jede Wortgrenzen-Abhängigkeit (0,003), und die Wortlängen sind zu einheitlich.
+  - **Silben mehrsilbiger Sprachen als Wörter, ohne Voynich-Zutat (H-200):** starke
+    Wortgrenzen-Abhängigkeit (0,2–0,7), aber keine Ordnung im Wort (Gewinn 0,4–0,7). Damit ist
+    belegt, dass die Treffer von H-120 bei h2 und Reihenfolge aus den übernommenen Zeichenfolgen kamen.
+  - **Zonenprofil ohne Zuordnung (H-160/H-161):** Die Zonen aus H-120 verhalten sich nicht wie
+    Silbenteile (33σ). Zwei andere Teilungen der Slot-Folge (nach Slot 4 und 7 bzw. 8) tun es, auch
+    auf dem Holdout. Als Schreibregel bauen sie Voynich aber nicht besser nach (H-162).
+  - **Italienische Reimverse (H-150):** Zeilengebundenheit und Zeile-darüber-Ähnlichkeit vorhanden,
+    B_in 0,138 knapp unter der Schwelle.
+  - **Ballung im Textverlauf (H-170):** trennt Silben- und Wortlesart nicht; unentschieden.
+  - **Gesamtbild:** Voynich verbindet strenge Ordnung im Wort (sonst nur Tonsprache in Lautschrift)
+    mit Abhängigkeit über die Wortgrenze (sonst nur mehrsilbige Sprachen). Kein getesteter Text und
+    keine getestete Notation hat beides.
 - **Nicht ausgeschlossen:**
   - eine **unbekannte Sprache mit kleinem Lautinventar, in Vers- oder Eintragsform**, buchstaben- oder
     lautweise notiert. Kein getesteter Text trifft aber alle Kennzahlen zugleich; die Positionsstarrheit
@@ -115,8 +135,8 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
   - Opus liest blind 19 % Zeichen falsch, gegenüber 1–2 % zwischen menschlichen Transkribenten.
 - **Vergleichskorpora:** acht mittelalterliche Prosatexte, Latein mit Kräuter- und Medizinbezug, dazu
   ein lateinisches Korpus mit echten Handschrift-Abkürzungen. Dazu 15 synthetische Texte.
-- **Hypothesen:** 44 registriert (H-001/002, H-010…017, H-040…044, H-050/051, H-061…067, H-070,
-  H-072, H-073, H-080…083, H-090…092, H-100…102, H-110, H-120, H-130, H-131, H-140, R-1, R-2),
+- **Hypothesen:** 52 registriert (H-001/002, H-010…017, H-040…044, H-050/051, H-061…067, H-070,
+  H-072, H-073, H-080…083, H-090…092, H-100…102, H-110, H-120, H-130, H-131, H-140, H-150, H-160…162, H-170, H-180, H-190, H-200, R-1, R-2),
   jede vor ihrem Test committet. Ausschluss nur, wenn der Voynich-Wert in **allen 6
   Tokenisierungs- und Komma-Varianten** mehr als 3σ außerhalb der Familienhülle liegt, auf Exploration
   **und** Holdout.
@@ -138,8 +158,13 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
 | Lautgetreue Ränder + Voynich-Inneres (14 Klartexte, H-100) | 5 Kennzahlen zugleich, tragend h2 | bestes 11,7σ | – |
 | Vergröberte Lautschrift + Positionsformen (14 Klartexte × 10 k, H-110) | h2 und Starrheit zugleich | bestes 33,7σ | – |
 | Silbenschrift in Slot-Ordnung, Rangzuordnung (11 Klartexte, H-120 P1) | 5 Kennzahlen zugleich, tragend sd_len | bestes 12,6σ | – |
+| Dieselbe mit profil-verträglichen Zonen 4\|7, 4\|8 (H-162 P1) | 5 Kennzahlen zugleich, tragend h2 | bestes 19,5σ | – |
+| Silben als Wörter in eigenen Buchstaben (13 Klartexte, H-200) | h2-Regel, Reihenfolge-Gewinn ≥ 1,2, B_in ≥ 0,144 zugleich | kein Text; Gewinn höchstens 0,70 | – |
+| Zonen P/K/S aus H-120 als Anlaut/Kern/Auslaut (H-160) | Profil in der Hülle von 11 Sprachen | I(K;S) 33,7σ außerhalb | – |
 
 **Reichweite:**
+- **Nicht ausgeschlossen über h2** sind außer Hawaiianisch auch einsilbige Tonsprachen in Lautschrift
+  (H-180: Pinyin h2 = 2,17, auch gegen den Holdout).
 - Die Aussage gilt für die acht getesteten Sprachen und für Sprachen mit ähnlicher Buchstabenstatistik.
   **Sie gilt nicht für Sprachen mit sehr kleinem Lautinventar und strenger Silbenstruktur** (H-082:
   Hawaiianisch h2 = 2,59, innerhalb von 3σ des Voynich-Bereichs).
@@ -189,6 +214,13 @@ die Originalverfahren:
    Notationssysteme, bei denen die Wortgrenze innerhalb der Zeile keine Sprachgrenze ist. Ein solcher
    Test muss die Zeilenrücksetzung **und** h2, Starrheit sowie sd_len zugleich treffen.
    *(Gegenprobe H-073 erledigt: Echte Handschriftzeilen zeigen keine Zeilengebundenheit.)*
+0. **Aktueller Kern (nach Iteration 15):** ein System finden, das strenge Zeichenordnung im Wort
+   **und** Abhängigkeit über die Wortgrenze verbindet. Kandidaten, noch ungetestet:
+   - eine Lautschrift, die **mehrsilbige** Wörter in fester Zeichenordnung je Wort schreibt (erst
+     Konsonanten-, dann Vokal-, dann Endzeichen);
+   - ein bedeutungsloses Verfahren mit Slot-Tabelle und zeilenweisem Zustand;
+   - Tonsprache in Lautschrift mit geschriebenem Ton-Sandhi.
+   Jeder Kandidat muss ohne übernommene Voynich-Zeichenfolgen geprüft werden (Lehre aus H-200).
 5. *(erledigt, H-100–H-102)* **Lautnahe Wortränder:** bestätigt als Quelle der Wortgrenzen-
    Abhängigkeit, Sandhi-Verse reproduzieren auch die Zeilengebundenheit.
    *(Iteration 7, H-110)* Vergröberung mit Positionsformen scheitert.
@@ -235,6 +267,10 @@ die Originalverfahren:
 | Iteration 3/4 | Zeilengebundenheit als Argument gegen Sprache | Verse zeigen sie ebenso (H-081) |
 | H-090/Iteration 6 | „Natürliche Texte erreichen in Buchstaben höchstens B_in 0,14“ (Vorab-Angabe der Registrierung) | Einzelwerte aus je einem Zeilenumbruch. Über 10 Umbrüche liegt Altvenezianisch bei 0,139–0,170 (Median 0,157) und damit nahe Voynich |
 | Iteration 3–5 | Wortgrenzen-Abhängigkeit als Voynich-Spezifikum, das gegen Sprache spricht | Sandhi-Verse zeigen sie stärker und mit schärferem Zeilenabriss (H-101/H-102) |
+| H-120 → H-200 | Slot-Silbenschrift trifft h2 und Reihenfolge-Gewinn (H-120) | eingebaut über Voynichs Zeichenfolgen: dieselben Silben in eigenen Buchstaben erreichen nur Gewinn 0,4–0,7 (H-200) |
+| H-120 → H-160 | Zonen P/K/S als Anlaut/Kern/Auslaut | die gewählten Zonen hängen viel stärker zusammen als Silbenteile (33σ); verträglich sind nur zwei andere Teilungen (H-161) |
+| H-140 | Zeile-darüber-Ähnlichkeit deutscher Verse „vermutlich Paarreim“ | die Metrik schließt Zeilenendwörter aus; Ursache ungeklärt, Vermutung zurückgenommen |
+| H-130/H-150 | „knapp falsifiziert“ an der Schwelle 0,144 | die Schwelle hängt an der Transliteration (B_in 0,159–0,207, H-190); die Grenzfälle sind nicht entscheidbar |
 | H-092 | Silbe = Wort trifft h2, Starrheit, Wortlänge fast (T2-Median 2,1 / 0,18 / 5,3) | eingebaut über den übernommenen Voynich-Wortschatz; der eine unabhängige Prüfwert B_in liegt −15σ daneben |
 
 **Muster:** Jeder große Effekt, der nur gegen ein naives Permutations-Nullmodell stand, ist bei einem
@@ -265,8 +301,8 @@ mit großen Abständen (h2, Längenstreuung) und Strukturbefunde mit z > 5 auf d
 - Unsichere Wortgrenzen (8 % aller Grenzen) sind in jedem zweiten Fall strittig. Alle
   Wort-Kennzahlen wurden mit beiden Komma-Regeln gerechnet. Die Ausschlüsse hängen nicht davon ab,
   Teilbefunde aber schon (z. B. Δrep).
-- Alle Tests laufen auf ZL. Eine Wiederholung auf IT oder GC fehlt noch und wäre der direkteste Test
-  der Transliterationsabhängigkeit.
+- *(erledigt, H-190)* Die tragenden Kennzahlen bestehen auf IT und GC. Die übrigen Tests laufen
+  weiterhin nur auf ZL; B_in ist transliterationsabhängig (0,159–0,207).
 
 ### 5.5 Vergleichsbasis
 - **Sprachauswahl:** acht Prosasprachen sowie Hawaiianisch, lateinische Verse und vier regionale bzw.
@@ -299,5 +335,7 @@ mit großen Abständen (h2, Längenstreuung) und Strukturbefunde mit z > 5 auf d
 | Iteration 8 (H-120) | lokal | – | – |
 | Iteration 9 (H-130, H-131) | lokal | – | – |
 | Korpusbeschaffung Iteration 10 (2 Texte) | Opus 5.5 (Subagent) | 0,2 Mio. | ca. 2–3 US-$ |
+| Korpusbeschaffung Iteration 11 (italienische Verse) | Opus 5.5 (Subagent) | 0,13 Mio. | ca. 1,5–2 US-$ |
+| Iterationen 11–15 (H-150…H-200), Vietnamesisch/Pinyin selbst geholt | lokal | – | – |
 
 Rechenläufe (Permutationen, Bootstraps) liefen lokal.

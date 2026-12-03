@@ -1682,3 +1682,49 @@ moderne Mandarin-Lesungen). Beide nur als Vergleich des Mechanismus.
 - **Falsifikation:** kein Text erfüllt alle drei.
 - **Wenn die Vorhersage hält:** h2-Regel und B_in-Schwelle gegen den Holdout.
 - **Berichtet wird zusätzlich:** Starrheit, sd_len, Ø Länge, die fünf z-Werte gegen den Voynich-Punkt.
+
+## Ergebnis H-200 (2026-12-03; `src/test_sylwords.py`, `results/h200.json`) – falsifiziert
+| Text (Silben als Wörter) | h2 | Abstand h2-Regel | Reihenfolge-Gewinn | Starrheit | sd_len | Ø Länge | B_in |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| ita_north | 2,71 | 8,8σ | 0,52 | 0,14 | 0,72 | 2,23 | 0,445 |
+| ita | 2,72 | 9,5σ | 0,55 | 0,15 | 0,70 | 2,32 | 0,398 |
+| ita_verse | 2,82 | 14,9σ | 0,52 | 0,13 | 0,72 | 2,41 | 0,414 |
+| san_verse | 2,98 | 22,8σ | 0,68 | 0,14 | 0,77 | 2,55 | 0,684 |
+| lat | 2,97 | 22,4σ | 0,42 | 0,10 | 0,72 | 2,52 | 0,367 |
+| gmh | 3,01 | 24,5σ | 0,66 | 0,10 | 0,94 | 3,16 | 0,301 |
+| haw | 2,07 | nicht ausgeschlossen | 0,61 | 0,24 | 0,66 | 1,98 | 0,069 |
+| Voynich | 2,10 | | 1,52 | 0,19 | 1,79 | 5,02 | 0,173 |
+
+(Übrige Texte: h2 2,92–3,14, Reihenfolge-Gewinn 0,48–0,70, B_in 0,18–0,39.)
+
+- **Kein Text erfüllt alle drei Bedingungen.** Die Holdout-Prüfung entfällt.
+- Silbenwörter europäischer Sprachen in ihren eigenen Buchstaben haben:
+  - eine **sehr starke** Wortgrenzen-Abhängigkeit (0,18–0,68, meist über Voynich);
+  - aber **keine** strenge Ordnung im Wort (Reihenfolge-Gewinn 0,4–0,7 gegen 1,52) und ein zu hohes h2;
+  - viel zu kurze Wörter (Ø 2,0–3,3 Zeichen gegen 5,0).
+- Hawaiianisch ist das Gegenstück: h2 passt (2,07), die Wortgrenzen-Abhängigkeit fehlt (0,07).
+- **Folge für H-120/H-162:** Dass die Slot-Silbenschrift h2 und Reihenfolge-Gewinn traf, lag an den
+  übernommenen Voynich-Zeichenfolgen und nicht an der Silbenstruktur der Klartexte. Der Vorbehalt von
+  dort ist damit bestätigt. Unabhängig bleibt nur, dass der Bauplan die Wortgrenzen-Abhängigkeit
+  liefert.
+
+## Gesamtbild nach Iteration 15 (Deutung, nicht registriert)
+- Voynich verbindet zwei Eigenschaften, die in natürlichen Texten **getrennt** auftreten:
+
+  | Eigenschaft | Voynich | einsilbige Sprache in Lautschrift (Pinyin) | Silben mehrsilbiger Sprachen | mehrsilbige Wörter |
+  |---|---:|---:|---:|---:|
+  | Reihenfolge-Gewinn im Wort | 1,52 | 1,72 | 0,4–0,7 | 0,4–1,0 |
+  | h2 | 2,10 | 2,17 | 2,7–3,1 | 2,4–3,6 |
+  | Wortgrenzen-Abhängigkeit B_in | 0,17 | 0,00 | 0,2–0,7 | 0,03–0,70 |
+  | Wortlänge (Ø / Streuung) | 5,0 / 1,8 | 4,1 / 0,9 | 2,0–3,3 / 0,7–1,0 | 3,1–7,2 / 1,3–3,7 |
+
+- Die strenge Ordnung im Wort hat unter den natürlichen Texten nur die Tonsprache in Lautschrift. Ihr
+  fehlen die Abhängigkeit über die Wortgrenze und die Streuung der Wortlängen.
+- Die Abhängigkeit über die Wortgrenze haben mehrsilbige Sprachen (stark bei vokalischen Auslauten und
+  Sandhi). Ihnen fehlt die Ordnung im Wort.
+- Offen ist deshalb weiterhin, **welches** System beides verbindet. Getestet und gescheitert sind:
+  Rangzuordnung von Silbenteilen auf Voynich-Zonen (H-120, H-162), Silbenwörter in eigenen Buchstaben
+  (H-200), vergröberte Lautschrift (H-110), lautgetreue Ränder mit Tabelle im Inneren (H-100).
+- Nicht getestet: eine Lautschrift, die **mehrsilbige** Wörter in fester Zeichenordnung je Wort
+  schreibt (z. B. erst alle Konsonantenzeichen, dann Vokalzeichen, dann Endzeichen), sowie
+  bedeutungslose Verfahren mit Slot-Tabelle **und** zeilenweisem Zustand.
