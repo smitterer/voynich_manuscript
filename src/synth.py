@@ -706,3 +706,58 @@ def slot_syllabary(words, mode="rank", seed=0, n_out=None, cut=None):
     if n_out:
         parts = parts[:n_out]
     return [list(units(tabs[0][o] + tabs[1][n] + tabs[2][c], "eva")) for o, n, c in parts]
+
+
+# ---------------------------------------------------------------- Iteration 16 (H-210, H-211; 39b4ee3)
+
+def ordered_script(words, rule):
+    """H-210: letters of each word rearranged by a fixed rule (no table)."""
+    V = SYL_VOWELS_EXT
+    rank = {ch: i for i, (ch, _) in enumerate(Counter(c for w in words for c in w).most_common())}
+
+    def cv(seq):
+        return [c for c in seq if c not in V] + [c for c in seq if c in V]
+    out = []
+    for w in words:
+        w = list(w)
+        if rule == "cv":
+            out.append(cv(w))
+        elif len(w) <= 3:
+            out.append(w)
+        elif rule == "rand_cv":
+            out.append([w[0]] + cv(w[1:-1]) + [w[-1]])
+        elif rule == "rand_sort":
+            out.append([w[0]] + sorted(w[1:-1], key=rank.get) + [w[-1]])
+        else:
+            raise ValueError(rule)
+    return out
+
+
+def chain_lines(n_words, rng, q=0.5, mu=1.0, page_lines=30):
+    """H-211: meaningless chain process with line state. Returns list of pages (lists of lines of
+    EVA strings)."""
+    from voytok import units
+    import voy_text
+    c = Counter("".join(w) for w in voy_text.build("eva").words)
+    types, wts = list(c), list(c.values())
+    line_len = voynich_line_lengths()
+
+    def mut(w):
+        return "".join(mutate(units(w, "glyph"), rng, mu))
+    pages, page, total = [], [], 0
+    while total < n_words:
+        if len(page) >= page_lines:
+            pages.append(page)
+            page = []
+        above = page[-1] if page else None
+        n = rng.choice(line_len)
+        ln = [mut(above[0]) if above else rng.choices(types, wts)[0]]
+        for _ in range(n - 1):
+            if rng.random() < q:
+                ln.append(mut(ln[-1]))
+            else:
+                ln.append(mut(rng.choice(above)) if above else rng.choices(types, wts)[0])
+        page.append(ln)
+        total += n
+    pages.append(page)
+    return pages

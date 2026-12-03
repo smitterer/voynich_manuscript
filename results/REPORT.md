@@ -1,6 +1,6 @@
 # Voynich-Manuskript (Beinecke MS 408) – Abschlussbericht des Analyse-Frameworks
 
-Stand 2026-12-03, nach Iteration 15. Repository `~/dev/voynich`, nur lokal. Alle Zahlen sind reproduzierbar aus
+Stand 2026-12-03, nach Iteration 16. Repository `~/dev/voynich`, nur lokal. Alle Zahlen sind reproduzierbar aus
 `src/`. Die Hypothesen mit ihren Registrierungs-Commits und Ergebnissen stehen in `hypotheses.md`,
 die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `baseline_report.md`.
 
@@ -90,6 +90,13 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
   - **Italienische Reimverse (H-150):** Zeilengebundenheit und Zeile-darüber-Ähnlichkeit vorhanden,
     B_in 0,138 knapp unter der Schwelle.
   - **Ballung im Textverlauf (H-170):** trennt Silben- und Wortlesart nicht; unentschieden.
+  - **Iteration 16 – drei Kandidaten für die Verbindung, alle gescheitert:**
+    - Buchstaben mehrsilbiger Wörter in fester Ordnung umstellen (H-210): h2 bleibt bei 2,6–3,9, der
+      Reihenfolge-Gewinn bei höchstens 1,0. Voynichs Ordnung ist keine Sortierung.
+    - Bedeutungsloses Kettenverfahren mit Zeilenzustand (H-211): keine Wortgrenzen-Abhängigkeit
+      (0,00), dafür zehnmal zu ähnliche Nachbarn. Voynichs Abhängigkeit hängt an der Wortfolge, nicht
+      an gleichförmigen Zeilen.
+    - Geschriebenes Ton-Sandhi (H-212): keine Wirkung.
   - **Gesamtbild:** Voynich verbindet strenge Ordnung im Wort (sonst nur Tonsprache in Lautschrift)
     mit Abhängigkeit über die Wortgrenze (sonst nur mehrsilbige Sprachen). Kein getesteter Text und
     keine getestete Notation hat beides.
@@ -135,8 +142,8 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
   - Opus liest blind 19 % Zeichen falsch, gegenüber 1–2 % zwischen menschlichen Transkribenten.
 - **Vergleichskorpora:** acht mittelalterliche Prosatexte, Latein mit Kräuter- und Medizinbezug, dazu
   ein lateinisches Korpus mit echten Handschrift-Abkürzungen. Dazu 15 synthetische Texte.
-- **Hypothesen:** 52 registriert (H-001/002, H-010…017, H-040…044, H-050/051, H-061…067, H-070,
-  H-072, H-073, H-080…083, H-090…092, H-100…102, H-110, H-120, H-130, H-131, H-140, H-150, H-160…162, H-170, H-180, H-190, H-200, R-1, R-2),
+- **Hypothesen:** 55 registriert (H-001/002, H-010…017, H-040…044, H-050/051, H-061…067, H-070,
+  H-072, H-073, H-080…083, H-090…092, H-100…102, H-110, H-120, H-130, H-131, H-140, H-150, H-160…162, H-170, H-180, H-190, H-200, H-210…212, R-1, R-2),
   jede vor ihrem Test committet. Ausschluss nur, wenn der Voynich-Wert in **allen 6
   Tokenisierungs- und Komma-Varianten** mehr als 3σ außerhalb der Familienhülle liegt, auf Exploration
   **und** Holdout.
@@ -159,6 +166,8 @@ die Zwischenberichte in `results/phase1_corpus.md`, `phase2_folio_meta.md` und `
 | Vergröberte Lautschrift + Positionsformen (14 Klartexte × 10 k, H-110) | h2 und Starrheit zugleich | bestes 33,7σ | – |
 | Silbenschrift in Slot-Ordnung, Rangzuordnung (11 Klartexte, H-120 P1) | 5 Kennzahlen zugleich, tragend sd_len | bestes 12,6σ | – |
 | Dieselbe mit profil-verträglichen Zonen 4\|7, 4\|8 (H-162 P1) | 5 Kennzahlen zugleich, tragend h2 | bestes 19,5σ | – |
+| Buchstaben in fester Ordnung umgestellt, 3 Regeln × 13 Klartexte (H-210) | h2-Regel, Reihenfolge-Gewinn ≥ 1,2, B_in ≥ 0,144 zugleich | keine Kombination; Gewinn höchstens 1,01 | – |
+| Kettenverfahren mit Zeilenzustand, eigene einfache Form (H-211) | B_in ≥ 0,144, R ≤ 0,30, Zeile darüber | B_in ≤ 0,008 in allen 18 Läufen | – |
 | Silben als Wörter in eigenen Buchstaben (13 Klartexte, H-200) | h2-Regel, Reihenfolge-Gewinn ≥ 1,2, B_in ≥ 0,144 zugleich | kein Text; Gewinn höchstens 0,70 | – |
 | Zonen P/K/S aus H-120 als Anlaut/Kern/Auslaut (H-160) | Profil in der Hülle von 11 Sprachen | I(K;S) 33,7σ außerhalb | – |
 
@@ -214,12 +223,19 @@ die Originalverfahren:
    Notationssysteme, bei denen die Wortgrenze innerhalb der Zeile keine Sprachgrenze ist. Ein solcher
    Test muss die Zeilenrücksetzung **und** h2, Starrheit sowie sd_len zugleich treffen.
    *(Gegenprobe H-073 erledigt: Echte Handschriftzeilen zeigen keine Zeilengebundenheit.)*
-0. **Aktueller Kern (nach Iteration 15):** ein System finden, das strenge Zeichenordnung im Wort
-   **und** Abhängigkeit über die Wortgrenze verbindet. Kandidaten, noch ungetestet:
-   - eine Lautschrift, die **mehrsilbige** Wörter in fester Zeichenordnung je Wort schreibt (erst
-     Konsonanten-, dann Vokal-, dann Endzeichen);
-   - ein bedeutungsloses Verfahren mit Slot-Tabelle und zeilenweisem Zustand;
-   - Tonsprache in Lautschrift mit geschriebenem Ton-Sandhi.
+0. **Aktueller Kern (nach Iteration 16):** ein System finden, das strenge Zeichenordnung im Wort
+   **und** Abhängigkeit über die Wortgrenze verbindet. Die einfachen Formen dreier Kandidaten sind
+   gescheitert (H-210, H-211, H-212). Ein erklärendes System braucht:
+   1. Zeichen, die an Wortpositionen gebunden sind (nicht sortierte Buchstaben);
+   2. eine Abhängigkeit Wortende → nächster Wortanfang, die an der Wortfolge hängt und am Zeilenende
+      abbricht;
+   3. breiter streuende Wortlängen als Silbenwörter;
+   4. kaum erhöhte Ähnlichkeit direkter Nachbarn.
+   Noch ungetestet:
+   - Timms Originalverfahren (statt der eigenen Vereinfachung) gegen die Punkte 2 und 4;
+   - eine Lautschrift mit Positionszeichen für **zwei- bis dreisilbige** Einheiten;
+   - ein Verfahren, bei dem das Wortende vom **folgenden** Wort abhängt (Schreiber sieht voraus),
+     z. B. Abkürzung oder Endzeichen nach Platz und Nachbar.
    Jeder Kandidat muss ohne übernommene Voynich-Zeichenfolgen geprüft werden (Lehre aus H-200).
 5. *(erledigt, H-100–H-102)* **Lautnahe Wortränder:** bestätigt als Quelle der Wortgrenzen-
    Abhängigkeit, Sandhi-Verse reproduzieren auch die Zeilengebundenheit.

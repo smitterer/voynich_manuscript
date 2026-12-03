@@ -1777,3 +1777,47 @@ Reihenfolge-Gewinn ≥ 1,2 bit und B_in ≥ 0,144, gemessen wie in H-200 auf den
   koppelt Ton an Ton. Eine Wirkung ist deshalb nur zu erwarten, wenn der Ton am Wortrand steht und der
   Nachbarton am gegenüberliegenden Rand; das ist bei keiner der beiden Schreibweisen der Fall. Die
   Vorhersage ist voraussichtlich falsch.
+
+## Ergebnisse Iteration 16 (2026-12-03; `src/test_iter16.py`, `results/h210.json`, `h211.json`, `h212.json`)
+
+### H-210 – falsifiziert (keine der 39 Kombinationen)
+| Regel | h2 | Reihenfolge-Gewinn | B_in |
+|---|---:|---:|---:|
+| `cv` (Konsonanten, dann Vokale) | 2,60–3,55 | 0,52–1,01 | 0,01–0,10 |
+| `rand_cv` (Ränder fest) | 2,73–3,87 | 0,36–0,70 | 0,03–0,57 |
+| `rand_sort` (Ränder fest, Inneres sortiert) | 2,72–3,81 | 0,40–0,84 | 0,03–0,57 |
+| Voynich | 2,10 | 1,52 | 0,17 |
+
+- Umstellen der Buchstaben senkt h2 nicht auf Voynich-Niveau; bei festen Rändern steigt es sogar.
+  Der Reihenfolge-Gewinn erreicht höchstens 1,01 (Deutsch, `cv`).
+- `cv` zerstört die Wortgrenzen-Abhängigkeit (≤ 0,10), feste Ränder erhalten sie (Sanskrit 0,57,
+  Venezianisch 0,14).
+- **Folge:** Voynichs Ordnung im Wort ist keine bloße Sortierung eines sprachüblichen
+  Buchstabenvorrats. Sie verlangt, dass **die Zeichen selbst an Positionen gebunden sind** (wie
+  Anlaut-, Kern- und Tonzeichen im Pinyin), nicht dass beliebige Zeichen sortiert werden.
+
+### H-211 – falsifiziert (kein Rasterpunkt)
+- B_in liegt in allen 18 Läufen bei −0,003 bis 0,008. R ist deshalb nicht bestimmbar.
+- Der Zeile-darüber-Effekt ist dagegen zehnmal zu stark (−0,15 bis −0,26 gegen −0,022), ebenso die
+  Ähnlichkeit direkter Nachbarn (−0,08 bis −0,21; Voynich im Explorationsteil −0,005, z = −3,6).
+- **Warum B_in fehlt:** Das Nullmodell mischt die Wortanfänge **innerhalb der Zeile**. Ein
+  Kettenverfahren macht alle Wörter einer Zeile einander ähnlich; diese Zeilen-Gleichförmigkeit
+  bleibt beim Mischen erhalten und zählt nicht.
+- **Folge:** Voynichs Wortgrenzen-Abhängigkeit ist keine Zeilen-Gleichförmigkeit, sondern hängt an
+  der **Abfolge** der Wörter. Einfaches Abwandeln des Vorgängerworts oder der Zeile darüber erzeugt sie
+  nicht und erzeugt zugleich viel zu ähnliche Nachbarn. Das gilt für dieses einfache Verfahren, nicht
+  für Timms Originalmethode.
+
+### H-212 – falsifiziert, wie erwartet
+- Tonziffer am Ende: h2 2,17, Reihenfolge-Gewinn 1,72, B_in 0,003. Tonziffer am Anfang: 2,14 / 1,75 /
+  0,003. Geschriebenes Ton-Sandhi erzeugt keine Abhängigkeit zwischen letztem und erstem Zeichen.
+
+### Stand nach Iteration 16
+- Alle drei Kandidaten aus dem Gesamtbild sind in ihrer einfachen Form gescheitert.
+- Eingegrenzt ist damit, was ein erklärendes System leisten muss:
+  1. Zeichen, die an Positionen im Wort gebunden sind (nicht sortierte Buchstaben);
+  2. eine Abhängigkeit vom Wortende zum nächsten Wortanfang, die an der Wortfolge hängt (nicht an
+     gleichförmigen Zeilen) und am Zeilenende abbricht;
+  3. Wortlängen, die breiter streuen als bei Silbenwörtern;
+  4. Nachbarwörter, die einander kaum ähnlicher sind als zufällig.
+- Kein getestetes System, ob sprachlich oder bedeutungslos, erfüllt 1 und 2 zugleich.
