@@ -1314,7 +1314,10 @@ zeigt.
 
 - **ger_form erfüllt beide Bedingungen** (R ≤ 0,30 bei B_in ≥ 0,02; z ≤ −3). Die Ähnlichkeit zur
   Zeile darüber ist damit nicht an Sanskrit gebunden. Sie tritt auch in einem deutschen
-  Verstext von 1471 aus Augsburg auf, vermutlich über den Paarreim (nicht getrennt geprüft).
+  Verstext von 1471 aus Augsburg auf.
+  - *Korrektur 2026-12-03:* Die erste Fassung vermutete hier den Paarreim. Das ist unplausibel, weil
+    die Metrik nur **mittlere** Wörter vergleicht und Reimwörter am Zeilenende ausschließt. Die
+    Ursache ist ungeklärt (Formeln, Themenwörter, Parallelismus).
 - Der Anteil identischer Wörter zur Zeile darüber liegt bei ger_form (6,2–7,5 %) nahe am
   Voynich-Wert (6,6 %). Der Effekt beruht dort also nicht auf litaneiartiger Wortwiederholung.
 - **Einschränkungen:**
@@ -1327,3 +1330,48 @@ zeigt.
 - **Lesart:** Kein einzelner europäischer Text zeigt alles zugleich. Die Bausteine verteilen sich:
   Zeile-darüber-Ähnlichkeit bei Reimversen (ger_form), Wortgrenzen-Abhängigkeit in Voynich-Stärke bei
   vokalisch auslautenden Sprachen (ita, ita_north), beides zusammen bisher nur bei Sanskrit.
+
+---
+
+# Iteration 11 (registriert 2026-12-03, vor Beschaffung des Korpus und vor jeder Berechnung)
+
+Arbeitsmodus ab hier: selbstständig, ohne Zwischenfreigabe (Auftrag vom 2026-12-03, Budget 40 US-$
+API-Äquivalent). Registrierung, Holdout-Regel und Commits gelten unverändert.
+
+## H-150: Italienische Reimverse verbinden Wortgrenzen-Abhängigkeit und Ähnlichkeit zur Zeile darüber
+- **Korpus `ita_verse`:** italienische (toskanische oder norditalienische) Verse des 14./15. Jh., ein
+  Vers je Zeile, mindestens 10.000 Wörter, bevorzugt formelhaft (Lauden, Cantari, Lehrgedicht).
+  Abschnitte der Edition als Seiten.
+- **Verfahren und Kennzahlen:** wie H-140 (Slot-Silbenschrift T1; R, B_in, Zeile darüber D = 1).
+- **Vorhersage:** In der Silbenschrift gilt zugleich B_in ≥ 0,144, R ≤ 0,30 und Zeile-darüber-Effekt
+  mit z ≤ −3.
+- **Falsifikation:** eine der drei Bedingungen verfehlt.
+
+## H-160: Voynichs Drei-Zonen-Profil liegt in der Hülle natürlicher Silbenstruktur
+- **Idee:** Entropien und Transinformationen sind invariant unter jeder umkehrbaren Umbenennung. Ob
+  Voynich-Wörter Silben aus Anlaut · Kern · Auslaut sein können, lässt sich deshalb **ohne jede
+  Zuordnung** prüfen: Die Zonen P, K, S (Definition wie H-120) müssten sich statistisch so verhalten
+  wie die Silbenteile irgendeiner Sprache. Das prüft den Bauplan selbst, nicht eingebaute Inventare.
+- **Voynich:** Wörter des Explorationsteils (EVA, Komma als Wortgrenze), die das Slot-Modell erfüllen,
+  zerlegt in (P, K, S); leere Zonen sind eigene Typen. Nachbarpaare: aufeinanderfolgende solche
+  Wörter derselben Zeile.
+- **Sprachen:** die 11 Texte mit Vokalschrift; Silbenteile (Anlaut, Kern, Auslaut) nach
+  `synth._syllable_parts`, Pseudo-Zeilen wie bisher, Nachbarpaare = aufeinanderfolgende Silben einer
+  Zeile. Alle Texte auf dieselbe Zahl N von Einheiten gekürzt (N = Zahl der Voynich-Wörter im Modell).
+- **Profil (7 Größen, in bit):**
+  - H(P), H(K), H(S);
+  - I(P;K), I(K;S), I(P;S) innerhalb der Einheit;
+  - I(S; P der nächsten Einheit).
+  Alle I als Überschuss über den Mittelwert von 20 Permutationen.
+- **Zuordnungen:** alle 6 Zuordnungen von (Anlaut, Kern, Auslaut) zu (P, K, S).
+- **σ:** Seiten-Bootstrap des Voynich-Profils (100).
+- **Vorhersage:** Für mindestens eine Zuordnung liegt Voynich auf allen 7 Größen innerhalb der
+  Sprachen-Hülle [min − 3σ, max + 3σ].
+- **Falsifikation:** für keine Zuordnung. Dann ist die Lesart „ein Voynich-Wort = eine Silbe aus drei
+  Zonen dieser Einteilung“ für Sprachen dieses Typs ausgeschlossen.
+- **Wenn die Vorhersage hält:** Wiederholung auf dem Voynich-Holdout (Sprachen auf dessen N gekürzt).
+- **Berichtet wird zusätzlich:** Anteil leerer Zonen bzw. Silbenteile; die Größe mit dem größten
+  Abstand je Zuordnung.
+- **Freiheitsgrade:** Zoneneinteilung (fest, aus H-120), Silbenregel (fest), 6 Zuordnungen,
+  11 Sprachen als Hülle. Eine Hülle über 11 Sprachen ist großzügig; ein Ausschluss ist deshalb
+  aussagekräftiger als ein Bestehen.
