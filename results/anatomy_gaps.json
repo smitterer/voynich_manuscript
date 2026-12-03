@@ -1,0 +1,2642 @@
+{
+ "lat|words": {
+  "stability": {
+   "repeated_6grams": 18206,
+   "gap_sites": 18629,
+   "unstable": 1440,
+   "unstable_share": 0.07729883514949809,
+   "top_unstable": [
+    [
+     "a|e",
+     57
+    ],
+    [
+     "t|i",
+     50
+    ],
+    [
+     "t|e",
+     48
+    ],
+    [
+     "t|a",
+     47
+    ],
+    [
+     "e|s",
+     46
+    ],
+    [
+     "r|e",
+     46
+    ],
+    [
+     "n|c",
+     41
+    ],
+    [
+     "a|m",
+     36
+    ]
+   ]
+  },
+  "junctions": {
+   "gaps": 25226,
+   "share_gaps_at_optional_junctions": 0.5817410608102751,
+   "top_optional": [
+    {
+     "pair": "t|e",
+     "gaps": 1709,
+     "n": 3153,
+     "rate": 0.54
+    },
+    {
+     "pair": "t|i",
+     "gaps": 627,
+     "n": 1564,
+     "rate": 0.4
+    },
+    {
+     "pair": "m|e",
+     "gaps": 531,
+     "n": 1504,
+     "rate": 0.35
+    },
+    {
+     "pair": "m|i",
+     "gaps": 521,
+     "n": 1360,
+     "rate": 0.38
+    },
+    {
+     "pair": "s|e",
+     "gaps": 501,
+     "n": 1242,
+     "rate": 0.4
+    },
+    {
+     "pair": "t|q",
+     "gaps": 462,
+     "n": 534,
+     "rate": 0.87
+    },
+    {
+     "pair": "t|a",
+     "gaps": 440,
+     "n": 1652,
+     "rate": 0.27
+    },
+    {
+     "pair": "a|e",
+     "gaps": 430,
+     "n": 1321,
+     "rate": 0.33
+    },
+    {
+     "pair": "m|a",
+     "gaps": 347,
+     "n": 805,
+     "rate": 0.43
+    },
+    {
+     "pair": "s|i",
+     "gaps": 320,
+     "n": 1217,
+     "rate": 0.26
+    },
+    {
+     "pair": "m|p",
+     "gaps": 320,
+     "n": 586,
+     "rate": 0.55
+    },
+    {
+     "pair": "t|h",
+     "gaps": 259,
+     "n": 292,
+     "rate": 0.89
+    },
+    {
+     "pair": "s|a",
+     "gaps": 255,
+     "n": 936,
+     "rate": 0.27
+    },
+    {
+     "pair": "e|c",
+     "gaps": 253,
+     "n": 781,
+     "rate": 0.32
+    }
+   ]
+  }
+ },
+ "lat|syllables": {
+  "stability": {
+   "repeated_6grams": 8204,
+   "gap_sites": 16218,
+   "unstable": 681,
+   "unstable_share": 0.04199038105808361,
+   "top_unstable": [
+    [
+     "a|t",
+     42
+    ],
+    [
+     "t|e",
+     34
+    ],
+    [
+     "e|t",
+     30
+    ],
+    [
+     "i|t",
+     28
+    ],
+    [
+     "e|r",
+     24
+    ],
+    [
+     "o|r",
+     23
+    ],
+    [
+     "i|n",
+     20
+    ],
+    [
+     "a|e",
+     19
+    ]
+   ]
+  },
+  "junctions": {
+   "gaps": 25226,
+   "share_gaps_at_optional_junctions": 0.5910172044715769,
+   "top_optional": [
+    {
+     "pair": "t|e",
+     "gaps": 855,
+     "n": 1575,
+     "rate": 0.54
+    },
+    {
+     "pair": "o|m",
+     "gaps": 522,
+     "n": 591,
+     "rate": 0.88
+    },
+    {
+     "pair": "e|r",
+     "gaps": 519,
+     "n": 1009,
+     "rate": 0.51
+    },
+    {
+     "pair": "i|t",
+     "gaps": 469,
+     "n": 940,
+     "rate": 0.5
+    },
+    {
+     "pair": "i|n",
+     "gaps": 457,
+     "n": 1412,
+     "rate": 0.32
+    },
+    {
+     "pair": "a|t",
+     "gaps": 412,
+     "n": 1059,
+     "rate": 0.39
+    },
+    {
+     "pair": "a|l",
+     "gaps": 408,
+     "n": 484,
+     "rate": 0.84
+    },
+    {
+     "pair": "e|d",
+     "gaps": 390,
+     "n": 576,
+     "rate": 0.68
+    },
+    {
+     "pair": "o|r",
+     "gaps": 348,
+     "n": 586,
+     "rate": 0.59
+    },
+    {
+     "pair": "i|d",
+     "gaps": 340,
+     "n": 396,
+     "rate": 0.86
+    },
+    {
+     "pair": "t|i",
+     "gaps": 319,
+     "n": 815,
+     "rate": 0.39
+    },
+    {
+     "pair": "n|t",
+     "gaps": 296,
+     "n": 545,
+     "rate": 0.54
+    },
+    {
+     "pair": "m|e",
+     "gaps": 290,
+     "n": 829,
+     "rate": 0.35
+    },
+    {
+     "pair": "s|e",
+     "gaps": 289,
+     "n": 672,
+     "rate": 0.43
+    }
+   ]
+  }
+ },
+ "ita|words": {
+  "stability": {
+   "repeated_6grams": 16084,
+   "gap_sites": 18451,
+   "unstable": 1651,
+   "unstable_share": 0.08948024497317218,
+   "top_unstable": [
+    [
+     "e|g",
+     164
+    ],
+    [
+     "o|r",
+     77
+    ],
+    [
+     "e|l",
+     76
+    ],
+    [
+     "i|e",
+     65
+    ],
+    [
+     "a|l",
+     60
+    ],
+    [
+     "i|d",
+     53
+    ],
+    [
+     "e|s",
+     47
+    ],
+    [
+     "i|c",
+     45
+    ]
+   ]
+  },
+  "junctions": {
+   "gaps": 25226,
+   "share_gaps_at_optional_junctions": 0.6990010306826291,
+   "top_optional": [
+    {
+     "pair": "e|l",
+     "gaps": 1041,
+     "n": 2347,
+     "rate": 0.44
+    },
+    {
+     "pair": "e|c",
+     "gaps": 751,
+     "n": 990,
+     "rate": 0.76
+    },
+    {
+     "pair": "o|c",
+     "gaps": 748,
+     "n": 865,
+     "rate": 0.86
+    },
+    {
+     "pair": "e|d",
+     "gaps": 743,
+     "n": 1003,
+     "rate": 0.74
+    },
+    {
+     "pair": "e|s",
+     "gaps": 740,
+     "n": 1444,
+     "rate": 0.51
+    },
+    {
+     "pair": "o|s",
+     "gaps": 569,
+     "n": 1153,
+     "rate": 0.49
+    },
+    {
+     "pair": "e|a",
+     "gaps": 538,
+     "n": 706,
+     "rate": 0.76
+    },
+    {
+     "pair": "o|d",
+     "gaps": 527,
+     "n": 664,
+     "rate": 0.79
+    },
+    {
+     "pair": "o|l",
+     "gaps": 478,
+     "n": 1367,
+     "rate": 0.35
+    },
+    {
+     "pair": "a|c",
+     "gaps": 452,
+     "n": 861,
+     "rate": 0.52
+    },
+    {
+     "pair": "i|c",
+     "gaps": 452,
+     "n": 854,
+     "rate": 0.53
+    },
+    {
+     "pair": "i|d",
+     "gaps": 409,
+     "n": 919,
+     "rate": 0.45
+    },
+    {
+     "pair": "e|n",
+     "gaps": 399,
+     "n": 1840,
+     "rate": 0.22
+    },
+    {
+     "pair": "e|i",
+     "gaps": 381,
+     "n": 428,
+     "rate": 0.89
+    }
+   ]
+  }
+ },
+ "ita|syllables": {
+  "stability": {
+   "repeated_6grams": 7443,
+   "gap_sites": 15761,
+   "unstable": 639,
+   "unstable_share": 0.040543112746653134,
+   "top_unstable": [
+    [
+     "g|l",
+     113
+    ],
+    [
+     "e|g",
+     91
+    ],
+    [
+     "e|r",
+     30
+    ],
+    [
+     "a|l",
+     26
+    ],
+    [
+     "e|l",
+     25
+    ],
+    [
+     "i|e",
+     19
+    ],
+    [
+     "i|d",
+     19
+    ],
+    [
+     "c|h",
+     16
+    ]
+   ]
+  },
+  "junctions": {
+   "gaps": 25226,
+   "share_gaps_at_optional_junctions": 0.47740426544041864,
+   "top_optional": [
+    {
+     "pair": "e|l",
+     "gaps": 595,
+     "n": 1194,
+     "rate": 0.5
+    },
+    {
+     "pair": "o|l",
+     "gaps": 545,
+     "n": 685,
+     "rate": 0.8
+    },
+    {
+     "pair": "o|n",
+     "gaps": 537,
+     "n": 1134,
+     "rate": 0.47
+    },
+    {
+     "pair": "o|r",
+     "gaps": 523,
+     "n": 820,
+     "rate": 0.64
+    },
+    {
+     "pair": "e|r",
+     "gaps": 476,
+     "n": 997,
+     "rate": 0.48
+    },
+    {
+     "pair": "g|l",
+     "gaps": 466,
+     "n": 637,
+     "rate": 0.73
+    },
+    {
+     "pair": "e|s",
+     "gaps": 448,
+     "n": 786,
+     "rate": 0.57
+    },
+    {
+     "pair": "o|s",
+     "gaps": 421,
+     "n": 587,
+     "rate": 0.72
+    },
+    {
+     "pair": "a|r",
+     "gaps": 388,
+     "n": 545,
+     "rate": 0.71
+    },
+    {
+     "pair": "i|d",
+     "gaps": 381,
+     "n": 548,
+     "rate": 0.7
+    },
+    {
+     "pair": "a|t",
+     "gaps": 354,
+     "n": 479,
+     "rate": 0.74
+    },
+    {
+     "pair": "i|c",
+     "gaps": 352,
+     "n": 392,
+     "rate": 0.9
+    },
+    {
+     "pair": "e|n",
+     "gaps": 349,
+     "n": 906,
+     "rate": 0.39
+    },
+    {
+     "pair": "a|n",
+     "gaps": 316,
+     "n": 1123,
+     "rate": 0.28
+    }
+   ]
+  }
+ },
+ "gmh|words": {
+  "stability": {
+   "repeated_6grams": 16088,
+   "gap_sites": 18568,
+   "unstable": 1747,
+   "unstable_share": 0.09408660060318828,
+   "top_unstable": [
+    [
+     "n|d",
+     301
+    ],
+    [
+     "n|s",
+     80
+    ],
+    [
+     "r|s",
+     75
+    ],
+    [
+     "t|e",
+     62
+    ],
+    [
+     "n|e",
+     44
+    ],
+    [
+     "r|w",
+     37
+    ],
+    [
+     "n|t",
+     36
+    ],
+    [
+     "e|s",
+     35
+    ]
+   ]
+  },
+  "junctions": {
+   "gaps": 25226,
+   "share_gaps_at_optional_junctions": 0.62732894632522,
+   "top_optional": [
+    {
+     "pair": "n|d",
+     "gaps": 1476,
+     "n": 3639,
+     "rate": 0.41
+    },
+    {
+     "pair": "t|a",
+     "gaps": 606,
+     "n": 832,
+     "rate": 0.73
+    },
+    {
+     "pair": "n|s",
+     "gaps": 598,
+     "n": 1180,
+     "rate": 0.51
+    },
+    {
+     "pair": "n|a",
+     "gaps": 495,
+     "n": 616,
+     "rate": 0.8
+    },
+    {
+     "pair": "t|s",
+     "gaps": 446,
+     "n": 539,
+     "rate": 0.83
+    },
+    {
+     "pair": "t|u",
+     "gaps": 430,
+     "n": 549,
+     "rate": 0.78
+    },
+    {
+     "pair": "r|d",
+     "gaps": 429,
+     "n": 616,
+     "rate": 0.7
+    },
+    {
+     "pair": "r|s",
+     "gaps": 417,
+     "n": 651,
+     "rate": 0.64
+    },
+    {
+     "pair": "n|u",
+     "gaps": 377,
+     "n": 461,
+     "rate": 0.82
+    },
+    {
+     "pair": "r|a",
+     "gaps": 340,
+     "n": 687,
+     "rate": 0.49
+    },
+    {
+     "pair": "r|u",
+     "gaps": 336,
+     "n": 510,
+     "rate": 0.66
+    },
+    {
+     "pair": "t|i",
+     "gaps": 332,
+     "n": 699,
+     "rate": 0.47
+    },
+    {
+     "pair": "n|i",
+     "gaps": 323,
+     "n": 713,
+     "rate": 0.45
+    },
+    {
+     "pair": "n|w",
+     "gaps": 308,
+     "n": 343,
+     "rate": 0.9
+    }
+   ]
+  }
+ },
+ "gmh|syllables": {
+  "stability": {
+   "repeated_6grams": 11155,
+   "gap_sites": 17831,
+   "unstable": 1357,
+   "unstable_share": 0.07610341540014581,
+   "top_unstable": [
+    [
+     "c|h",
+     90
+    ],
+    [
+     "n|d",
+     83
+    ],
+    [
+     "i|n",
+     69
+    ],
+    [
+     "s|t",
+     62
+    ],
+    [
+     "n|s",
+     59
+    ],
+    [
+     "r|s",
+     43
+    ],
+    [
+     "e|s",
+     33
+    ],
+    [
+     "e|r",
+     32
+    ]
+   ]
+  },
+  "junctions": {
+   "gaps": 25226,
+   "share_gaps_at_optional_junctions": 0.6101244747482756,
+   "top_optional": [
+    {
+     "pair": "n|d",
+     "gaps": 1447,
+     "n": 2663,
+     "rate": 0.54
+    },
+    {
+     "pair": "c|h",
+     "gaps": 505,
+     "n": 1910,
+     "rate": 0.26
+    },
+    {
+     "pair": "n|s",
+     "gaps": 496,
+     "n": 860,
+     "rate": 0.58
+    },
+    {
+     "pair": "t|a",
+     "gaps": 421,
+     "n": 579,
+     "rate": 0.73
+    },
+    {
+     "pair": "n|a",
+     "gaps": 371,
+     "n": 456,
+     "rate": 0.81
+    },
+    {
+     "pair": "n|g",
+     "gaps": 352,
+     "n": 486,
+     "rate": 0.72
+    },
+    {
+     "pair": "r|s",
+     "gaps": 330,
+     "n": 482,
+     "rate": 0.68
+    },
+    {
+     "pair": "r|d",
+     "gaps": 327,
+     "n": 371,
+     "rate": 0.88
+    },
+    {
+     "pair": "t|s",
+     "gaps": 319,
+     "n": 384,
+     "rate": 0.83
+    },
+    {
+     "pair": "t|u",
+     "gaps": 315,
+     "n": 395,
+     "rate": 0.8
+    },
+    {
+     "pair": "n|u",
+     "gaps": 292,
+     "n": 354,
+     "rate": 0.82
+    },
+    {
+     "pair": "i|n",
+     "gaps": 261,
+     "n": 2084,
+     "rate": 0.13
+    },
+    {
+     "pair": "n|i",
+     "gaps": 261,
+     "n": 550,
+     "rate": 0.47
+    },
+    {
+     "pair": "s|t",
+     "gaps": 258,
+     "n": 1395,
+     "rate": 0.18
+    }
+   ]
+  }
+ },
+ "ita_north|words": {
+  "stability": {
+   "repeated_6grams": 6428,
+   "gap_sites": 8131,
+   "unstable": 410,
+   "unstable_share": 0.050424302053867914,
+   "top_unstable": [
+    [
+     "a|l",
+     44
+    ],
+    [
+     "e|l",
+     33
+    ],
+    [
+     "n|e",
+     25
+    ],
+    [
+     "l|a",
+     21
+    ],
+    [
+     "n|s",
+     18
+    ],
+    [
+     "e|t",
+     17
+    ],
+    [
+     "i|l",
+     15
+    ],
+    [
+     "a|r",
+     13
+    ]
+   ]
+  },
+  "junctions": {
+   "gaps": 11678,
+   "share_gaps_at_optional_junctions": 0.5446994348347319,
+   "top_optional": [
+    {
+     "pair": "e|m",
+     "gaps": 429,
+     "n": 600,
+     "rate": 0.71
+    },
+    {
+     "pair": "e|t",
+     "gaps": 424,
+     "n": 780,
+     "rate": 0.54
+    },
+    {
+     "pair": "e|s",
+     "gaps": 388,
+     "n": 943,
+     "rate": 0.41
+    },
+    {
+     "pair": "e|d",
+     "gaps": 369,
+     "n": 428,
+     "rate": 0.86
+    },
+    {
+     "pair": "e|c",
+     "gaps": 284,
+     "n": 432,
+     "rate": 0.66
+    },
+    {
+     "pair": "e|l",
+     "gaps": 243,
+     "n": 674,
+     "rate": 0.36
+    },
+    {
+     "pair": "a|c",
+     "gaps": 243,
+     "n": 317,
+     "rate": 0.77
+    },
+    {
+     "pair": "i|e",
+     "gaps": 217,
+     "n": 476,
+     "rate": 0.46
+    },
+    {
+     "pair": "o|d",
+     "gaps": 200,
+     "n": 272,
+     "rate": 0.74
+    },
+    {
+     "pair": "a|d",
+     "gaps": 176,
+     "n": 244,
+     "rate": 0.72
+    },
+    {
+     "pair": "o|c",
+     "gaps": 168,
+     "n": 360,
+     "rate": 0.47
+    },
+    {
+     "pair": "o|s",
+     "gaps": 153,
+     "n": 405,
+     "rate": 0.38
+    },
+    {
+     "pair": "o|p",
+     "gaps": 146,
+     "n": 211,
+     "rate": 0.69
+    },
+    {
+     "pair": "a|l",
+     "gaps": 134,
+     "n": 639,
+     "rate": 0.21
+    }
+   ]
+  }
+ },
+ "ita_north|syllables": {
+  "stability": {
+   "repeated_6grams": 5542,
+   "gap_sites": 12363,
+   "unstable": 416,
+   "unstable_share": 0.033648790746582544,
+   "top_unstable": [
+    [
+     "e|l",
+     38
+    ],
+    [
+     "e|n",
+     27
+    ],
+    [
+     "a|l",
+     26
+    ],
+    [
+     "n|e",
+     24
+    ],
+    [
+     "o|l",
+     20
+    ],
+    [
+     "e|s",
+     19
+    ],
+    [
+     "e|t",
+     16
+    ],
+    [
+     "e|r",
+     16
+    ]
+   ]
+  },
+  "junctions": {
+   "gaps": 20688,
+   "share_gaps_at_optional_junctions": 0.4170050270688322,
+   "top_optional": [
+    {
+     "pair": "e|t",
+     "gaps": 616,
+     "n": 762,
+     "rate": 0.81
+    },
+    {
+     "pair": "o|l",
+     "gaps": 518,
+     "n": 711,
+     "rate": 0.73
+    },
+    {
+     "pair": "e|m",
+     "gaps": 512,
+     "n": 593,
+     "rate": 0.86
+    },
+    {
+     "pair": "a|r",
+     "gaps": 419,
+     "n": 621,
+     "rate": 0.67
+    },
+    {
+     "pair": "e|s",
+     "gaps": 404,
+     "n": 927,
+     "rate": 0.44
+    },
+    {
+     "pair": "a|l",
+     "gaps": 403,
+     "n": 600,
+     "rate": 0.67
+    },
+    {
+     "pair": "s|t",
+     "gaps": 353,
+     "n": 492,
+     "rate": 0.72
+    },
+    {
+     "pair": "e|l",
+     "gaps": 312,
+     "n": 666,
+     "rate": 0.47
+    },
+    {
+     "pair": "e|r",
+     "gaps": 307,
+     "n": 632,
+     "rate": 0.49
+    },
+    {
+     "pair": "c|h",
+     "gaps": 266,
+     "n": 577,
+     "rate": 0.46
+    },
+    {
+     "pair": "o|n",
+     "gaps": 249,
+     "n": 685,
+     "rate": 0.36
+    },
+    {
+     "pair": "t|r",
+     "gaps": 237,
+     "n": 357,
+     "rate": 0.66
+    },
+    {
+     "pair": "e|n",
+     "gaps": 225,
+     "n": 645,
+     "rate": 0.35
+    },
+    {
+     "pair": "i|e",
+     "gaps": 223,
+     "n": 482,
+     "rate": 0.46
+    }
+   ]
+  }
+ },
+ "ces_old|words": {
+  "stability": {
+   "repeated_6grams": 14109,
+   "gap_sites": 13594,
+   "unstable": 799,
+   "unstable_share": 0.05877593055759894,
+   "top_unstable": [
+    [
+     "l|a",
+     34
+    ],
+    [
+     "e|p",
+     29
+    ],
+    [
+     "o|s",
+     19
+    ],
+    [
+     "o|t",
+     19
+    ],
+    [
+     "e|m",
+     18
+    ],
+    [
+     "n|a",
+     18
+    ],
+    [
+     "e|n",
+     18
+    ],
+    [
+     "a|n",
+     16
+    ]
+   ]
+  },
+  "junctions": {
+   "gaps": 25226,
+   "share_gaps_at_optional_junctions": 0.6685958931261397,
+   "top_optional": [
+    {
+     "pair": "e|s",
+     "gaps": 409,
+     "n": 1624,
+     "rate": 0.25
+    },
+    {
+     "pair": "e|n",
+     "gaps": 346,
+     "n": 1842,
+     "rate": 0.19
+    },
+    {
+     "pair": "e|p",
+     "gaps": 346,
+     "n": 498,
+     "rate": 0.69
+    },
+    {
+     "pair": "e|j",
+     "gaps": 307,
+     "n": 417,
+     "rate": 0.74
+    },
+    {
+     "pair": "i|s",
+     "gaps": 305,
+     "n": 722,
+     "rate": 0.42
+    },
+    {
+     "pair": "a|t",
+     "gaps": 299,
+     "n": 806,
+     "rate": 0.37
+    },
+    {
+     "pair": "e|v",
+     "gaps": 276,
+     "n": 556,
+     "rate": 0.5
+    },
+    {
+     "pair": "o|j",
+     "gaps": 260,
+     "n": 377,
+     "rate": 0.69
+    },
+    {
+     "pair": "a|s",
+     "gaps": 233,
+     "n": 493,
+     "rate": 0.47
+    },
+    {
+     "pair": "a|p",
+     "gaps": 213,
+     "n": 325,
+     "rate": 0.66
+    },
+    {
+     "pair": "a|v",
+     "gaps": 211,
+     "n": 693,
+     "rate": 0.3
+    },
+    {
+     "pair": "o|s",
+     "gaps": 201,
+     "n": 885,
+     "rate": 0.23
+    },
+    {
+     "pair": "e|t",
+     "gaps": 197,
+     "n": 432,
+     "rate": 0.46
+    },
+    {
+     "pair": "i|v",
+     "gaps": 195,
+     "n": 480,
+     "rate": 0.41
+    }
+   ]
+  }
+ },
+ "ces_old|syllables": {
+  "stability": {
+   "repeated_6grams": 6231,
+   "gap_sites": 12113,
+   "unstable": 509,
+   "unstable_share": 0.0420209692066375,
+   "top_unstable": [
+    [
+     "s|t",
+     28
+    ],
+    [
+     "i|l",
+     24
+    ],
+    [
+     "c|h",
+     17
+    ],
+    [
+     "a|l",
+     13
+    ],
+    [
+     "l|a",
+     13
+    ],
+    [
+     "e|l",
+     12
+    ],
+    [
+     "p|r",
+     12
+    ],
+    [
+     "e|n",
+     10
+    ]
+   ]
+  },
+  "junctions": {
+   "gaps": 25226,
+   "share_gaps_at_optional_junctions": 0.6246333148339015,
+   "top_optional": [
+    {
+     "pair": "e|n",
+     "gaps": 585,
+     "n": 909,
+     "rate": 0.64
+    },
+    {
+     "pair": "s|t",
+     "gaps": 464,
+     "n": 1262,
+     "rate": 0.37
+    },
+    {
+     "pair": "o|v",
+     "gaps": 460,
+     "n": 516,
+     "rate": 0.89
+    },
+    {
+     "pair": "a|t",
+     "gaps": 355,
+     "n": 440,
+     "rate": 0.81
+    },
+    {
+     "pair": "a|v",
+     "gaps": 278,
+     "n": 384,
+     "rate": 0.72
+    },
+    {
+     "pair": "a|n",
+     "gaps": 270,
+     "n": 425,
+     "rate": 0.64
+    },
+    {
+     "pair": "a|k",
+     "gaps": 264,
+     "n": 438,
+     "rate": 0.6
+    },
+    {
+     "pair": "o|t",
+     "gaps": 262,
+     "n": 329,
+     "rate": 0.8
+    },
+    {
+     "pair": "a|l",
+     "gaps": 261,
+     "n": 408,
+     "rate": 0.64
+    },
+    {
+     "pair": "e|s",
+     "gaps": 243,
+     "n": 817,
+     "rate": 0.3
+    },
+    {
+     "pair": "a|j",
+     "gaps": 237,
+     "n": 301,
+     "rate": 0.79
+    },
+    {
+     "pair": "e|v",
+     "gaps": 229,
+     "n": 269,
+     "rate": 0.85
+    },
+    {
+     "pair": "e|m",
+     "gaps": 224,
+     "n": 437,
+     "rate": 0.51
+    },
+    {
+     "pair": "a|s",
+     "gaps": 217,
+     "n": 270,
+     "rate": 0.8
+    }
+   ]
+  }
+ },
+ "bar_early|words": {
+  "stability": {
+   "repeated_6grams": 15551,
+   "gap_sites": 18400,
+   "unstable": 1717,
+   "unstable_share": 0.09331521739130434,
+   "top_unstable": [
+    [
+     "n|d",
+     144
+    ],
+    [
+     "t|e",
+     113
+    ],
+    [
+     "n|s",
+     71
+    ],
+    [
+     "r|s",
+     59
+    ],
+    [
+     "d|e",
+     47
+    ],
+    [
+     "n|e",
+     46
+    ],
+    [
+     "n|a",
+     43
+    ],
+    [
+     "s|e",
+     42
+    ]
+   ]
+  },
+  "junctions": {
+   "gaps": 25226,
+   "share_gaps_at_optional_junctions": 0.5627923570918894,
+   "top_optional": [
+    {
+     "pair": "n|d",
+     "gaps": 1224,
+     "n": 4447,
+     "rate": 0.28
+    },
+    {
+     "pair": "n|s",
+     "gaps": 624,
+     "n": 945,
+     "rate": 0.66
+    },
+    {
+     "pair": "n|a",
+     "gaps": 454,
+     "n": 1143,
+     "rate": 0.4
+    },
+    {
+     "pair": "t|e",
+     "gaps": 448,
+     "n": 1523,
+     "rate": 0.29
+    },
+    {
+     "pair": "r|d",
+     "gaps": 380,
+     "n": 616,
+     "rate": 0.62
+    },
+    {
+     "pair": "t|a",
+     "gaps": 363,
+     "n": 1032,
+     "rate": 0.35
+    },
+    {
+     "pair": "n|i",
+     "gaps": 360,
+     "n": 940,
+     "rate": 0.38
+    },
+    {
+     "pair": "r|s",
+     "gaps": 331,
+     "n": 505,
+     "rate": 0.66
+    },
+    {
+     "pair": "n|g",
+     "gaps": 312,
+     "n": 664,
+     "rate": 0.47
+    },
+    {
+     "pair": "t|i",
+     "gaps": 300,
+     "n": 395,
+     "rate": 0.76
+    },
+    {
+     "pair": "n|h",
+     "gaps": 300,
+     "n": 339,
+     "rate": 0.88
+    },
+    {
+     "pair": "n|e",
+     "gaps": 289,
+     "n": 848,
+     "rate": 0.34
+    },
+    {
+     "pair": "t|s",
+     "gaps": 267,
+     "n": 396,
+     "rate": 0.67
+    },
+    {
+     "pair": "e|s",
+     "gaps": 255,
+     "n": 1205,
+     "rate": 0.21
+    }
+   ]
+  }
+ },
+ "bar_early|syllables": {
+  "stability": {
+   "repeated_6grams": 10628,
+   "gap_sites": 17437,
+   "unstable": 1425,
+   "unstable_share": 0.08172277341285772,
+   "top_unstable": [
+    [
+     "c|h",
+     94
+    ],
+    [
+     "t|e",
+     72
+    ],
+    [
+     "t|t",
+     71
+    ],
+    [
+     "e|r",
+     65
+    ],
+    [
+     "i|n",
+     55
+    ],
+    [
+     "s|t",
+     51
+    ],
+    [
+     "n|d",
+     36
+    ],
+    [
+     "n|s",
+     30
+    ]
+   ]
+  },
+  "junctions": {
+   "gaps": 25226,
+   "share_gaps_at_optional_junctions": 0.5170062633790533,
+   "top_optional": [
+    {
+     "pair": "n|d",
+     "gaps": 1084,
+     "n": 3290,
+     "rate": 0.33
+    },
+    {
+     "pair": "n|s",
+     "gaps": 440,
+     "n": 659,
+     "rate": 0.67
+    },
+    {
+     "pair": "n|g",
+     "gaps": 346,
+     "n": 450,
+     "rate": 0.77
+    },
+    {
+     "pair": "c|h",
+     "gaps": 342,
+     "n": 2605,
+     "rate": 0.13
+    },
+    {
+     "pair": "e|s",
+     "gaps": 316,
+     "n": 865,
+     "rate": 0.37
+    },
+    {
+     "pair": "r|d",
+     "gaps": 315,
+     "n": 403,
+     "rate": 0.78
+    },
+    {
+     "pair": "t|e",
+     "gaps": 306,
+     "n": 1072,
+     "rate": 0.29
+    },
+    {
+     "pair": "n|a",
+     "gaps": 292,
+     "n": 866,
+     "rate": 0.34
+    },
+    {
+     "pair": "i|n",
+     "gaps": 290,
+     "n": 2006,
+     "rate": 0.14
+    },
+    {
+     "pair": "r|s",
+     "gaps": 271,
+     "n": 358,
+     "rate": 0.76
+    },
+    {
+     "pair": "s|t",
+     "gaps": 264,
+     "n": 1068,
+     "rate": 0.25
+    },
+    {
+     "pair": "t|a",
+     "gaps": 255,
+     "n": 767,
+     "rate": 0.33
+    },
+    {
+     "pair": "t|t",
+     "gaps": 237,
+     "n": 888,
+     "rate": 0.27
+    },
+    {
+     "pair": "n|i",
+     "gaps": 228,
+     "n": 663,
+     "rate": 0.34
+    }
+   ]
+  }
+ },
+ "lat_abbr (Handschriften)": {
+  "stability": {
+   "repeated_6grams": 14670,
+   "gap_sites": 12659,
+   "unstable": 1999,
+   "unstable_share": 0.1579113674065882,
+   "top_unstable": [
+    [
+     "i|s",
+     74
+    ],
+    [
+     "t|a",
+     69
+    ],
+    [
+     "e|s",
+     65
+    ],
+    [
+     "t|i",
+     51
+    ],
+    [
+     "a|s",
+     51
+    ],
+    [
+     "s|s",
+     47
+    ],
+    [
+     "s|i",
+     33
+    ],
+    [
+     "s|a",
+     31
+    ]
+   ]
+  },
+  "junctions": {
+   "gaps": 42830,
+   "share_gaps_at_optional_junctions": 0.550151762783096,
+   "top_optional": [
+    {
+     "pair": "s|s",
+     "gaps": 343,
+     "n": 941,
+     "rate": 0.36
+    },
+    {
+     "pair": "t|a",
+     "gaps": 322,
+     "n": 2039,
+     "rate": 0.16
+    },
+    {
+     "pair": "t|i",
+     "gaps": 313,
+     "n": 2519,
+     "rate": 0.12
+    },
+    {
+     "pair": "e|s",
+     "gaps": 308,
+     "n": 1819,
+     "rate": 0.17
+    },
+    {
+     "pair": "s|a",
+     "gaps": 272,
+     "n": 704,
+     "rate": 0.39
+    },
+    {
+     "pair": "s|e",
+     "gaps": 268,
+     "n": 1133,
+     "rate": 0.24
+    },
+    {
+     "pair": "a|s",
+     "gaps": 266,
+     "n": 925,
+     "rate": 0.29
+    },
+    {
+     "pair": "i|s",
+     "gaps": 255,
+     "n": 2331,
+     "rate": 0.11
+    },
+    {
+     "pair": "e|a",
+     "gaps": 231,
+     "n": 596,
+     "rate": 0.39
+    },
+    {
+     "pair": "t|e",
+     "gaps": 229,
+     "n": 1803,
+     "rate": 0.13
+    },
+    {
+     "pair": "s|u",
+     "gaps": 214,
+     "n": 1066,
+     "rate": 0.2
+    },
+    {
+     "pair": "t|c",
+     "gaps": 206,
+     "n": 252,
+     "rate": 0.82
+    },
+    {
+     "pair": "e|p",
+     "gaps": 198,
+     "n": 432,
+     "rate": 0.46
+    },
+    {
+     "pair": "e|d",
+     "gaps": 197,
+     "n": 617,
+     "rate": 0.32
+    }
+   ]
+  }
+ },
+ "timm": {
+  "stability": {
+   "repeated_6grams": 6153,
+   "gap_sites": 8363,
+   "unstable": 3957,
+   "unstable_share": 0.4731555661843836,
+   "top_unstable": [
+    [
+     "r|a",
+     408
+    ],
+    [
+     "l|a",
+     394
+    ],
+    [
+     "r|o",
+     334
+    ],
+    [
+     "l|o",
+     276
+    ],
+    [
+     "l|d",
+     260
+    ],
+    [
+     "l|c",
+     186
+    ],
+    [
+     "y|a",
+     176
+    ],
+    [
+     "n|a",
+     162
+    ]
+   ]
+  },
+  "junctions": {
+   "gaps": 9632,
+   "share_gaps_at_optional_junctions": 0.6617524916943521,
+   "top_optional": [
+    {
+     "pair": "l|c",
+     "gaps": 705,
+     "n": 817,
+     "rate": 0.86
+    },
+    {
+     "pair": "r|a",
+     "gaps": 533,
+     "n": 897,
+     "rate": 0.59
+    },
+    {
+     "pair": "y|c",
+     "gaps": 532,
+     "n": 718,
+     "rate": 0.74
+    },
+    {
+     "pair": "l|a",
+     "gaps": 522,
+     "n": 859,
+     "rate": 0.61
+    },
+    {
+     "pair": "l|o",
+     "gaps": 459,
+     "n": 697,
+     "rate": 0.66
+    },
+    {
+     "pair": "r|o",
+     "gaps": 410,
+     "n": 666,
+     "rate": 0.62
+    },
+    {
+     "pair": "n|a",
+     "gaps": 374,
+     "n": 649,
+     "rate": 0.58
+    },
+    {
+     "pair": "y|a",
+     "gaps": 321,
+     "n": 554,
+     "rate": 0.58
+    },
+    {
+     "pair": "l|d",
+     "gaps": 320,
+     "n": 619,
+     "rate": 0.52
+    },
+    {
+     "pair": "y|o",
+     "gaps": 286,
+     "n": 509,
+     "rate": 0.56
+    },
+    {
+     "pair": "n|o",
+     "gaps": 247,
+     "n": 418,
+     "rate": 0.59
+    },
+    {
+     "pair": "y|d",
+     "gaps": 214,
+     "n": 421,
+     "rate": 0.51
+    },
+    {
+     "pair": "l|s",
+     "gaps": 166,
+     "n": 217,
+     "rate": 0.76
+    },
+    {
+     "pair": "y|s",
+     "gaps": 135,
+     "n": 334,
+     "rate": 0.4
+    }
+   ]
+  }
+ },
+ "voynich ZL eva, Komma = Lücke": {
+  "stability": {
+   "repeated_6grams": 13040,
+   "gap_sites": 17262,
+   "unstable": 7068,
+   "unstable_share": 0.4094542926659715,
+   "top_unstable": [
+    [
+     "r|a",
+     461
+    ],
+    [
+     "l|c",
+     407
+    ],
+    [
+     "o|l",
+     379
+    ],
+    [
+     "l|k",
+     367
+    ],
+    [
+     "l|o",
+     364
+    ],
+    [
+     "l|d",
+     308
+    ],
+    [
+     "y|k",
+     295
+    ],
+    [
+     "r|o",
+     293
+    ]
+   ]
+  },
+  "junctions": {
+   "gaps": 25195,
+   "share_gaps_at_optional_junctions": 0.3907521333597936,
+   "top_optional": [
+    {
+     "pair": "y|c",
+     "gaps": 1572,
+     "n": 1768,
+     "rate": 0.89
+    },
+    {
+     "pair": "r|o",
+     "gaps": 1038,
+     "n": 1297,
+     "rate": 0.8
+    },
+    {
+     "pair": "l|c",
+     "gaps": 1012,
+     "n": 1606,
+     "rate": 0.63
+    },
+    {
+     "pair": "l|o",
+     "gaps": 782,
+     "n": 1179,
+     "rate": 0.66
+    },
+    {
+     "pair": "r|a",
+     "gaps": 729,
+     "n": 1178,
+     "rate": 0.62
+    },
+    {
+     "pair": "l|s",
+     "gaps": 602,
+     "n": 935,
+     "rate": 0.64
+    },
+    {
+     "pair": "l|d",
+     "gaps": 489,
+     "n": 827,
+     "rate": 0.59
+    },
+    {
+     "pair": "y|k",
+     "gaps": 398,
+     "n": 912,
+     "rate": 0.44
+    },
+    {
+     "pair": "y|t",
+     "gaps": 299,
+     "n": 750,
+     "rate": 0.4
+    },
+    {
+     "pair": "l|k",
+     "gaps": 277,
+     "n": 1146,
+     "rate": 0.24
+    },
+    {
+     "pair": "s|a",
+     "gaps": 244,
+     "n": 659,
+     "rate": 0.37
+    },
+    {
+     "pair": "s|o",
+     "gaps": 187,
+     "n": 434,
+     "rate": 0.43
+    },
+    {
+     "pair": "r|y",
+     "gaps": 180,
+     "n": 346,
+     "rate": 0.52
+    },
+    {
+     "pair": "r|d",
+     "gaps": 161,
+     "n": 181,
+     "rate": 0.89
+    }
+   ]
+  }
+ },
+ "voynich ZL eva, Komma = keine Lücke": {
+  "stability": {
+   "repeated_6grams": 13027,
+   "gap_sites": 15799,
+   "unstable": 6930,
+   "unstable_share": 0.4386353566681436,
+   "top_unstable": [
+    [
+     "r|a",
+     500
+    ],
+    [
+     "l|c",
+     408
+    ],
+    [
+     "l|o",
+     384
+    ],
+    [
+     "r|o",
+     351
+    ],
+    [
+     "y|k",
+     305
+    ],
+    [
+     "l|d",
+     303
+    ],
+    [
+     "l|s",
+     289
+    ],
+    [
+     "l|k",
+     277
+    ]
+   ]
+  },
+  "junctions": {
+   "gaps": 23190,
+   "share_gaps_at_optional_junctions": 0.5145321259163432,
+   "top_optional": [
+    {
+     "pair": "y|c",
+     "gaps": 1526,
+     "n": 1768,
+     "rate": 0.86
+    },
+    {
+     "pair": "r|o",
+     "gaps": 980,
+     "n": 1296,
+     "rate": 0.76
+    },
+    {
+     "pair": "y|d",
+     "gaps": 944,
+     "n": 1081,
+     "rate": 0.87
+    },
+    {
+     "pair": "l|c",
+     "gaps": 893,
+     "n": 1606,
+     "rate": 0.56
+    },
+    {
+     "pair": "r|c",
+     "gaps": 880,
+     "n": 1013,
+     "rate": 0.87
+    },
+    {
+     "pair": "y|s",
+     "gaps": 842,
+     "n": 962,
+     "rate": 0.88
+    },
+    {
+     "pair": "l|o",
+     "gaps": 718,
+     "n": 1177,
+     "rate": 0.61
+    },
+    {
+     "pair": "r|a",
+     "gaps": 514,
+     "n": 1178,
+     "rate": 0.44
+    },
+    {
+     "pair": "l|s",
+     "gaps": 506,
+     "n": 935,
+     "rate": 0.54
+    },
+    {
+     "pair": "r|s",
+     "gaps": 485,
+     "n": 557,
+     "rate": 0.87
+    },
+    {
+     "pair": "l|d",
+     "gaps": 419,
+     "n": 826,
+     "rate": 0.51
+    },
+    {
+     "pair": "y|k",
+     "gaps": 323,
+     "n": 911,
+     "rate": 0.35
+    },
+    {
+     "pair": "y|t",
+     "gaps": 248,
+     "n": 749,
+     "rate": 0.33
+    },
+    {
+     "pair": "n|a",
+     "gaps": 186,
+     "n": 214,
+     "rate": 0.87
+    }
+   ]
+  }
+ },
+ "voynich ZL glyph, Komma = Lücke": {
+  "stability": {
+   "repeated_6grams": 11600,
+   "gap_sites": 16805,
+   "unstable": 5151,
+   "unstable_share": 0.3065159178815829,
+   "top_unstable": [
+    [
+     "l|ch",
+     451
+    ],
+    [
+     "l|k",
+     360
+    ],
+    [
+     "o|l",
+     356
+    ],
+    [
+     "l|o",
+     327
+    ],
+    [
+     "l|d",
+     257
+    ],
+    [
+     "y|k",
+     217
+    ],
+    [
+     "r|o",
+     211
+    ],
+    [
+     "l|sh",
+     186
+    ]
+   ]
+  },
+  "junctions": {
+   "gaps": 25195,
+   "share_gaps_at_optional_junctions": 0.42401270093272475,
+   "top_optional": [
+    {
+     "pair": "y|ch",
+     "gaps": 1355,
+     "n": 1538,
+     "rate": 0.88
+    },
+    {
+     "pair": "l|ch",
+     "gaps": 909,
+     "n": 1493,
+     "rate": 0.61
+    },
+    {
+     "pair": "r|o",
+     "gaps": 891,
+     "n": 1110,
+     "rate": 0.8
+    },
+    {
+     "pair": "l|o",
+     "gaps": 776,
+     "n": 1171,
+     "rate": 0.66
+    },
+    {
+     "pair": "r|ch",
+     "gaps": 736,
+     "n": 824,
+     "rate": 0.89
+    },
+    {
+     "pair": "y|sh",
+     "gaps": 583,
+     "n": 653,
+     "rate": 0.89
+    },
+    {
+     "pair": "l|d",
+     "gaps": 488,
+     "n": 818,
+     "rate": 0.6
+    },
+    {
+     "pair": "l|sh",
+     "gaps": 474,
+     "n": 698,
+     "rate": 0.68
+    },
+    {
+     "pair": "y|k",
+     "gaps": 398,
+     "n": 912,
+     "rate": 0.44
+    },
+    {
+     "pair": "r|a",
+     "gaps": 350,
+     "n": 577,
+     "rate": 0.61
+    },
+    {
+     "pair": "y|t",
+     "gaps": 299,
+     "n": 750,
+     "rate": 0.4
+    },
+    {
+     "pair": "l|k",
+     "gaps": 276,
+     "n": 1145,
+     "rate": 0.24
+    },
+    {
+     "pair": "s|o",
+     "gaps": 187,
+     "n": 434,
+     "rate": 0.43
+    },
+    {
+     "pair": "r|aiin",
+     "gaps": 181,
+     "n": 308,
+     "rate": 0.59
+    }
+   ]
+  }
+ },
+ "voynich ZL glyph, Komma = keine Lücke": {
+  "stability": {
+   "repeated_6grams": 11593,
+   "gap_sites": 15554,
+   "unstable": 5061,
+   "unstable_share": 0.3253825382538254,
+   "top_unstable": [
+    [
+     "l|ch",
+     477
+    ],
+    [
+     "l|o",
+     341
+    ],
+    [
+     "l|d",
+     260
+    ],
+    [
+     "l|k",
+     256
+    ],
+    [
+     "r|o",
+     246
+    ],
+    [
+     "y|k",
+     237
+    ],
+    [
+     "o|l",
+     231
+    ],
+    [
+     "r|a",
+     213
+    ]
+   ]
+  },
+  "junctions": {
+   "gaps": 23190,
+   "share_gaps_at_optional_junctions": 0.4692539887882708,
+   "top_optional": [
+    {
+     "pair": "y|ch",
+     "gaps": 1309,
+     "n": 1538,
+     "rate": 0.85
+    },
+    {
+     "pair": "y|d",
+     "gaps": 944,
+     "n": 1081,
+     "rate": 0.87
+    },
+    {
+     "pair": "r|o",
+     "gaps": 847,
+     "n": 1109,
+     "rate": 0.76
+    },
+    {
+     "pair": "l|ch",
+     "gaps": 795,
+     "n": 1493,
+     "rate": 0.53
+    },
+    {
+     "pair": "l|o",
+     "gaps": 713,
+     "n": 1169,
+     "rate": 0.61
+    },
+    {
+     "pair": "r|ch",
+     "gaps": 692,
+     "n": 819,
+     "rate": 0.84
+    },
+    {
+     "pair": "y|sh",
+     "gaps": 563,
+     "n": 653,
+     "rate": 0.86
+    },
+    {
+     "pair": "l|d",
+     "gaps": 418,
+     "n": 817,
+     "rate": 0.51
+    },
+    {
+     "pair": "l|sh",
+     "gaps": 401,
+     "n": 698,
+     "rate": 0.57
+    },
+    {
+     "pair": "r|sh",
+     "gaps": 385,
+     "n": 450,
+     "rate": 0.86
+    },
+    {
+     "pair": "y|k",
+     "gaps": 323,
+     "n": 911,
+     "rate": 0.35
+    },
+    {
+     "pair": "r|a",
+     "gaps": 266,
+     "n": 577,
+     "rate": 0.46
+    },
+    {
+     "pair": "y|t",
+     "gaps": 248,
+     "n": 749,
+     "rate": 0.33
+    },
+    {
+     "pair": "s|o",
+     "gaps": 168,
+     "n": 434,
+     "rate": 0.39
+    }
+   ]
+  }
+ },
+ "voynich IT eva": {
+  "stability": {
+   "repeated_6grams": 13162,
+   "gap_sites": 16696,
+   "unstable": 6446,
+   "unstable_share": 0.3860804983229516,
+   "top_unstable": [
+    [
+     "r|a",
+     477
+    ],
+    [
+     "l|c",
+     386
+    ],
+    [
+     "l|o",
+     353
+    ],
+    [
+     "l|k",
+     312
+    ],
+    [
+     "r|o",
+     298
+    ],
+    [
+     "l|d",
+     289
+    ],
+    [
+     "o|l",
+     282
+    ],
+    [
+     "y|k",
+     262
+    ]
+   ]
+  },
+  "junctions": {
+   "gaps": 24869,
+   "share_gaps_at_optional_junctions": 0.41714584422373235,
+   "top_optional": [
+    {
+     "pair": "y|c",
+     "gaps": 1541,
+     "n": 1759,
+     "rate": 0.88
+    },
+    {
+     "pair": "r|o",
+     "gaps": 1029,
+     "n": 1298,
+     "rate": 0.79
+    },
+    {
+     "pair": "l|c",
+     "gaps": 1007,
+     "n": 1599,
+     "rate": 0.63
+    },
+    {
+     "pair": "y|s",
+     "gaps": 874,
+     "n": 972,
+     "rate": 0.9
+    },
+    {
+     "pair": "l|o",
+     "gaps": 762,
+     "n": 1175,
+     "rate": 0.65
+    },
+    {
+     "pair": "r|a",
+     "gaps": 684,
+     "n": 1180,
+     "rate": 0.58
+    },
+    {
+     "pair": "l|s",
+     "gaps": 607,
+     "n": 927,
+     "rate": 0.65
+    },
+    {
+     "pair": "l|d",
+     "gaps": 505,
+     "n": 824,
+     "rate": 0.61
+    },
+    {
+     "pair": "y|k",
+     "gaps": 377,
+     "n": 901,
+     "rate": 0.42
+    },
+    {
+     "pair": "y|t",
+     "gaps": 288,
+     "n": 755,
+     "rate": 0.38
+    },
+    {
+     "pair": "l|k",
+     "gaps": 248,
+     "n": 1152,
+     "rate": 0.22
+    },
+    {
+     "pair": "s|a",
+     "gaps": 194,
+     "n": 649,
+     "rate": 0.3
+    },
+    {
+     "pair": "s|o",
+     "gaps": 182,
+     "n": 457,
+     "rate": 0.4
+    },
+    {
+     "pair": "r|y",
+     "gaps": 166,
+     "n": 345,
+     "rate": 0.48
+    }
+   ]
+  }
+ },
+ "voynich GC eva": {
+  "stability": {
+   "repeated_6grams": 13162,
+   "gap_sites": 18718,
+   "unstable": 7929,
+   "unstable_share": 0.4236029490330164,
+   "top_unstable": [
+    [
+     "o|l",
+     418
+    ],
+    [
+     "l|c",
+     385
+    ],
+    [
+     "l|k",
+     383
+    ],
+    [
+     "r|a",
+     364
+    ],
+    [
+     "o|d",
+     344
+    ],
+    [
+     "l|o",
+     337
+    ],
+    [
+     "o|k",
+     305
+    ],
+    [
+     "l|d",
+     303
+    ]
+   ]
+  },
+  "junctions": {
+   "gaps": 26688,
+   "share_gaps_at_optional_junctions": 0.43738758992805754,
+   "top_optional": [
+    {
+     "pair": "y|c",
+     "gaps": 1590,
+     "n": 1771,
+     "rate": 0.9
+    },
+    {
+     "pair": "l|c",
+     "gaps": 1120,
+     "n": 1612,
+     "rate": 0.69
+    },
+    {
+     "pair": "r|o",
+     "gaps": 1013,
+     "n": 1235,
+     "rate": 0.82
+    },
+    {
+     "pair": "r|a",
+     "gaps": 953,
+     "n": 1245,
+     "rate": 0.77
+    },
+    {
+     "pair": "y|s",
+     "gaps": 882,
+     "n": 980,
+     "rate": 0.9
+    },
+    {
+     "pair": "l|o",
+     "gaps": 797,
+     "n": 1142,
+     "rate": 0.7
+    },
+    {
+     "pair": "l|s",
+     "gaps": 653,
+     "n": 947,
+     "rate": 0.69
+    },
+    {
+     "pair": "l|d",
+     "gaps": 521,
+     "n": 828,
+     "rate": 0.63
+    },
+    {
+     "pair": "y|k",
+     "gaps": 396,
+     "n": 908,
+     "rate": 0.44
+    },
+    {
+     "pair": "l|k",
+     "gaps": 341,
+     "n": 1139,
+     "rate": 0.3
+    },
+    {
+     "pair": "s|a",
+     "gaps": 325,
+     "n": 679,
+     "rate": 0.48
+    },
+    {
+     "pair": "y|t",
+     "gaps": 304,
+     "n": 758,
+     "rate": 0.4
+    },
+    {
+     "pair": "o|d",
+     "gaps": 211,
+     "n": 1690,
+     "rate": 0.12
+    },
+    {
+     "pair": "l|a",
+     "gaps": 199,
+     "n": 424,
+     "rate": 0.47
+    }
+   ]
+  }
+ }
+}

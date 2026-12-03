@@ -2158,3 +2158,44 @@ Begründung (mit Stephan abgestimmt):
 - h2 und Reihenfolge-Gewinn schwanken zwischen Händen und Abschnitten stärker (1,79–2,12) als das
   frühere σ von 0,014. Das bestätigt, dass ein Vergleich gegen einen einzigen Voynich-Punkt
   ungeeignet war.
+
+## Explorativ: Sind die Lücken ein fester Teil der Schreibung? (`src/anatomy_gaps.py`, `results/anatomy_gaps.json`)
+
+- **Kennzahl „Lücken-Instabilität“:** Für Folgen aus 6 Zeichen, die mindestens zweimal vorkommen
+  (Lücken ignoriert): Anteil der Fugen, an denen in manchen Vorkommen eine Lücke steht und in anderen
+  nicht, bezogen auf alle Fugen mit mindestens einer Lücke.
+
+  | Text | instabile Fugen |
+  |---|---:|
+  | natürliche Texte, Wörter (6 Sprachen, Editionen) | 5–9 % |
+  | dieselben, Silben als Wörter | 3–8 % |
+  | lat_abbr (13 echte Handschriften, diplomatisch) | 16 % |
+  | **Voynich** ZL EVA / GLYPH_V1 | **41 % / 31 %** |
+  | Voynich ohne unsichere Lücken (Komma) | 44 % / 33 % |
+  | Voynich IT / GC (EVA) | 39 % / 42 % |
+  | Timm-Text | 47 % |
+
+- Voynichs Lücken sind zwei- bis dreimal weniger stabil als die Worttrennung echter lateinischer
+  Handschriften und vier- bis achtmal weniger als in edierten Texten. Das gilt in allen drei
+  Transliterationen und auch ohne die als unsicher markierten Lücken.
+- **Eichung zeigt die Grenze der Kennzahl:** Der Timm-Text ist ebenso instabil, obwohl dort jedes Wort
+  als Ganzes erzeugt wird. Instabilität entsteht also auch, wenn der Wortschatz so gebaut ist, dass
+  zwei kurze Wörter zusammen wieder ein gültiges Wort ergeben (`ol` + `kedy` / `olkedy`). Die Kennzahl
+  trennt Voynich von natürlicher Sprache, aber nicht „unzuverlässige Lücken“ von „zusammensetzbarem
+  Wortschatz“.
+- Häufigste instabile Fugen: `l|ch`, `l|k`, `o|l`, `l|o`, `l|d`, `y|k`, `r|o`, `l|sh`. Die Fuge `y|q`
+  ist nicht darunter.
+- Der Anteil der Lücken an Fugentypen mit mittlerer Lückenrate trennt nichts (natürliche Texte 0,42–0,70,
+  Voynich 0,39–0,52) und wird nicht weiter verwendet.
+
+## H-240: Voynichs Lücken sind instabiler als die Worttrennung natürlicher Texte und echter Handschriften (registriert vor der Holdout-Rechnung)
+- **Kennzahl:** Lücken-Instabilität wie oben (`anatomy_gaps.stability`), GLYPH_V1 und EVA, Komma als
+  Lücke.
+- **Vergleich bei gleicher Größe:** Die sechs natürlichen Texte (Wörter) und lat_abbr werden auf die
+  Wortzahl des Holdouts gekürzt, weil die Kennzahl von der Textmenge abhängt.
+- **Vorhersage (Holdout):** In beiden Zeichendefinitionen liegt Voynich über dem höchsten Wert der
+  sechs natürlichen Texte **und** über lat_abbr, jeweils um mindestens den Faktor 1,5.
+- **Falsifikation:** eine der Bedingungen verfehlt.
+- **Was ein Bestehen bedeutet:** Die Lücken trennen keine festen lexikalischen Einheiten in der Art
+  natürlicher Texte. Ob das an unzuverlässiger Trennung oder an einem zusammensetzbaren Wortschatz
+  liegt, entscheidet die Kennzahl nicht (siehe Timm-Text).
