@@ -1821,3 +1821,47 @@ Reihenfolge-Gewinn ≥ 1,2 bit und B_in ≥ 0,144, gemessen wie in H-200 auf den
   3. Wortlängen, die breiter streuen als bei Silbenwörtern;
   4. Nachbarwörter, die einander kaum ähnlicher sind als zufällig.
 - Kein getestetes System, ob sprachlich oder bedeutungslos, erfüllt 1 und 2 zugleich.
+
+---
+
+# Iteration 17 (registriert 2026-12-03, vor Beschaffung des Timm-Texts und vor jeder Berechnung)
+
+## H-220: Der von Timm & Schinner veröffentlichte Beispieltext zeigt Voynichs Zeilen-Signaturen
+- **Anlass:** H-050 und H-211 prüften nur eigene Vereinfachungen. Die Autoren haben einen fertig
+  erzeugten Text ihres Verfahrens veröffentlicht (`executable/generate/generated_text.txt` im
+  Repository `TorstenTimm/SelfCitationTextgenerator`). Er wird als Daten geprüft, ohne fremden Code
+  auszuführen.
+- **Aufbereitung:** Zeilen wie in der Datei; Seiten wie in der Datei, sonst Blöcke zu 30 Zeilen.
+  Einheiten: EVA-Zeichen. Voynich zum Vergleich auf dieselbe Wortzahl N gekürzt.
+- **Vorhersage** (wie sie die Selbstzitat-Hypothese verlangt): zugleich
+  - B_in ≥ B_Voynich(N) − 3σ (σ aus dem Seiten-Bootstrap bei N),
+  - R ≤ 0,30,
+  - Zeile-darüber-Effekt mit z ≤ −3 (Metrik wie H-131).
+- **Falsifikation:** eine der drei Bedingungen verfehlt.
+- **Berichtet wird zusätzlich:** h2, Reihenfolge-Gewinn, Starrheit, Wortlängen; Ähnlichkeit direkter
+  Nachbarn gegen das längenerhaltende Seiten-Nullmodell, im Vergleich zu Voynich.
+- **Vorbehalt:** Es ist **ein** Beispieltext mit den Parametern der Autoren, etwa 10.000 Wörter. Ein
+  Fehlschlag gilt für diesen Text, nicht für jede Parametrisierung.
+
+## H-221: Voynichs Wortgrenzen-Abhängigkeit ist eine Rand-Anpassung, keine Wortwahl
+- **Idee:** Eine Abhängigkeit zwischen Wortende und nächstem Wortanfang kann zwei Ursachen haben.
+  - **Rand-Anpassung:** Dasselbe Wort bekommt je nach Nachbar ein anderes Endzeichen (wie Sandhi)
+    oder Anfangszeichen.
+  - **Wortwahl:** Bestimmte Wörter folgen bevorzugt aufeinander (Syntax, Formeln); die Ränder sind
+    nur Mitläufer.
+  Unterscheiden lässt sich das, indem man den Rest des Worts festhält.
+- **Kennzahlen** (mittlere Wortpaare innerhalb der Zeile, wie bei B_in):
+  - B_tot = I(letztes Zeichen; erstes Zeichen des Folgeworts), Überschuss über das Zeilen-Nullmodell.
+  - B_end = I(letztes Zeichen; erstes Zeichen des Folgeworts | **Stamm**), Stamm = Wort ohne letztes
+    Zeichen. Nullmodell: das erste Zeichen des Folgeworts wird unter den Paaren mit gleichem Stamm
+    permutiert (200 Permutationen).
+  - B_start = I(erstes Zeichen des Folgeworts; letztes Zeichen | **Rest des Folgeworts** ohne erstes
+    Zeichen), Nullmodell entsprechend.
+  - Anteile a_end = B_end / B_tot und a_start = B_start / B_tot.
+- **Eichung (Bedingung für die Aussagekraft):** Für `san_verse` (echtes geschriebenes Sandhi) muss
+  a_end ≥ 0,5 sein und über dem Wert von `lat` liegen. Sonst misst die Kennzahl nicht, was sie soll,
+  und H-221 gilt als nicht aussagekräftig.
+- **Vorhersage:** Für Voynich ist max(a_end, a_start) ≥ 0,5, auf Exploration und Holdout.
+- **Falsifikation:** max(a_end, a_start) < 0,5 auf Exploration oder Holdout.
+- **Berichtet wird zusätzlich:** dieselben Größen für ita_north, ita_verse, gmh, lat und für den
+  Timm-Text.
